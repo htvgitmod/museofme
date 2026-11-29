@@ -88,6 +88,14 @@ header.hero p.sub{max-width:640px;margin:0 auto;font-size:18px;color:#5C5347}
 .solution h3{margin:0 0 6px;font-size:16px;color:#B85C38;letter-spacing:.3px}
 .solution ol{margin:0 0 10px;padding-left:20px}
 .solution li{margin:0 0 6px;font-size:16.5px}
+/* deep dive */
+.deep{display:none;margin-top:12px;border-top:1px dashed #E5DCC8;padding-top:12px}
+.deep.open{display:block}
+.deep h3{margin:0 0 8px;font-size:16px;color:#B85C38;letter-spacing:.3px}
+.deep h4{margin:10px 0 2px;font-size:15px;color:#33261C}
+.deep p{margin:0 0 4px;font-size:16px}
+.deep .rel{margin-top:10px;font-size:15px}
+.deep .rel a{margin-right:8px}
 .src{font-size:14px;color:#7A6F60}
 .src a{word-break:break-all}
 .badge{display:inline-block;font-size:12px;background:#E9F3E6;color:#2F6B2A;border:1px solid #BCD8B4;border-radius:20px;padding:1px 9px;margin-left:6px;vertical-align:1px}
@@ -143,6 +151,7 @@ footer p{margin:6px 0}
     <div class="stat"><b>7</b><span>phân loại</span></div>
     <div class="stat"><b>__NQUIZ__</b><span>câu đố trắc nghiệm</span></div>
     <div class="stat"><b>2</b><span>mô phỏng chạy thật</span></div>
+    <div class="stat"><b>109</b><span>mục có Đọc sâu thêm</span></div>
   </div>
   <p class="srcnote">Mọi mục đều có link Wikipedia tiếng Anh đã kiểm chứng (trả về HTTP 200 ngày 25/11/2026). Viết lại bằng tiếng Việt, không sao chép nguyên văn.</p>
 </header>
@@ -164,6 +173,7 @@ __CHIPS__
 <footer>
   <h2>Cách trang này được làm</h2>
   <p><b>Nguồn:</b> mỗi mục dựa trên bài Wikipedia tiếng Anh (link ở cuối mỗi lời giải) và được viết lại bằng tiếng Việt. Toàn bộ 106 đường link nguồn riêng biệt đã được kiểm tra còn truy cập được ngày 25/11/2026 — không có mục nào “chưa kiểm chứng”.</p>
+  <p><b>Lớp Đọc sâu thêm:</b> mỗi mục có thêm nguồn gốc, biến thể hay nhất và vì sao nó quan trọng, đều dựa trên chính bài Wikipedia của mục đó. 10 mục còn ghi “chưa rõ” ở phần nguồn gốc vì bài Wikipedia không nêu tác giả hay năm đầu tiên — ví dụ nghịch lý cá sấu, nghịch lý kéo theo, nghịch lý con bạc.</p>
   <p><b>Lưu ý nhỏ:</b> 6 mục trùng tên đã loại khi gộp dữ liệu (giữ bản của nhóm chính). Vài mục trỏ tới bài Wikipedia chứa mục về nghịch lý đó thay vì bài riêng — ví dụ 3 nghịch lý du hành thời gian cùng trỏ bài <i>Temporal paradox</i>, 4 nghịch lý Zeno cùng trỏ bài <i>Zeno’s paradoxes</i>. Nghịch lý Mpemba là hiệu ứng quan sát, không phải nghịch lý logic thuần túy — điều này đã ghi rõ trong lời giải của mục đó.</p>
   <p><b>Không dùng ảnh:</b> các nghịch lý được minh họa bằng chữ và mô phỏng tương tác, không dùng ảnh có bản quyền không rõ nguồn.</p>
   <p style="color:#8A7D6B">Nghịch lý — Câu đố làm não kẹt · 109 mục · Dữ liệu nguồn: data/nghich-ly.json</p>
@@ -186,7 +196,8 @@ function splitSentences(t){
   return m.map(function(s){return s.trim().replace(/\u0001/g, ".");});
 }
 function haystack(it){
-  return norm([it.vi_name,it.en_name,it.puzzle,it.explanation,it.id,CAT_LABEL[it.category]||""].join(" "));
+  var dd = it.deep_dive||{};
+  return norm([it.vi_name,it.en_name,it.puzzle,it.explanation,dd.origin||"",dd.variant||"",dd.why_it_matters||"",it.id,CAT_LABEL[it.category]||""].join(" "));
 }
 
 /* ---------- Monty Hall ---------- */
@@ -345,6 +356,33 @@ function buildCard(it){
     tog.textContent=open?"Đóng lời giải ▾":"Mở lời giải ▸";
   };
   card.appendChild(tog); card.appendChild(sol);
+
+  if(it.deep_dive){
+    var tog2=el("button","sol-toggle","Đọc sâu thêm ▸"); tog2.type="button";
+    var deep=el("div","deep");
+    deep.appendChild(el("h3",null,"Đọc sâu thêm"));
+    deep.appendChild(el("h4",null,"Nguồn gốc"));
+    deep.appendChild(el("p",null,it.deep_dive.origin));
+    deep.appendChild(el("h4",null,"Biến thể hay nhất"));
+    deep.appendChild(el("p",null,it.deep_dive.variant));
+    deep.appendChild(el("h4",null,"Vì sao quan trọng"));
+    deep.appendChild(el("p",null,it.deep_dive.why_it_matters));
+    if(it.deep_dive.related_ids && it.deep_dive.related_ids.length){
+      var rel=el("p","rel","Liên quan: ");
+      it.deep_dive.related_ids.forEach(function(rid){
+        var target=null; for(var k=0;k<DATA.length;k++){ if(DATA[k].id===rid){ target=DATA[k]; break; } }
+        var a=document.createElement("a"); a.href="#card-"+rid;
+        a.textContent = target ? ("#"+rid.replace("NL-","")+" "+target.vi_name) : rid;
+        rel.appendChild(a);
+      });
+      deep.appendChild(rel);
+    }
+    tog2.onclick=function(){
+      var open=deep.classList.toggle("open");
+      tog2.textContent=open?"Đóng Đọc sâu thêm ▾":"Đọc sâu thêm ▸";
+    };
+    card.appendChild(tog2); card.appendChild(deep);
+  }
   cardNodes[it.id]=card;
   return card;
 }
