@@ -1,0 +1,279 @@
+[
+  {
+    "id": "NL-023",
+    "deep_dive": {
+      "origin": "Chưa rõ tác giả và năm cụ thể vì bài Wikipedia chỉ ghi các nguồn Hy Lạp cổ đại là những người đầu tiên bàn tới nghịch lý này. Nó thuộc cùng họ với nghịch lý kẻ nói dối, và được dùng để phơi bày vấn đề của siêu tri thức (metaknowledge) — những phát biểu nói về chính tri thức của người nói.",
+      "variant": "Biến thể nổi tiếng nhất cùng họ là nghịch lý treo cổ bất ngờ: triết gia Richard Montague đã dùng nó năm 1960 để chỉ ra rằng một số giả định về tri thức, khi kết hợp lại với nhau, sẽ mâu thuẫn. Cả hai nghịch lý đều xoay quanh một tuyên bố tự quy chiếu về điều sẽ xảy ra, khiến mọi lựa chọn đều vi phạm chính điều kiện đã đặt ra.",
+      "why_it_matters": "Nó cho thấy logic cổ điển gặp khó khi một câu nói về chính tính đúng sai của mình hoặc về tri thức của người nói. Vì vậy nó được dùng làm bài kiểm tra cho các lý thuyết về tri thức và tự quy chiếu, thay vì chỉ là một câu đố mẹo.",
+      "related_ids": [
+        "NL-002",
+        "NL-014"
+      ],
+      "unverified": [
+        "origin"
+      ]
+    }
+  },
+  {
+    "id": "NL-024",
+    "deep_dive": {
+      "origin": "Chưa rõ ai nêu ra lần đầu và năm nào vì bài Wikipedia không ghi nguồn gốc cụ thể, mà chỉ mô tả các nghịch lý này như hệ quả của cách logic cổ điển định nghĩa phép kéo theo vật chất: P→Q đúng trong mọi trường hợp trừ khi P đúng và Q sai. Chính định nghĩa này sinh ra những chân lý rỗng như câu nếu 2+2=5 thì bài Wikipedia này chính xác.",
+      "variant": "Biến thể được bàn nhiều nhất là cách phép kéo theo vật chất không mô hình được các câu giả định (câu điều kiện trái với thực tế), vì nó chỉ nhìn giá trị đúng sai mà bỏ qua mối liên hệ ý nghĩa giữa hai vế. Để thoát khỏi điều đó, Lewis đã phát minh ra phép kéo theo chặt (strict implication), dù phép này vẫn giữ nguyên tắc từ mâu thuẫn suy ra bất cứ điều gì mà nhiều người vẫn xem là nghịch lý.",
+      "why_it_matters": "Nó phơi bày khoảng cách giữa logic hình thức và trực giác về ý nghĩa của cặp từ nếu-thì trong ngôn ngữ thường ngày. Vì vậy nó trở thành bài kiểm tra bắt buộc cho mọi lý thuyết về câu điều kiện, thay vì chỉ là một lỗi kỹ thuật nhỏ.",
+      "related_ids": [
+        "NL-006"
+      ],
+      "unverified": [
+        "origin"
+      ]
+    }
+  },
+  {
+    "id": "NL-025",
+    "deep_dive": {
+      "origin": "Triết gia Moore nêu ra vấn đề này trong cuốn Principia Ethica, và Langford đặt tên cho nó là nghịch lý phân tích trong bài viết năm 1942 về triết học của Moore. Bối cảnh là mục tiêu lớn của triết học phân tích: định nghĩa một khái niệm bằng các khái niệm khác sao cho vừa đúng vừa cho ta biết điều mới.",
+      "variant": "Ví dụ nổi tiếng nhất trong bài là câu anh em trai khi và chỉ khi là anh em ruột khác giới: phân tích này đúng vì hai cách nói cùng nghĩa, nhưng có vẻ vẫn cho ta biết điều gì đó vì hai cách diễn đạt không giống nhau. Hai lối thoát được bàn tới là chấp nhận rằng phân tích đúng thì không cung cấp tri thức mới, hoặc cho rằng phân tích là quan hệ giữa các khái niệm chứ không phải giữa các cụm từ.",
+      "why_it_matters": "Nó đặt câu hỏi nền tảng cho cả triết học phân tích: nếu một định nghĩa đúng phải đồng nghĩa với khái niệm gốc thì triết học còn khám phá được gì mới. Vì vậy mọi lý thuyết về phân tích khái niệm đều phải trả lời được nghịch lý này trước khi đi tiếp.",
+      "related_ids": [
+        "NL-018"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-026",
+    "deep_dive": {
+      "origin": "Bài toán do Steve Selvin nêu ra trong một lá thư gửi tạp chí American Statistician năm 1975, lấy cảm hứng từ gameshow Let's Make a Deal của MC Monty Hall. Nó nổi tiếng toàn cầu khi độc giả Craig Whitaker gửi câu hỏi cho chuyên mục Ask Marilyn của Marilyn vos Savant trên tạp chí Parade năm 1990, và đáp án nên đổi cửa đã gây tranh cãi dữ dội.",
+      "variant": "Biến thể gây ấn tượng nhất là phiên bản một triệu cửa: người dẫn mở hết các cửa trừ cửa số 777.777 thì ai cũng muốn đổi ngay, cho thấy trực giác 50-50 là sai. Sau khi bài báo đăng, khoảng 10.000 độc giả đã viết thư phản đối, trong đó có gần 1.000 tiến sĩ, và nhà toán học Paul Erdős cũng không tin cho tới khi xem mô phỏng máy tính.",
+      "why_it_matters": "Nó là ví dụ kinh điển cho thấy trực giác xác suất của con người, kể cả giới học thuật, có thể sai một cách ngoan cố trước một bài toán có lời giải chặt chẽ. Vì vậy nó trở thành ví dụ chuẩn khi dạy về xác suất có điều kiện và tư duy Bayes.",
+      "related_ids": [
+        "NL-037",
+        "NL-036",
+        "NL-035"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-027",
+    "deep_dive": {
+      "origin": "Bài toán thường được gán cho Harold Davenport vào khoảng năm 1927, dù ông không công bố vì không tin rằng nó chưa từng được nêu ra trước đó. Lần xuất bản đầu tiên của một phiên bản bài toán là của Richard von Mises năm 1939.",
+      "variant": "Ứng dụng nổi tiếng nhất không phải ở tiệc sinh nhật mà ở mật mã: tấn công sinh nhật (birthday attack) dùng cùng mô hình xác suất để tìm va chạm hàm băm nhanh hơn nhiều so với thử từng cái một. Với 23 người đã có 253 cặp để so sánh, nên xác suất trùng sinh nhật vượt 50% dù 23 nhỏ hơn nhiều so với 365 ngày trong năm.",
+      "why_it_matters": "Nó cho thấy xác suất có ít nhất một cặp trùng nhau tăng nhanh hơn trực giác vì số cặp tăng theo bình phương số người. Vì vậy nó là nền tảng để đánh giá độ an toàn của hàm băm và chữ ký số trong mật mã hiện đại.",
+      "related_ids": [],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-028",
+    "deep_dive": {
+      "origin": "Hiện tượng được Edward Simpson mô tả lần đầu trong một bài báo kỹ thuật năm 1951, nhưng các nhà thống kê Karl Pearson (năm 1899) và Udny Yule (năm 1903) đã nhắc tới hiệu ứng tương tự từ trước. Tên gọi nghịch lý Simpson do Colin Blyth đặt ra năm 1972.",
+      "variant": "Ví dụ nổi tiếng nhất là vụ tuyển sinh sau đại học ở UC Berkeley năm 1973: gộp chung thì tỉ lệ trúng tuyển của nam cao hơn nữ rõ rệt, nhưng xét theo từng khoa thì chênh lệch biến mất vì nữ nộp đơn nhiều vào các khoa khó trúng tuyển hơn. Một ví dụ y khoa khác so sánh hai cách trị sỏi thận: cách A thắng trong cả nhóm sỏi nhỏ lẫn sỏi lớn, nhưng khi gộp chung lại thua cách B, và biến ẩn gây ra là kích thước sỏi.",
+      "why_it_matters": "Nó cảnh báo rằng số liệu gộp có thể kể một câu chuyện ngược hẳn với số liệu từng nhóm, đặc biệt nguy hiểm khi người ta vội kết luận nhân quả từ tần suất. Vì vậy nó là bài học bắt buộc trong thống kê y khoa và khoa học xã hội, nơi biến gây nhiễu phải được đưa vào mô hình.",
+      "related_ids": [
+        "NL-029",
+        "NL-030"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-029",
+    "deep_dive": {
+      "origin": "Chưa rõ năm công bố vì bài Wikipedia không ghi năm: nghịch lý do nhà thống kê Joseph Berkson mô tả, với ví dụ gốc là một nghiên cứu hồi cứu về yếu tố nguy cơ bệnh tật trên mẫu bệnh nhân nội trú của bệnh viện. Vì mẫu chỉ lấy từ bệnh nhân nội trú thay vì dân số chung nên hai đặc điểm vốn không liên quan lại hiện ra như tương quan âm giả tạo.",
+      "variant": "Ví dụ quen thuộc nhất là quan sát người nổi tiếng đẹp thì thường không tài, người tài thì thường không đẹp: những người vừa không đẹp vừa không tài sẽ không thành người nổi tiếng nên không lọt vào tầm quan sát. Cùng cơ chế đó, trong nghiên cứu y khoa, một bệnh và một yếu tố nguy cơ có thể hiện ra như kỵ nhau chỉ vì cả hai đều làm tăng khả năng nhập viện.",
+      "why_it_matters": "Nó cho thấy chỉ cần cách chọn mẫu lệch là đủ tạo ra tương quan giả, dù dữ liệu thu thập hoàn toàn chính xác. Vì vậy nó là lỗi thiết kế nghiên cứu mà mọi khảo sát y khoa và xã hội học đều phải đề phòng, nay còn gọi là collider bias trong mô hình đồ thị.",
+      "related_ids": [
+        "NL-028",
+        "NL-030"
+      ],
+      "unverified": [
+        "origin"
+      ]
+    }
+  },
+  {
+    "id": "NL-030",
+    "deep_dive": {
+      "origin": "Hiện tượng bỏ qua tỉ lệ nền được hai nhà tâm lý Daniel Kahneman và Amos Tversky giải thích bằng heuristic tính đại diện: con người phán đoán theo mức độ giống nhau thay vì theo xác suất nền. Thuật ngữ ngụy biện của công tố viên (prosecutor's fallacy) cho dạng của lỗi này trong tố tụng được William Thompson và Edward Schumann đặt ra năm 1987.",
+      "variant": "Ví dụ nổi tiếng nhất là nghịch lý dương tính giả: một camera nhận diện tội phạm chính xác tới 99% nhưng quét 10.000 người mỗi ngày thì danh sách tội phạm vẫn có nhiều người vô tội hơn tội phạm thật, vì người vô tội đông hơn hẳn. Cùng lỗi đó, một bài kiểm tra y khoa chính xác cao vẫn cho nhiều dương tính giả khi bệnh hiếm gặp.",
+      "why_it_matters": "Nó giải thích vì sao cả chuyên gia lẫn người thường đều đánh giá sai khi đứng trước xét nghiệm, bằng chứng ADN hay phỏng vấn tuyển dụng mà quên mất tỉ lệ nền. Vì vậy định lý Bayes và tư duy tỉ lệ nền trở thành kỹ năng cốt lõi trong y khoa, luật pháp và tuyển dụng.",
+      "related_ids": [
+        "NL-031"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-031",
+    "deep_dive": {
+      "origin": "Thuật ngữ prosecutor's fallacy (ngụy biện của công tố viên) do William Thompson và Edward Schumann đặt ra năm 1987 cho lỗi suy luận khi áp dụng kết quả xét nghiệm thống kê, như xét nghiệm ADN, trong tố tụng. Nó là dạng đặc biệt của ngụy biện tỉ lệ nền: khi kết quả xét nghiệm được trình bày trước tòa mà bỏ qua tỉ lệ nền của dân số chung.",
+      "variant": "Vụ án Sally Clark năm 1998 là ví dụ tai tiếng nhất: chuyên gia Sir Roy Meadow khai rằng xác suất hai trẻ trong một gia đình chết vì hội chứng đột tử ở trẻ sơ sinh là khoảng 1 trên 73 triệu, con số này được tính bằng cách nhân xác suất của từng ca như thể chúng độc lập với nhau. Cách tính đó bị chỉ trích vì bỏ qua tỉ lệ nền thực tế đo được từ dữ liệu lịch sử, và vụ án trở thành bài học về việc lạm dụng thống kê trước tòa.",
+      "why_it_matters": "Nó cho thấy một con số thống kê trình bày sai trước tòa có thể góp phần kết tội oan, dù phép tính từng bước trông có vẻ chặt chẽ. Vì vậy các tòa án và chuyên gia pháp y ngày nay phải trình bày xác suất kèm tỉ lệ nền thay vì chỉ đưa ra một con số gây sốc.",
+      "related_ids": [
+        "NL-030"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-032",
+    "deep_dive": {
+      "origin": "Chưa rõ ai mô tả lần đầu vì bài Wikipedia không nêu tên người đó. Tên gọi ngụy biện Monte Carlo bắt nguồn từ một đêm năm 1913 ở sòng bạc Monte Carlo, khi bánh xe roulette quay ra màu đen 26 lần liên tiếp và nhiều người đổ xô đặt đỏ vì tin rằng đỏ đã đến lúc phải ra.",
+      "variant": "Biến thể đối xứng của nó là ngụy biện tay nóng (hot-hand fallacy): sau chuỗi thắng liên tiếp, người ta lại tin rằng thắng sẽ tiếp tục, ngược hẳn với suy nghĩ đã đến lúc thua của con bạc. Bài còn bàn tới vị trí đảo ngược: sau chuỗi thua, một con bạc có thể cho rằng mặt ngửa đã trở nên có khả năng hơn, và đó là kết luận Bayes hợp lý nếu đồng xu có thể không công bằng, chứ không phải ngụy biện.",
+      "why_it_matters": "Nó phơi bày xung đột giữa hai trực giác đúng một nửa: hồi quy về trung bình là có thật, nhưng nó không thay đổi xác suất của từng lần tung độc lập. Vì vậy nó được dùng để dạy về tính độc lập thống kê và để giải thích nhiều hành vi phi lý trong cờ bạc lẫn thị trường tài chính.",
+      "related_ids": [],
+      "unverified": [
+        "origin"
+      ]
+    }
+  },
+  {
+    "id": "NL-033",
+    "deep_dive": {
+      "origin": "Bài toán có gốc ít nhất từ năm 1943, khi nhà toán học Bỉ Maurice Kraitchik nêu một câu đố về hai người đàn ông so sánh cà vạt trong cuốn Recreational Mathematics. Martin Gardner viết về nghịch lý cà vạt lần đầu trong chuyên mục Mathematical Games tháng 1 năm 1958, và bài toán hai phong bì là biến thể sau này của nó.",
+      "variant": "Biến thể nổi tiếng nhất là trò ví tiền trong cuốn Aha Gotcha (1982) của Gardner: hai người cùng giàu so ví, ai ít tiền hơn thì được lấy ví của người kia. Một biến thể bất đối xứng khác là bài toán Ali Baba của Barry Nalebuff: phong bì A được lấp tiền trước, rồi tung đồng xu để quyết định phong bì B chứa một nửa hay gấp đôi số đó.",
+      "why_it_matters": "Nó là bài kiểm tra sắc bén cho lý thuyết quyết định và cách hiểu xác suất theo Bayes, vì lập luận đổi bao giờ cũng lời trông chặt chẽ nhưng dẫn tới kết luận vô lý. Vì vậy nó buộc các nhà lý thuyết phải làm rõ khi nào kỳ vọng toán học được phép dùng và khi nào một phân phối xác suất là nghịch lý.",
+      "related_ids": [
+        "NL-026",
+        "NL-035",
+        "NL-036"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-034",
+    "deep_dive": {
+      "origin": "Bài toán được Arnold Zuboff nêu ra lần đầu trong công trình chưa xuất bản vào giữa thập niên 1980, rồi được Adam Elga phân tích trong bài báo có ảnh hưởng lớn. Tên gọi Người đẹp ngủ trong rừng do Robert Stalnaker đặt, và nó được thảo luận rộng rãi lần đầu trên nhóm Usenet rec.puzzles năm 1999.",
+      "variant": "Cuộc tranh luận nổi tiếng nhất chia làm hai phe: phe một phần ba (thirder) của Elga cho rằng xác suất đồng xu ra mặt ngửa khi tỉnh dậy là 1/3, còn phe một phần hai (halfer) của David Lewis giữ nguyên 1/2 vì nàng không nhận được thông tin mới nào về đồng xu. Tới nay vẫn chưa có đáp án được đồng thuận, và một bài báo của Peter Winkler năm 2017 tiếp tục đào sâu cả hai phía.",
+      "why_it_matters": "Nó buộc lý thuyết xác suất phải trả lời câu hỏi khó: niềm tin của một người nên thay đổi thế nào khi chính họ không biết mình đang ở lần tỉnh dậy thứ mấy. Vì vậy nó trở thành bài kiểm tra chuẩn cho các lý thuyết về niềm tin tự định vị và trí nhớ không hoàn hảo trong lý thuyết quyết định.",
+      "related_ids": [],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-035",
+    "deep_dive": {
+      "origin": "Dạng đầu tiên của bài toán xuất hiện ít nhất từ năm 1959, khi Martin Gardner đăng nó trong chuyên mục Mathematical Games trên tạp chí Scientific American số tháng 5 năm 1959. Gardner đưa đáp án 1/2 và 1/3 cho hai cách hỏi, nhưng sau đó thừa nhận câu hỏi thứ hai mơ hồ và đáp án có thể là 1/2 tùy cách thông tin được đưa ra.",
+      "variant": "Biến thể nổi tiếng nhất là cậu bé sinh vào thứ Ba: chỉ cần thêm chi tiết đứa bé trai sinh vào thứ Ba, đáp án lại thay đổi tùy theo quy trình chọn lọc nào đã tạo ra thông tin đó. Tính mơ hồ này được Maya Bar-Hillel, Ruma Falk và Raymond Nickerson xác nhận, và một nghiên cứu cho thấy chỉ cần đổi cách diễn đạt thì tỉ lệ sinh viên MBA trả lời 1/2 nhảy từ 85% xuống 39%.",
+      "why_it_matters": "Nó cho thấy trong xác suất, cách một thông tin được chọn ra để nói cho bạn quan trọng không kém bản thân thông tin đó. Vì vậy nó được dùng để dạy về xác suất có điều kiện và cách đặt câu hỏi trong khảo sát, phỏng vấn.",
+      "related_ids": [
+        "NL-036",
+        "NL-037"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-036",
+    "deep_dive": {
+      "origin": "Nghịch lý do nhà toán học Joseph Bertrand nêu ra lần đầu trong cuốn Calcul des Probabilités năm 1889. Bài toán dùng ba hộp đựng xu vàng và xu bạc, và đáp án đúng 2/3 trông ngược trực giác vì nhiều người đoán 1/2.",
+      "variant": "Cách diễn đạt lại nổi tiếng nhất là phiên bản ngăn kéo: mỗi hộp có hai ngăn, một hộp hai ngăn vàng, một hộp hai ngăn bạc, một hộp một vàng một bạc. Khi mở một ngăn thấy xu vàng, nhiều người vẫn đoán 1/2, nhưng một khảo sát trong bài cho thấy trong 53 sinh viên chỉ có 3 người trả lời đúng 2/3, còn 35 người trả lời sai 1/2.",
+      "why_it_matters": "Nó là ví dụ chuẩn để dạy xác suất có điều kiện và tiên đề Kolmogorov, vì nó cho thấy việc đếm trường hợp phải đếm đúng đơn vị ngẫu nhiên là đồng xu, không phải đếm hộp. Vì vậy nó xuất hiện trong hầu hết giáo trình xác suất nhập môn.",
+      "related_ids": [
+        "NL-026",
+        "NL-037",
+        "NL-035"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-037",
+    "deep_dive": {
+      "origin": "Bài toán xuất hiện trong chuyên mục Mathematical Games của Martin Gardner trên tạp chí Scientific American năm 1959. Nó tương đương về mặt toán học với nghịch lý Monty Hall, chỉ thay xe hơi và dê bằng tự do và án tử hình.",
+      "variant": "Điểm xoắn nổi tiếng nhất nằm ở cách lý luận của tù nhân C: sau khi nghe tên B, A tưởng cơ hội sống của mình tăng từ 1/3 lên 1/2, nhưng thực ra cơ hội của A vẫn là 1/3 còn cơ hội của C mới tăng lên 2/3. Bài học là người cai ngục chắc chắn sẽ nêu tên một người khác nên lời của ông không cho A thêm thông tin gì về chính A.",
+      "why_it_matters": "Nó cho thấy thông tin chỉ có giá trị khi nó loại trừ được khả năng liên quan tới chính mình: nghe được một cái tên không đồng nghĩa với việc xác suất của mình thay đổi. Vì vậy nó được dùng cùng Monty Hall để dạy về thông tin và xác suất có điều kiện.",
+      "related_ids": [
+        "NL-026",
+        "NL-036"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-038",
+    "deep_dive": {
+      "origin": "Bài toán do Nicolas Bernoulli nêu trong thư gửi Pierre Raymond de Montmort ngày 9 tháng 9 năm 1713. Nghịch lý được đặt tên theo phân tích của em họ ông là Daniel Bernoulli, khi đó sống ở Saint Petersburg, công bố năm 1738 trong kỷ yếu của Viện Hàn lâm Khoa học Đế quốc Saint Petersburg.",
+      "variant": "Cách giải cổ điển nhất là lý thuyết kỳ vọng hữu dụng của chính Daniel Bernoulli: giá trị của tiền phải tính theo hữu dụng nó mang lại, và hữu dụng biên giảm dần khi giàu lên. Trước đó, Gabriel Cramer đã tìm ra một phần ý tưởng này từ năm 1728, còn năm 1777 Buffon tính rằng sau 29 ván sẽ không còn đủ tiền trong cả Vương quốc Pháp để trả cược.",
+      "why_it_matters": "Nó khai sinh ra lý thuyết hữu dụng kỳ vọng, nền tảng của kinh tế học hiện đại, vì nó chứng minh con người không quyết định theo kỳ vọng toán học thuần túy. Câu hỏi bạn sẵn sàng trả bao nhiêu để chơi tới nay vẫn được dùng để đo thái độ với rủi ro.",
+      "related_ids": [
+        "NL-039",
+        "NL-040"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-039",
+    "deep_dive": {
+      "origin": "John Maynard Keynes đã công bố một phiên bản của nghịch lý này từ năm 1921, nhưng Daniel Ellsberg mới là người phổ biến nó trong bài báo năm 1961 Risk, Ambiguity, and the Savage Axioms. Thí nghiệm gốc dùng hai bình đựng 100 bi: bình A có đúng 50 bi đỏ và 50 bi đen, bình B có tỉ lệ đỏ-đen không biết trước.",
+      "variant": "Biến thể nổi tiếng thứ hai là thí nghiệm một bình ba màu, cùng với thí nghiệm hai bình hai màu, đều cho cùng kết quả: người chơi thích đặt cược vào bình có rủi ro đo được dù bình kia có thể mang lại hữu dụng cao hơn. Kết quả này được xem là bằng chứng của ác cảm mơ hồ (ambiguity aversion), tức là thích rủi ro biết rõ hơn rủi ro không biết rõ.",
+      "why_it_matters": "Nó chứng minh con người không chỉ sợ rủi ro mà còn sợ sự không biết, và điều đó mâu thuẫn với lý thuyết hữu dụng chủ quan của Savage. Vì vậy nó trở thành bằng chứng kinh điển chống lại lý thuyết hữu dụng kỳ vọng chủ quan và là cơ sở cho các mô hình quyết định trong mơ hồ.",
+      "related_ids": [
+        "NL-038",
+        "NL-040"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-040",
+    "deep_dive": {
+      "origin": "Maurice Allais trình bày bài toán lần đầu năm 1952 trước các nhà kinh tế tại một hội nghị ở Paris, và bài toán được thiết kế để cho thấy lựa chọn thực tế mâu thuẫn với lý thuyết hữu dụng kỳ vọng. Hầu hết người được hỏi chọn 1A trước 1B nhưng lại chọn 2B trước 2A, dù hai cặp lựa chọn chỉ khác nhau ở một tỉ lệ nhỏ.",
+      "variant": "Biến thể quan trọng nhất là cách sắp xếp ba xổ số L1, L2, L3: khi giải thưởng lớn nhất tăng lên, người chơi đổi lựa chọn để giảm rủi ro thất vọng, cho thấy họ quan tâm tới hối tiếc chứ không chỉ kỳ vọng. Khó khăn này sinh ra hàng loạt lý thuyết thay thế, nổi bật là lý thuyết triển vọng (prospect theory) của Kahneman và Tversky.",
+      "why_it_matters": "Nó là cú đánh trực diện đầu tiên vào tiên đề độc lập của lý thuyết hữu dụng kỳ vọng, và là một trong những bằng chứng mở đường cho kinh tế học hành vi. Vì vậy nó vẫn được dùng làm bài kiểm tra chuẩn cho mọi mô hình quyết định dưới rủi ro.",
+      "related_ids": [
+        "NL-038",
+        "NL-039"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-041",
+    "deep_dive": {
+      "origin": "Bài toán do William Newcomb ở Phòng thí nghiệm Lawrence Livermore thuộc Đại học California tạo ra, được Robert Nozick phân tích lần đầu trong bài báo triết học năm 1969, rồi xuất hiện trên tạp chí Scientific American số tháng 3 năm 1974 trong chuyên mục của Martin Gardner. Người chơi phải chọn lấy chỉ hộp B mờ đục hay cả hai hộp, trong khi nhà tiên tri đã đoán trước lựa chọn của họ gần như chắc chắn.",
+      "variant": "Biến thể cực hạn được bàn nhiều nhất là khi nhà tiên tri không chỉ gần như chắc chắn mà hoàn toàn không thể sai: Nozick bênh vực việc chỉ lấy một hộp trong trường hợp cực hạn này, nhưng lấy cả hai hộp trong các trường hợp còn lại. Bài toán cũng thường được diễn đạt lại bằng ẩn dụ y khoa, một tổn thương não dự đoán được lựa chọn, để xem trực giác của ta có thay đổi không.",
+      "why_it_matters": "Nó chia đôi lý thuyết quyết định thành hai trường phái, quyết định theo bằng chứng và quyết định theo nhân quả, vì mỗi bên đều có lập luận tưởng như không thể bác bỏ. Vì vậy tới nay nó vẫn là bài toán chưa có đáp án đồng thuận và là phép thử cho mọi lý thuyết quyết định mới.",
+      "related_ids": [],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-042",
+    "deep_dive": {
+      "origin": "Bài toán do Merrill Flood và Melvin Dresher thiết kế năm 1950 trong lúc làm việc tại RAND Corporation, khi họ mời nhà kinh tế Armen Alchian và nhà toán học John Williams chơi 100 ván và thấy cả hai thường hợp tác. Albert Tucker sau đó đặt tên thế lưỡng nan của tù nhân bằng cách diễn đạt phần thưởng dưới dạng án tù.",
+      "variant": "Biến thể có ảnh hưởng nhất là thế lưỡng nan lặp lại: John Nash nhận xét hành vi hợp lý trong bản lặp lại khác hẳn bản một ván, vì hợp tác có thể nảy sinh khi hai bên còn gặp lại nhau. Robert Axelrod tổ chức giải đấu nổi tiếng về bản lặp lại này trong cuốn The Evolution of Cooperation (1984), và chiến lược thắng cuộc là ăn miếng trả miếng (tit for tat) của Anatol Rapoport, chỉ vỏn vẹn bốn dòng BASIC.",
+      "why_it_matters": "Nó là mô hình nền tảng của lý thuyết trò chơi cho mọi tình huống mà hợp tác có lợi cho cả hai nhưng phản bội lại có lợi cho từng người, nên được dùng trong kinh tế, sinh học tiến hóa và chính trị học. Vì vậy nó xuất hiện trong hầu hết giáo trình về chiến lược và ra quyết định.",
+      "related_ids": [
+        "NL-043"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-043",
+    "deep_dive": {
+      "origin": "Nghịch lý được nhà toán học Đức Dietrich Braess phát hiện và đặt tên năm 1968, khi ông làm mô hình giao thông tại Đại học Ruhr. Tiền lệ gần nhất là Arthur Cecil Pigou, người năm 1920 đã dùng hai con đường để minh họa việc tài xế tự chọn đường có thể tạo ra phân bổ kém hiệu quả.",
+      "variant": "Ví dụ thực tế nổi tiếng nhất là ở Seoul: giao thông quanh thành phố chạy nhanh hơn sau khi xa lộ Cheonggye bị dỡ bỏ để khôi phục suối Cheonggyecheon. Tương tự, ở Stuttgart năm 1969 giao thông không cải thiện cho tới khi một đoạn đường mới xây bị đóng lại, và năm 1990 việc đóng tạm phố 42 ở Manhattan nhân Ngày Trái Đất cũng làm giảm tắc nghẽn.",
+      "why_it_matters": "Nó chứng minh thêm đường chưa chắc đã giảm kẹt xe, đôi khi bớt đường mới là cách tối ưu, nên nó thay đổi cách quy hoạch giao thông và cả thiết kế lưới điện. Bài toán còn cho thấy cân bằng Nash có thể tệ hơn nhiều so với phân bổ tối ưu cho toàn hệ thống.",
+      "related_ids": [
+        "NL-050",
+        "NL-042"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "id": "NL-044",
+    "deep_dive": {
+      "origin": "Nghịch lý do Juan Parrondo phát hiện năm 1996, trong lúc ông phân tích bánh xe Brownian (Brownian ratchet), cỗ máy tưởng tượng được cho là rút năng lượng từ chuyển động nhiệt ngẫu nhiên, do nhà vật lý Richard Feynman phổ biến. Hai trò tung xu đều thua nhà cái nếu chơi riêng, nhưng xen kẽ nhau lại thành chiến lược thắng.",
+      "variant": "Ví dụ minh họa nổi tiếng nhất là mô hình răng cưa: những viên bi lăn ngẫu nhiên trên mặt phẳng răng cưa có thể dần dần leo lên, tương tự cách xen kẽ hai trò chơi khiến người chơi ở lại lâu hơn trong các trạng thái thuận lợi của trò B. Điều thú vị là các chiến lược thua kết hợp thành thắng đã được nghiên cứu trong sinh học từ trước khi Parrondo công bố nghịch lý.",
+      "why_it_matters": "Nó cho thấy thua cộng thua có thể thành thắng khi xen kẽ làm thay đổi phân bổ trạng thái của hệ, một ý tưởng có ứng dụng từ sinh học tới vật lý. Đồng thời nó nhắc nhở rằng nghịch lý biến mất khi phân tích chặt chẽ, tức là nó dạy cách kiểm tra giả định ẩn sau trực giác.",
+      "related_ids": [],
+      "unverified": []
+    }
+  }
+]

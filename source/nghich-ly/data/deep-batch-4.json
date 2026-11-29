@@ -1,0 +1,306 @@
+[
+  {
+    "deep_dive": {
+      "origin": "Ý tưởng do nhà toán học David Hilbert nêu trong bài giảng năm 1924–1925 có tựa đề \"Über das Unendliche\", rồi được George Gamow phổ biến rộng rãi qua cuốn sách One Two Three... Infinity xuất bản năm 1947.",
+      "related_ids": [
+        "NL-074",
+        "NL-069",
+        "NL-068"
+      ],
+      "unverified": [],
+      "variant": "Biến thể mạnh nhất là đón vô số đoàn xe, mỗi đoàn chở vô số hành khách: dùng phương pháp lũy thừa số nguyên tố (khách phòng i chuyển sang phòng 2^i, đoàn thứ c dùng lũy thừa của số nguyên tố lẻ thứ c) hoặc phương pháp đan xen chữ số để xếp mọi người vào phòng. Thậm chí có thể thêm tầng phà vô hạn, mỗi phà chở vô số đoàn xe.",
+      "why_it_matters": "Nó cho thấy tập vô hạn có tập con thực sự mà vẫn cùng lực lượng với toàn bộ tập: số phòng lẻ nhiều bằng tổng số phòng. Đó là hình ảnh trực quan nổi tiếng nhất cho lý thuyết tập hợp đếm được và số đếm được aleph-0 của Cantor."
+    },
+    "id": "NL-067"
+  },
+  {
+    "deep_dive": {
+      "origin": "Thí nghiệm tư duy do triết gia người Anh James F. Thomson nêu năm 1954 trong bài báo \"Tasks and Super-Tasks\" trên tạp chí Analysis, nhằm phân tích khả năng hoàn thành một siêu nhiệm vụ (supertask).",
+      "related_ids": [
+        "NL-072",
+        "NL-069",
+        "NL-075"
+      ],
+      "unverified": [],
+      "variant": "Đèn Thomson gắn chặt với chuỗi Grandi 1 − 1 + 1 − 1 + ...: tổng riêng dao động 1, 0, 1, 0 không hội tụ. Các phương pháp tổng quát (như tổng Cesàro hay tổng Abel) có thể gán cho chuỗi giá trị 1/2 — nhưng Thomson đáp lại rằng \"đèn nửa sáng\" là điều vô nghĩa.",
+      "why_it_matters": "Nó phân biệt siêu nhiệm vụ với chuỗi toán học: không có phương pháp nào xác định được trạng thái của đèn sau khi vô số lần bật tắt đã xong. Paul Benacerraf phản biện năm 1962 rằng trạng thái cuối vốn không suy ra được từ các trạng thái trước đó."
+    },
+    "id": "NL-068"
+  },
+  {
+    "deep_dive": {
+      "origin": "Bài toán do nhà toán học John E. Littlewood mô tả lần đầu trong cuốn Littlewood's Miscellany năm 1953, rồi được Sheldon Ross mở rộng trong cuốn A First Course in Probability năm 1988.",
+      "related_ids": [
+        "NL-068",
+        "NL-072",
+        "NL-067"
+      ],
+      "unverified": [],
+      "variant": "Biến thể xác suất của Ross: nếu mỗi lần rút ngẫu nhiên một quả bóng trong bình thì xác suất một quả bóng cụ thể còn lại lúc 12 giờ là 0, nên bình trống với xác suất 1. Ngoài ra, tùy thứ tự rút bóng mà cuối cùng có thể còn lại đúng bất kỳ số bóng nào ta muốn.",
+      "why_it_matters": "Nó cho thấy việc \"hoàn thành vô số bước\" mâu thuẫn với trực giác: số bóng tăng ở mọi bước nhưng bình vẫn có thể trống rỗng. Các triết gia tranh luận bài toán thiếu xác định, hay bản thân siêu nhiệm vụ là không thể hoàn thành."
+    },
+    "id": "NL-069"
+  },
+  {
+    "deep_dive": {
+      "origin": "Hình học này do nhà vật lý và toán học người Ý Evangelista Torricelli nghiên cứu trong bài báo De solido hyperbolico acuto viết năm 1643, in trong tập Opera geometrica năm sau. Tên \"kèn Gabriel\" ám chỉ thiên thần Gabriel sẽ thổi kèn báo ngày phán xét.",
+      "related_ids": [
+        "NL-071",
+        "NL-074",
+        "NL-075"
+      ],
+      "unverified": [],
+      "variant": "Biến thể nổi tiếng là nghịch lý người thợ sơn: chiếc kèn có thể tích hữu hạn bằng pi nên chỉ cần lượng sơn hữu hạn để đổ đầy. Nhưng diện tích bề mặt vô hạn nên không đủ sơn để quét — thực ra chỉ là nghịch lý bề ngoài vì hai việc dùng hai định nghĩa \"sơn\" khác nhau.",
+      "why_it_matters": "Nó châm ngòi tranh luận lớn thế kỷ 17 về bản chất vô cực. Thomas Hobbes phản đối, John Wallis ủng hộ nhiệt tình, còn Isaac Barrow dùng nó để bác bỏ châm ngôn của Aristotle rằng \"không có tỉ lệ giữa hữu hạn và vô hạn\"."
+    },
+    "id": "NL-070"
+  },
+  {
+    "deep_dive": {
+      "origin": "Stefan Banach và Alfred Tarski công bố trong bài báo năm 1924. Công trình dựa trên tập không đo được của Giuseppe Vitali (1905) và nghịch lý mặt cầu của Felix Hausdorff (1914).",
+      "related_ids": [
+        "NL-067",
+        "NL-070"
+      ],
+      "unverified": [],
+      "variant": "Dạng mạnh nhất nói hai vật thể \"hợp lý\" bất kỳ đều có thể cắt ra ráp thành nhau, thường diễn đạt là \"một hạt đậu có thể cắt nhỏ rồi ráp thành Mặt Trời\". Việc nhân đôi quả cầu chỉ cần 5 mảnh, không thể ít hơn.",
+      "why_it_matters": "Nó chứng minh không thể định nghĩa một độ đo cộng tính hữu hạn và bất biến trên mọi tập con của không gian Euclid ba chiều. Đồng thời nó thúc đẩy lý thuyết nhóm amenability của von Neumann và tranh luận về tiên đề lựa chọn, vì chứng minh bắt buộc phải dùng tiên đề này."
+    },
+    "id": "NL-071"
+  },
+  {
+    "deep_dive": {
+      "origin": "Thuật ngữ \"supertask\" do triết gia James F. Thomson đặt ra; mối quan tâm tới nó bắt nguồn từ Zeno xứ Elea, người cho rằng chuyển động là không thể vì muốn đi từ A tới B phải hoàn thành vô số bước đi qua các nửa quãng đường.",
+      "related_ids": [
+        "NL-068",
+        "NL-069",
+        "NL-063"
+      ],
+      "unverified": [],
+      "variant": "Nghịch lý Grim Reaper của David Chalmers, lấy cảm hứng từ Benardete: vô số thần chết hẹn giết bạn vào các thời điểm càng lúc càng gần 12 giờ trưa. Nhưng không thần chết nào có thể ra tay trước, vì thần chết sau sẽ đến sớm hơn — nên bạn vừa không thể sống qua 12 giờ, vừa không thể bị giết.",
+      "why_it_matters": "Nếu siêu nhiệm vụ khả thi, một máy Turing siêu thời gian có thể quyết định giả thuyết Goldbach bằng cách vét cạn trong thời gian hữu hạn, mâu thuẫn với luận đề Church–Turing. Nghịch lý Grim Reaper còn được dùng để lập luận về quá khứ hữu hạn trong luận chứng Kalam."
+    },
+    "id": "NL-072"
+  },
+  {
+    "deep_dive": {
+      "origin": "Hồi quy vô hạn là một lập luận triết học lâu đời, không gắn với một tác giả hay năm khởi xướng cụ thể nào trong bài viết. Các ví dụ nổi tiếng được nêu gồm lập luận vũ trụ học, Bradley's regress và các nghịch lý của Zeno.",
+      "related_ids": [
+        "NL-063",
+        "NL-064"
+      ],
+      "unverified": [],
+      "variant": "Ví dụ \"rùa cõng rùa\": để giải thích Trái Đất không rơi, người ta đặt nó lên lưng một con rùa khổng lồ, rồi để giải thích con rùa không rơi lại cần một con rùa lớn hơn nữa, cứ thế vô hạn. Giải thích cục bộ thì ổn, nhưng giải thích toàn cục thì thất bại.",
+      "why_it_matters": "Nó là vũ khí lập luận hai chiều. Nó vừa dùng để bác bỏ một lý thuyết (nếu lý thuyết dẫn tới hồi quy ác tính), vừa dùng để ủng hộ lý thuyết (luận chứng vũ trụ học cho rằng cần một nguyên nhân đầu tiên để tránh chuỗi nguyên nhân vô hạn)."
+    },
+    "id": "NL-073"
+  },
+  {
+    "deep_dive": {
+      "origin": "Galileo Galilei nêu nghịch lý trong tác phẩm khoa học cuối cùng Two New Sciences năm 1638, qua cuộc đối thoại giữa Salviati và Simplicio. Ý tưởng không mới với Galileo: khoảng năm 1302, Duns Scotus đã so sánh số chẵn với toàn bộ các số.",
+      "related_ids": [
+        "NL-067",
+        "NL-071"
+      ],
+      "unverified": [],
+      "variant": "Trong sách, Salviati chỉ ra tỉ lệ số chính phương càng lúc càng nhỏ: tới 100 có 10 số chính phương (1/10), tới 10.000 chỉ còn 1/100, tới 1 triệu chỉ còn 1/1000. Vậy mà trong vô hạn, số chính phương vẫn \"nhiều bằng\" toàn bộ các số.",
+      "why_it_matters": "Galileo kết luận \"ít hơn, bằng nhau, lớn hơn\" chỉ áp dụng cho lượng hữu hạn. Đến thế kỷ 19, Cantor xây dựng khung so sánh tập vô hạn bằng song ánh, cho thấy có những tập vô hạn thực sự lớn hơn những tập vô hạn khác."
+    },
+    "id": "NL-074"
+  },
+  {
+    "deep_dive": {
+      "origin": "Chuỗi mang tên nhà toán học, triết gia và linh mục người Ý Guido Grandi, người trình bày chuỗi này trong công trình năm 1703. Các cách đặt dấu ngoặc cho ra 0, 1 hoặc 1/2 đã gây ra tranh cãi \"vô tận và dữ dội\" giữa các nhà toán học thế kỷ 18.",
+      "related_ids": [
+        "NL-068",
+        "NL-067"
+      ],
+      "unverified": [],
+      "variant": "Biến thể đáng chú ý là phản bác của Jean-Charles Callet với Euler: coi chuỗi là giá trị của cấp số nhân 1/(1+x) tại x = 1 thì được 1/2, nhưng coi là giá trị của một chuỗi khác (1+x)/(1+x+x^2) thì lại được 2/3. Cùng một chuỗi mà trực giác cho hai đáp án khác nhau.",
+      "why_it_matters": "Tranh cãi quanh chuỗi Grandi thúc đẩy định nghĩa chặt chẽ về hội tụ và các phương pháp tổng quát như tổng Cesàro (Ernesto Cesàro, 1890) và tổng Abel. Nó đồng thời trở thành ví dụ kinh điển dạy rằng không thể tùy ý đổi thứ tự hay đặt dấu ngoặc với chuỗi phân kỳ."
+    },
+    "id": "NL-075"
+  },
+  {
+    "deep_dive": {
+      "origin": "Enrico Fermi buột miệng hỏi \"Nhưng mọi người đâu hết rồi?\" trong bữa trưa ở Los Alamos năm 1950 với Emil Konopinski, Edward Teller và Herbert York. Ý tưởng tương tự đã xuất hiện sớm hơn ở Fontenelle (1686), Jules Verne (1865) và nhà khoa học tên lửa Konstantin Tsiolkovsky (1933).",
+      "related_ids": [
+        "NL-078"
+      ],
+      "unverified": [],
+      "variant": "Một lời giải nổi tiếng là giả thuyết vườn thú của John Ball: người ngoài hành tinh cố tình cách ly loài người để bảo vệ sự phát triển văn hóa độc lập của chúng ta. Cách tiếp cận hệ thống hơn là phương trình Drake do Frank Drake đề xuất năm 1961 để ước tính số nền văn minh trong dải Ngân Hà.",
+      "why_it_matters": "Nghịch lý định hình chương trình tìm kiếm trí tuệ ngoài Trái Đất (SETI): Michael Hart năm 1975 phân loại bốn nhóm lời giải. Tranh luận quanh nó từng khiến Thượng nghị sĩ William Proxmire thúc đẩy cắt ngân sách NASA cho SETI năm 1981."
+    },
+    "id": "NL-076"
+  },
+  {
+    "deep_dive": {
+      "origin": "Chưa rõ người nêu ra, năm và bối cảnh — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "related_ids": [
+        "NL-079",
+        "NL-080"
+      ],
+      "unverified": [
+        "origin",
+        "variant",
+        "why_it_matters"
+      ],
+      "variant": "Chưa rõ biến thể hay nhất — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "why_it_matters": "Chưa rõ vì sao quan trọng — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429)."
+    },
+    "id": "NL-077"
+  },
+  {
+    "deep_dive": {
+      "origin": "Chưa rõ người nêu ra, năm và bối cảnh — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "related_ids": [
+        "NL-076"
+      ],
+      "unverified": [
+        "origin",
+        "variant",
+        "why_it_matters"
+      ],
+      "variant": "Chưa rõ biến thể hay nhất — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "why_it_matters": "Chưa rõ vì sao quan trọng — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429)."
+    },
+    "id": "NL-078"
+  },
+  {
+    "deep_dive": {
+      "origin": "Chưa rõ người nêu ra, năm và bối cảnh — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "related_ids": [
+        "NL-077",
+        "NL-080"
+      ],
+      "unverified": [
+        "origin",
+        "variant",
+        "why_it_matters"
+      ],
+      "variant": "Chưa rõ biến thể hay nhất — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "why_it_matters": "Chưa rõ vì sao quan trọng — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429)."
+    },
+    "id": "NL-079"
+  },
+  {
+    "deep_dive": {
+      "origin": "Chưa rõ người nêu ra, năm và bối cảnh — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "related_ids": [
+        "NL-079",
+        "NL-077"
+      ],
+      "unverified": [
+        "origin",
+        "variant",
+        "why_it_matters"
+      ],
+      "variant": "Chưa rõ biến thể hay nhất — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "why_it_matters": "Chưa rõ vì sao quan trọng — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429)."
+    },
+    "id": "NL-080"
+  },
+  {
+    "deep_dive": {
+      "origin": "Chưa rõ người nêu ra, năm và bối cảnh — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "related_ids": [
+        "NL-100",
+        "NL-082"
+      ],
+      "unverified": [
+        "origin",
+        "variant",
+        "why_it_matters"
+      ],
+      "variant": "Chưa rõ biến thể hay nhất — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429).",
+      "why_it_matters": "Chưa rõ vì sao quan trọng — chưa kiểm chứng được từ bài Wikipedia của mục này (xem báo cáo: browser.open bị giới hạn tốc độ 429)."
+    },
+    "id": "NL-081"
+  },
+  {
+    "deep_dive": {
+      "origin": "Thí nghiệm tư duy do nhà vật lý James Clerk Maxwell đề xuất năm 1867, lần đầu trong thư gửi Peter Guthrie Tait ngày 11/12/1867. Maxwell chỉ gọi nó là \"finite being\", còn tên \"demon\" do Lord Kelvin (William Thomson) đặt trong tạp chí Nature năm 1874.",
+      "related_ids": [
+        "NL-100",
+        "NL-081"
+      ],
+      "unverified": [],
+      "variant": "Phản biện nổi tiếng nhất của Leó Szilárd năm 1929: con quỷ phải đo tốc độ phân tử nên việc thu thập thông tin tốn năng lượng. Rolf Landauer (1961) và Charles Bennett (1982) chỉ ra rằng xóa thông tin trong bộ nhớ của quỷ mới là chỗ sinh entropy, tối thiểu kT ln2 nhiệt cho mỗi bit.",
+      "why_it_matters": "Nó gắn nhiệt động lực học với lý thuyết thông tin và đặt nền cho nguyên lý Landauer, cơ sở của tính toán đảo ngược và giới hạn năng lượng của máy tính. Các phiên bản thực nghiệm như bẫy nguyên tử một chiều hay thiết bị nano của David Leigh năm 2007 đều tuân thủ định luật hai."
+    },
+    "id": "NL-082"
+  },
+  {
+    "deep_dive": {
+      "origin": "Hiệu ứng mang tên Erasto Mpemba, học sinh Tanzania, người năm 1963 ở trường Magamba (Tanganyika) nhận thấy hỗn hợp kem nóng đông nhanh hơn hỗn hợp lạnh. Ông hỏi Denis Osborne, hai người cùng thí nghiệm và công bố kết quả năm 1969.",
+      "related_ids": [
+        "NL-082"
+      ],
+      "unverified": [],
+      "variant": "Biến thể \"hiệu ứng Mpemba mạnh\" (strong Mpemba effect): với một số khoảng nhiệt độ khởi đầu, hệ nóng cân bằng nhanh hơn theo hàm mũ. Năm 2020 Kumar và Bechhoefer chứng minh thực nghiệm trên hệ keo đơn hạt, và năm 2022 cùng nhóm chứng minh cả \"hiệu ứng Mpemba ngược\".",
+      "why_it_matters": "Nó vẫn gây tranh cãi: nhiều thí nghiệm với nước không tái lập được, và Burridge–Linden (2016) kết luận không có bằng chứng ủng hộ quan sát có ý nghĩa với nước. Nhưng dạng tổng quát (hệ nóng cân bằng nhanh hơn hệ lạnh) đã được nghiên cứu trong cả hệ lượng tử và trở thành bài kiểm tra cho lý thuyết cân bằng nhiệt."
+    },
+    "id": "NL-083"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nghịch lý do nhà toán học Pháp Jean le Rond d'Alembert phát hiện năm 1752 khi làm bài toán giải thưởng của Viện Berlin năm 1749 về lực cản dòng chảy. Ông chứng minh dòng chảy thế không nhớt cho lực cản bằng 0 và để lại nghịch lý \"cho các nhà hình học tương lai làm sáng tỏ\" (1768).",
+      "related_ids": [
+        "NL-085"
+      ],
+      "unverified": [],
+      "variant": "Kirchhoff và Rayleigh cuối thế kỷ 19 thử cứu lý thuyết bằng mô hình dòng tách có vệt xoáy vô hạn sau vật thể, dự đoán hệ số cản của tấm phẳng là 0,88 trong khi thực nghiệm đo được 2,0. Mô hình bị bác vì vệt vô hạn mang động năng vô hạn.",
+      "why_it_matters": "Lời giải thực sự đến từ Ludwig Prandtl năm 1904 với lớp biên mỏng: ma sát nhớt dù rất nhỏ vẫn gây tách dòng và lực cản hình dạng. Nghịch lý này từng khiến kỹ sư thủy lực coi thường cơ học chất lỏng lý thuyết, và là nền tảng của khí động học hiện đại."
+    },
+    "id": "NL-084"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nhà khoa học người Flemish Simon Stevin là người đầu tiên giải thích nghịch lý này bằng toán học. Thí nghiệm thùng rượu nổi tiếng gắn với Blaise Pascal: đổ nước vào một ống dài cắm vào thùng kín khiến thùng vỡ, vì áp suất chỉ phụ thuộc vào chiều cao cột chất lỏng.",
+      "related_ids": [
+        "NL-084"
+      ],
+      "unverified": [],
+      "variant": "Sắp xếp mà Richard Glazebrook mô tả năm 1916 (ghi là của Pascal): vật nặng W đặt trên tấm ván diện tích A nằm trên túi chất lỏng nối với ống đứng tiết diện α. Đổ lượng nước nhỏ w xuống ống sẽ nâng được vật nặng theo công thức W = wA/α — nguyên lý của máy thủy lực.",
+      "why_it_matters": "Áp suất trong chất lỏng tĩnh chỉ phụ thuộc vào độ sâu, không phụ thuộc hình dạng bình hay lượng chất lỏng. Đó là nguyên lý nền của thủy lực học, cho phép nhân lực trong máy ép thủy lực, và là bài giảng kinh điển về áp suất."
+    },
+    "id": "NL-085"
+  },
+  {
+    "deep_dive": {
+      "origin": "Cyrus Levinthal nêu năm 1969 trong bài \"How to Fold Graciously\": một chuỗi polypeptide 100 gốc có tới 3^200 cấu hình khả dĩ (ước tính 10^300). Dò vét cạn sẽ lâu hơn tuổi vũ trụ, vậy mà protein gấp xong trong mili giây.",
+      "related_ids": [
+        "NL-087"
+      ],
+      "unverified": [],
+      "variant": "Lời giải là cảnh quan năng lượng hình phễu: protein trượt theo gradient năng lượng về trạng thái bền, với các tương tác cục bộ làm điểm mầm gấp. Christian Anfinsen chứng minh bằng thí nghiệm với ribonuclease A rằng protein tự gấp lại mà không cần máy móc tế bào.",
+      "why_it_matters": "Nghịch lý định hình cả lĩnh vực dự đoán cấu trúc protein: công cụ như AlphaFold dùng học máy để dự đoán cấu trúc, và nghịch lý Levinthal được trích ngay trang đầu tài liệu nền giải Nobel Hóa học 2024 (David Baker, Demis Hassabis, John M. Jumper)."
+    },
+    "id": "NL-086"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nhà thống kê và dịch tễ học người Anh Richard Peto nêu lần đầu năm 1977 khi tổng quan mô hình đa giai đoạn của ung thư. Tính theo từng tế bào, con người ít mắc ung thư hơn chuột nhiều, dù cá voi có gấp khoảng 1000 lần số tế bào của người mà tỉ lệ ung thư lại thấp hơn.",
+      "related_ids": [
+        "NL-086",
+        "NL-088"
+      ],
+      "unverified": [],
+      "variant": "Voi châu Phi có 20 bản sao gen ức chế khối u TP53 (voi châu Á 15–20, người và đa số động vật có vú chỉ 1 bản). Cá voi đầu cong có gen liên quan tuổi thọ, chuột chũi trụi lông có polysaccharide chặn khối u — mỗi loài tiến hóa cơ chế chống ung thư riêng.",
+      "why_it_matters": "Nghịch lý thúc đẩy lĩnh vực ung thư học so sánh: chuột biến đổi gen mang TP53 \"luôn bật\" giống voi thì ức chế khối u tốt hơn nhưng lão hóa sớm. Điều này gợi ý đánh đổi giữa chống ung thư và tuổi thọ — hướng nghiên cứu y học chống ung thư ở người."
+    },
+    "id": "NL-087"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nghịch lý do nhà sinh thái học G. Evelyn Hutchinson mô tả năm 1961 trên tạp chí American Naturalist: nhiều loài thực vật phù du cùng cạnh tranh vài nguồn tài nguyên hạn chế (ánh sáng, nitrat, phosphat, acid silicic, sắt) mà vẫn cùng tồn tại, trái với nguyên lý loại trừ cạnh tranh (định luật Gause).",
+      "related_ids": [
+        "NL-104"
+      ],
+      "unverified": [],
+      "variant": "Giả thuyết \"Kill the winner\" (bùng nổ rồi sụp đổ): khi một loài nở hoa bùng nổ, virus biển — sinh vật phong phú nhất đại dương — lây nhiễm và làm sụp đổ quần thể đó, tạo khoảng trống cho loài khác. Nhờ đó virus điều khiển đa dạng sinh học theo thời gian và không gian.",
+      "why_it_matters": "Nó buộc sinh thái học bỏ giả định môi trường đạt cân bằng: môi trường biển luôn biến động (dòng chảy hỗn loạn, chăn thả, biến động) nên không loài nào chiếm ưu thế vĩnh viễn. Đó là bài học nền tảng về đa dạng sinh học và lý thuyết trung tính thống nhất về đa dạng sinh học."
+    },
+    "id": "NL-088"
+  }
+]

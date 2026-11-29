@@ -1,0 +1,256 @@
+[
+  {
+    "deep_dive": {
+      "origin": "Hans Moravec nêu ra nghịch lý này năm 1988 trong cuốn Mind Children: máy tính dễ dàng đạt trình độ người lớn trong kiểm tra trí tuệ hay chơi cờ, nhưng lại khó bắt chước kỹ năng của một đứa trẻ một tuổi về tri giác và vận động. Ý tưởng cũng được Rodney Brooks, Marvin Minsky và những người khác trình bày trong thập niên 1980.",
+      "related_ids": [
+        "NL-097",
+        "NL-099"
+      ],
+      "unverified": [],
+      "variant": "Marvin Minsky nhấn mạnh rằng những kỹ năng khó tái tạo nhất chính là những kỹ năng nằm dưới mức ý thức, còn Steven Pinker viết năm 1994 rằng bài học chính sau 35 năm nghiên cứu AI là bài toán khó thì dễ còn bài toán dễ thì khó. Rodney Brooks thì đi xa hơn, xây dựng hướng đi mới gọi là Nouvelle AI: cỗ máy chỉ có cảm nhận và hành động, hoàn toàn không có suy luận như AI truyền thống.",
+      "why_it_matters": "Nó giải thích vì sao máy tính thắng cờ vua từ sớm nhưng robot vẫn loạng choạng khi đi lại hay cầm nắm đồ vật. Nó cũng định hướng cho robotics hiện đại chú trọng tri giác và vận động thay vì chỉ suy luận trừu tượng."
+    },
+    "id": "NL-089"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nhà tâm lý học người Mỹ Barry Schwartz nêu ra trong cuốn The Paradox of Choice – Why More Is Less, xuất bản năm 2004 bởi Harper Perennial (bản bìa mềm ra ngày 18 tháng 1 năm 2005). Luận điểm chính của sách là loại bỏ bớt lựa chọn có thể làm giảm đáng kể lo âu cho người mua sắm.",
+      "related_ids": [
+        "NL-009"
+      ],
+      "unverified": [],
+      "variant": "Biến thể nổi tiếng nhất là thí nghiệm của Sheena Iyengar (Đại học Columbia) và Mark Lepper (Đại học Stanford): khi đối diện với ít loại mứt hơn, người tham gia lại hài lòng hơn khi nếm thử. Schwartz cũng dựa trên phân biệt của Herbert Simon từ thập niên 1950 giữa người tối đa hóa (maximizer) luôn tìm lựa chọn tốt nhất và người thỏa mãn đủ (satisficer) chỉ cần đạt tiêu chuẩn của mình.",
+      "why_it_matters": "Nó thách thức giả định kinh tế cổ điển rằng càng nhiều lựa chọn càng tốt. Nó trở thành cơ sở cho thiết kế sản phẩm, siêu thị và ứng dụng ngày nay: ít lựa chọn hơn đôi khi lại làm khách hàng hài lòng và mua nhiều hơn."
+    },
+    "id": "NL-090"
+  },
+  {
+    "deep_dive": {
+      "origin": "Triết gia Karl Popper trình bày nghịch lý này trong cuốn The Open Society and Its Enemies (1945), ở phần ghi chú về nguyên tắc lãnh đạo. Ông lập luận rằng khoan dung vô hạn sẽ dẫn tới sự biến mất của khoan dung, vì những kẻ không khoan dung sẽ lợi dụng xã hội mở để phá hủy chính nó.",
+      "related_ids": [],
+      "unverified": [],
+      "variant": "John Rawls kết luận khác trong cuốn A Theory of Justice (1971): xã hội công bằng nên khoan dung với kẻ không khoan dung, chỉ tự vệ khi sự không khoan dung đe dọa trực tiếp tự do và ổn định. Herbert Marcuse thì đi hướng ngược lại trong bài Repressive Tolerance (1965): trong xã hội áp bức, khoan dung có thể chỉ là công cụ của kẻ mạnh để duy trì hiện trạng.",
+      "why_it_matters": "Nó đặt giới hạn cho tự do ngôn luận và dân chủ. Các nền dân chủ châu Âu hậu chiến đã dịch nghịch lý này thành học thuyết dân chủ phòng vệ, như Điều 18 và Điều 21(2) của Luật Cơ bản Đức cho phép tước quyền và cấm đảng chống dân chủ, trong khi Mỹ bảo vệ ngôn luận gần như tuyệt đối theo Tu chính án thứ nhất."
+    },
+    "id": "NL-091"
+  },
+  {
+    "deep_dive": {
+      "origin": "Thuật ngữ nghịch lý khoái lạc do triết gia công lợi Henry Sidgwick đặt ra trong cuốn The Methods of Ethics (1874). John Stuart Mill cũng mô tả ý này trong Tự truyện của mình: chỉ những ai không đặt hạnh phúc làm mục đích trực tiếp mới tìm thấy hạnh phúc.",
+      "related_ids": [
+        "NL-096"
+      ],
+      "unverified": [],
+      "variant": "Viktor Frankl viết trong Man's Search for Meaning rằng hạnh phúc không thể theo đuổi mà chỉ đến như tác dụng phụ của sự cống hiến cho một mục đích lớn hơn bản thân, và William Bennett ví hạnh phúc như một con mèo: càng gọi nó càng tránh, càng mặc kệ nó lại đến gần. Một biến thể khác là nghịch lý Easterlin trong kinh tế, khi thu nhập tăng mà hạnh phúc không tăng theo.",
+      "why_it_matters": "Nó phản bác chủ nghĩa khoái lạc ngây thơ và ảnh hưởng tới tâm lý học hạnh phúc hiện đại. Càng chăm chăm theo đuổi khoái lạc trực tiếp càng dễ phản tác dụng, còn tập trung vào mục đích và hoạt động có ý nghĩa lại mang hạnh phúc tới."
+    },
+    "id": "NL-092"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nghịch lý toàn năng có nguồn gốc thời Trung cổ, ít nhất từ thế kỷ 10 khi Saadia Gaon trả lời câu hỏi liệu quyền toàn năng của Chúa có bao gồm điều phi lý về logic hay không. Sau đó Averroes và Thomas Aquinas cùng bàn tới, còn Pseudo-Dionysius (trước năm 532) đã có phiên bản tiền thân: liệu Chúa có thể phủ nhận chính mình không.",
+      "related_ids": [
+        "NL-094"
+      ],
+      "unverified": [],
+      "variant": "Phiên bản nổi tiếng nhất là nghịch lý hòn đá: Chúa có thể tạo ra một hòn đá nặng đến mức chính Ngài cũng không nhấc nổi không? Các biến thể khác gồm tạo ra tam giác có tổng ba góc khác 180 độ, hay nhà tù mà chính Ngài không thoát được, và nghịch lý liên quan: lực không thể cưỡng lại gặp vật không thể lay chuyển thì sao.",
+      "why_it_matters": "Nó buộc thần học phải định nghĩa lại toàn năng, thường giới hạn ở những gì khả thi về logic như Augustine và Aquinas lập luận. Nó cũng trở thành một trong những lập luận vô thần kinh điển, đồng thời đặt câu hỏi về quan hệ giữa Chúa và các quy luật logic."
+    },
+    "id": "NL-093"
+  },
+  {
+    "deep_dive": {
+      "origin": "Cách trình bày nổi tiếng nhất của vấn đề cái ác được gán cho triết gia Hy Lạp Epicurus (341–270 TCN), được David Hume tóm tắt thành ba câu hỏi: Chúa muốn ngăn cái ác nhưng không làm được thì bất lực, làm được nhưng không muốn thì độc ác, vừa muốn vừa làm được thì cái ác từ đâu ra? Bài báo còn ghi nhận cách đặt vấn đề còn sớm hơn trong kinh Phật Majjhima Nikaya, thế kỷ 6–5 TCN.",
+      "related_ids": [
+        "NL-093"
+      ],
+      "unverified": [],
+      "variant": "Vấn đề được chia thành hai dạng: dạng logic cho rằng Chúa và cái ác không thể cùng tồn tại, và dạng bằng chứng của William Rowe cho rằng có những đau khổ dữ dội mà Chúa toàn năng có thể ngăn mà không mất đi điều tốt lớn hơn. Vấn đề còn mở rộng sang đau khổ của động vật, gọi là vấn đề Darwin về cái ác, khi Charles Darwin tự băn khoăn về sự tàn nhẫn của tự nhiên.",
+      "why_it_matters": "Đây là thách thức trung tâm của triết học tôn giáo và thần học suốt hơn 2.000 năm, sinh ra cả ngành biện hộ cho Chúa (theodicy). Nó buộc người tin phải làm rõ ba thuộc tính toàn năng, toàn thiện và toàn tri của Chúa."
+    },
+    "id": "NL-094"
+  },
+  {
+    "deep_dive": {
+      "origin": "Derek Parfit nêu ra nghịch lý này trong cuốn Reasons and Persons (1984). Ông tưởng tượng một cỗ máy dịch chuyển ghi lại cấu trúc phân tử của một người, truyền tới Sao Hỏa với tốc độ ánh sáng rồi tái tạo lại từ vật liệu địa phương — người bước ra có còn là chính mình không?",
+      "related_ids": [
+        "NL-001"
+      ],
+      "unverified": [],
+      "variant": "Bản nâng cấp của Parfit còn xoắn hơn: máy không hủy bản gốc mà tạo ra vô số bản sao, ai cũng khẳng định mình là người bước vào máy. Nhà văn khoa học viễn tưởng Stanisław Lem đã mô tả vấn đề tương tự từ năm 1957 trong Dialogs và Chuyến đi thứ mười bốn, còn Thomas Reid đã đặt câu hỏi tương tự trong thư gửi Lord Kames năm 1775.",
+      "why_it_matters": "Nó làm lung lay trực giác về bản sắc cá nhân. Parfit kết luận điều quan trọng không phải là cùng một người mà là liên hệ tâm lý như ký ức và tính cách, và từ đó suy ra cả hệ quả đạo đức, chẳng hạn việc hút thuốc có thể coi là xâm phạm quyền của bản thân tương lai."
+    },
+    "id": "NL-095"
+  },
+  {
+    "deep_dive": {
+      "origin": "Robert Nozick nêu ra cỗ máy trải nghiệm trong cuốn Anarchy, State, and Utopia (1974) để bác bỏ chủ nghĩa khoái lạc. Ông tưởng tượng một cỗ máy kích thích não bộ tạo ra mọi trải nghiệm khoái lạc mà người trong máy không phân biệt được với đời thực — liệu bạn có chọn cắm vào máy không?",
+      "related_ids": [
+        "NL-092"
+      ],
+      "unverified": [],
+      "variant": "Joshua Greene lật ngược kịch bản: bạn tỉnh dậy năm 2659 và được cho biết cuộc đời bạn vốn đã là một chương trình máy trải nghiệm — bạn có muốn tiếp tục không? Felipe de Brigard hỏi 72 sinh viên Mỹ có muốn rút khỏi máy không: 54% muốn rút khi không biết gì về đời thực, nhưng chỉ 13% muốn rút khi được bảo đời thực của họ là tù nhân.",
+      "why_it_matters": "Nó chứng minh khoái lạc không phải giá trị duy nhất của con người, vì ta còn muốn thực sự làm việc, muốn trở thành một con người nào đó và tiếp xúc với thực tại. Thí nghiệm này vẫn là thước đo kinh điển khi tranh luận về thực tế ảo, metaverse và trí tuệ nhân tạo ngày nay."
+    },
+    "id": "NL-096"
+  },
+  {
+    "deep_dive": {
+      "origin": "John Searle trình bày lập luận căn phòng tiếng Trung năm 1980 trong bài Minds, Brains, and Programs trên tạp chí Behavioral and Brain Sciences. Ông tưởng tượng một người trong phòng làm theo sách hướng dẫn để trả lời thư tiếng Trung mà không hiểu tiếng Trung, giống như máy tính chạy chương trình chỉ mô phỏng sự hiểu biết.",
+      "related_ids": [
+        "NL-089",
+        "NL-098"
+      ],
+      "unverified": [],
+      "variant": "Tiền thân của lập luận này có từ Leibniz năm 1713, khi ông tưởng tượng bộ não phóng to bằng cối xay vẫn không thấy được tri giác. Anatoly Dneprov năm 1961 cho cả một sân vận động người đóng vai trò mạch điện để dịch câu tiếng Bồ Đào Nha, còn Ned Block năm 1978 tưởng tượng toàn bộ dân Trung Quốc cùng mô phỏng một bộ não, gọi là bộ não Trung Quốc.",
+      "why_it_matters": "Đây là lập luận triết học được thảo luận nhiều nhất trong khoa học nhận thức 25 năm qua, thách thức chủ nghĩa chức năng và giả thuyết AI mạnh. Nó nay lại nóng lên khi các mô hình ngôn ngữ lớn như ChatGPT đặt lại câu hỏi máy có thực sự hiểu hay chỉ đang mô phỏng."
+    },
+    "id": "NL-097"
+  },
+  {
+    "deep_dive": {
+      "origin": "Frank Jackson nêu ra lập luận tri thức trong bài Epiphenomenal Qualia (1982), mở rộng trong What Mary Didn't Know (1986). Ông tưởng tượng Mary, nhà khoa học sống trong thế giới đen trắng, biết mọi sự thật vật lý về màu sắc nhưng chưa từng thấy màu đỏ — khi bước ra ngoài, cô có học được điều gì mới không?",
+      "related_ids": [
+        "NL-097",
+        "NL-099"
+      ],
+      "unverified": [],
+      "variant": "Tiền thân gồm tổng lãnh thiên thần của C. D. Broad, người biết mọi cấu trúc vi mô của amoniac nhưng không thể đoán được mùi của nó, và Thomas Nagel với câu hỏi làm dơi thì như thế nào. Phản biện nổi tiếng nhất là giả thuyết khả năng của Nemirow và Lewis: Mary chỉ thu được khả năng tưởng tượng trải nghiệm, không phải tri thức mới.",
+      "why_it_matters": "Nó là đòn tấn công kinh điển vào chủ nghĩa vật lý: nếu Mary học được điều mới thì phải có sự thật phi vật lý, và nó vẫn định hình tranh luận về qualia, ý thức và giới hạn của khoa học thần kinh. Trớ trêu thay, chính Jackson tới năm 2023 đã tuyên bố không còn chấp nhận lập luận của mình."
+    },
+    "id": "NL-098"
+  },
+  {
+    "deep_dive": {
+      "origin": "Thuật ngữ zombie triết học được Robert Kirk dùng lần đầu năm 1974, còn David Chalmers phát triển và phổ biến ý tưởng này trong cuốn The Conscious Mind (1996). Các lập luận tương tự đã được Thomas Nagel nêu năm 1970 và 1974, và Saul Kripke nêu trong các lập luận modal chống lại chủ nghĩa vật lý.",
+      "related_ids": [
+        "NL-098",
+        "NL-097"
+      ],
+      "unverified": [],
+      "variant": "Có nhiều loại zombie trong các thí nghiệm tưởng tượng: zombie hành vi không phân biệt được về hành vi, zombie thần kinh có não người và không phân biệt được về sinh lý, và zombie vô hồn thiếu linh hồn. Phiên bản cực đoan nhất của Chalmers là cả một thế giới zombie: giống hệt thế giới này về mặt vật lý nhưng hoàn toàn không có trải nghiệm ý thức.",
+      "why_it_matters": "Lập luận zombie là đòn tấn công mạnh nhất vào chủ nghĩa vật lý và là nền tảng của vấn đề khó của ý thức. Nếu một bản sao vật lý hoàn hảo vẫn có thể thiếu ý thức thì ý thức không thể chỉ là chuyện vật lý."
+    },
+    "id": "NL-099"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nhà vật lý Josef Loschmidt nêu phản biện này năm 1876, nhằm vào định lý H của Ludwig Boltzmann (1872). Boltzmann dùng lý thuyết động học để suy ra entropy của khí lý tưởng tăng dần, nhưng Loschmidt chỉ ra rằng đảo ngược mọi vận tốc phân tử sẽ cho ra một chuyển động cũng hợp lệ mà entropy lại giảm.",
+      "related_ids": [
+        "NL-082"
+      ],
+      "unverified": [],
+      "variant": "William Thomson đã bảo vệ định luật hai chống lại phản biện đảo ngược thời gian từ năm 1874, hai năm trước bài của Loschmidt. Cách xử lý hiện đại là định lý dao động của Denis Evans và Debra Searles, ước lượng xác suất một hệ lệch khỏi cân bằng có một mức thay đổi entropy nhất định.",
+      "why_it_matters": "Nó đặt câu hỏi nền tảng về mũi tên thời gian: vì sao các định luật vi mô đối xứng theo thời gian lại sinh ra một thế giới vĩ mô chỉ đi một chiều. Câu hỏi này vẫn là một trong những vấn đề sâu nhất của vật lý lý thuyết."
+    },
+    "id": "NL-100"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nghịch lý có từ Hy Lạp cổ đại, được tác giả La Mã Aulus Gellius kể lại trong Attic Nights (quyển 5, chương 10). Câu chuyện kể rằng nhà hùng biện Protagoras dạy học trò Euathlus với thỏa thuận trả học phí sau khi Euathlus thắng vụ kiện đầu tiên, nhưng Euathlus đi làm chính trị thay vì làm luật sư nên Protagoras kiện đòi tiền.",
+      "related_ids": [
+        "NL-023"
+      ],
+      "unverified": [],
+      "variant": "Cả hai bên đều dùng cùng một lập luận song đề: Protagoras nói thắng hay thua ông cũng được trả tiền, còn Euathlus nói thắng hay thua anh cũng không phải trả. Theo Gellius, bồi thẩm đoàn thấy cả hai phía đều không thể giải quyết nên hoãn vụ kiện tới một ngày xa, để vụ việc không bao giờ được phán quyết.",
+      "why_it_matters": "Nó cho thấy hợp đồng có thể tự tham chiếu tới chính kết quả vụ kiện về hợp đồng đó, tạo ra vòng lặp tự phủ định. Đó là bài học kinh điển về logic, soạn thảo hợp đồng và giới hạn của lập luận pháp lý."
+    },
+    "id": "NL-101"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nhà xã hội học Scott L. Feld quan sát hiện tượng này lần đầu năm 1991 trong bài Why your friends have more friends than you do trên tạp chí American Journal of Sociology: trung bình, bạn bè của một người có nhiều bạn hơn chính người đó.",
+      "related_ids": [
+        "NL-103"
+      ],
+      "unverified": [],
+      "variant": "Về mặt toán học, hiện tượng này là hệ quả của các tính chất chung của mạng xã hội, liên quan tới bất đẳng thức trung bình cộng–trung bình nhân và bất đẳng thức Cauchy–Schwarz. Cùng một hiệu ứng lấy mẫu thiên lệch còn khiến bạn bè của người được chọn ngẫu nhiên thường có vị trí trung tâm cao hơn trung bình trong mạng.",
+      "why_it_matters": "Nó cho thấy quan sát cục bộ trong mạng lưới có thể đánh lừa ta một cách có hệ thống. Nó được dùng trong thực tế để chọn người theo dõi dịch bệnh hay tiêm chủng trước, vì bạn của người ngẫu nhiên thường là những nút trung tâm của mạng."
+    },
+    "id": "NL-102"
+  },
+  {
+    "deep_dive": {
+      "origin": "Chưa rõ ai nêu ra nghịch lý kiểm tra lần đầu; bài Wikipedia về lý thuyết tái tạo trình bày nó như một hệ quả toán học của quá trình tái tạo, không ghi tên người phát hiện hay năm phát hiện.",
+      "related_ids": [
+        "NL-102"
+      ],
+      "unverified": [
+        "origin"
+      ],
+      "variant": "Ví dụ sinh động nhất là nghịch lý thời gian chờ xe buýt: hành khách tới bến vào thời điểm ngẫu nhiên quan sát được độ trễ trung bình lớn hơn độ trễ trung bình của nhà điều hành xe buýt. Lời giải là mẫu quan sát bị thiên lệch theo kích thước: khả năng một khoảng thời gian được chọn tỷ lệ với độ dài của nó, nên các khoảng dài bị chọn quá mức.",
+      "why_it_matters": "Nó cảnh báo rằng lấy mẫu ngẫu nhiên theo thời gian không giống lấy mẫu ngẫu nhiên theo đối tượng. Đây là một cái bẫy thường gặp trong thống kê, khảo sát và phân tích dữ liệu, nơi cách chọn mẫu âm thầm bóp méo kết quả."
+    },
+    "id": "NL-103"
+  },
+  {
+    "deep_dive": {
+      "origin": "Thuật ngữ do Michael Rosenzweig đặt ra năm 1971. Ông mô tả hiệu ứng này trong sáu mô hình động vật ăn thịt–con mồi: tăng lượng thức ăn cho con mồi có thể làm mất ổn định quần thể động vật ăn thịt.",
+      "related_ids": [
+        "NL-088"
+      ],
+      "unverified": [],
+      "variant": "Hành vi dao động sau khi mất ổn định được khám phá kỹ hơn trong bài báo tháng 5 năm 1972 và thảo luận của Gilpin và Rosenzweig cùng năm. Về mặt toán học, hiện tượng này được giải thích bằng lý thuyết rẽ nhánh: khi sức chứa môi trường tăng, điểm cân bằng trở nên không ổn định và hệ rơi vào chu trình giới hạn.",
+      "why_it_matters": "Nó cảnh báo các nhà bảo tồn và quản lý thủy sản rằng bón phân hay tăng năng suất hệ sinh thái không phải lúc nào cũng giúp quần thể khỏe hơn, vì chính sự giàu có có thể đẩy hệ sinh thái tới bờ vực tuyệt chủng. Các thí nghiệm trong phòng thí nghiệm đã ủng hộ hiệu ứng này."
+    },
+    "id": "NL-104"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nghịch lý đã xuất hiện từ thời Plato trong đối thoại Euthydemus, nhưng Adam Smith mới là người trình bày kinh điển trong cuốn An Inquiry into the Nature and Causes of the Wealth of Nations (1776). Ông viết rằng nước hữu ích nhất nhưng gần như không đổi được gì, còn kim cương gần như vô dụng nhưng đổi được rất nhiều hàng hóa.",
+      "related_ids": [
+        "NL-048"
+      ],
+      "unverified": [],
+      "variant": "Smith giải thích bằng lý thuyết giá trị lao động: giá cả do công sức bỏ ra quyết định, kim cương đắt vì khó đưa ra thị trường. Lời giải được chấp nhận ngày nay là lý thuyết cận biên: giá do độ hữu dụng của đơn vị cuối cùng quyết định, nước dồi dào nên đơn vị nước thêm vào ít giá trị, còn kim cương khan hiếm nên đơn vị thêm vào rất giá trị.",
+      "why_it_matters": "Nó là câu đố mở đầu của kinh tế học hiện đại, buộc các nhà kinh tế phân biệt giá trị sử dụng và giá trị trao đổi. Nó đặt nền móng cho lý thuyết cận biên chi phối cách hiểu về giá cả cho tới nay."
+    },
+    "id": "NL-105"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nghịch lý xuất hiện trong đối thoại Meno của Plato, viết khoảng năm 385 TCN và lấy bối cảnh khoảng năm 402 TCN. Trong đó Meno hỏi Socrates làm sao có thể tìm kiếm điều mình hoàn toàn không biết, vì nếu tình cờ gặp nó cũng không nhận ra được.",
+      "related_ids": [],
+      "unverified": [],
+      "variant": "Socrates trả lời bằng thuyết hồi tưởng (anamnesis): linh hồn bất tử đã biết mọi thứ trước khi nhập thể, nên học tập thực chất là nhớ lại. Ông chứng minh bằng cách đặt câu đố hình học cho một nô lệ của Meno, cậu bé chưa từng học hình học nhưng qua các câu hỏi gợi ý đã tìm ra cách nhân đôi diện tích hình vuông.",
+      "why_it_matters": "Nó đặt nền móng cho triết học nhận thức. Câu hỏi làm sao con người có thể học được điều mới, và câu trả lời của Plato về tri thức bẩm sinh, vẫn vang vọng trong tranh luận hiện đại về bản chất bẩm sinh và học tập."
+    },
+    "id": "NL-106"
+  },
+  {
+    "deep_dive": {
+      "origin": "Triết gia đạo đức và chính trị Gregory S. Kavka nêu ra trong bài The Toxin Puzzle (1983), xuất phát từ công trình của ông về lý thuyết răn đe và hủy diệt lẫn nhau: một tỷ phú lập dị trả một triệu đô la nếu vào nửa đêm bạn có ý định uống thuốc độc vào chiều mai, dù bạn không cần uống cũng vẫn được tiền.",
+      "related_ids": [
+        "NL-041"
+      ],
+      "unverified": [],
+      "variant": "Nghịch lý có thể diễn đạt theo kiểu nghịch lý Newcomb: cơ chế trả thưởng toàn tri khiến quyết định của bạn được biết trước, nhưng bạn vẫn được giả định là có thể đổi ý sau đó. David Gauthier phản biện rằng một khi đã có ý định uống thuốc độc thì không thể đồng thời nuôi ý định không uống.",
+      "why_it_matters": "Nó tách rời tính hợp lý của việc có một ý định khỏi tính hợp lý của việc thực hiện ý định đó. Nó đặt câu hỏi nền tảng cho lý thuyết quyết định, triết học hành động và cả chiến lược răn đe hạt nhân, nơi lời đe dọa chỉ có tác dụng khi người ta tin bạn sẽ thực hiện nó."
+    },
+    "id": "NL-107"
+  },
+  {
+    "deep_dive": {
+      "origin": "Nhà toán học Joseph Bertrand nêu ra nghịch lý này trong cuốn Calcul des probabilités (1889). Ông dùng nó để chứng minh rằng nguyên tắc bàng quan có thể không cho ra xác suất xác định nếu áp dụng thiếu phê phán khi miền khả năng là vô hạn.",
+      "related_ids": [
+        "NL-036"
+      ],
+      "unverified": [],
+      "variant": "Bertrand đưa ra ba cách chọn dây cung ngẫu nhiên đều có vẻ hợp lý nhưng cho ba đáp án khác nhau. Chọn hai đầu mút ngẫu nhiên cho xác suất 1/3, chọn điểm ngẫu nhiên trên bán kính cho 1/2, và chọn trung điểm ngẫu nhiên trong hình tròn cho 1/4.",
+      "why_it_matters": "Nó cho thấy cụm từ chọn ngẫu nhiên là vô nghĩa nếu không nói rõ cơ chế chọn. Nó buộc lý thuyết xác suất hiện đại phải định nghĩa rõ không gian mẫu và phép đo trước khi gán xác suất."
+    },
+    "id": "NL-108"
+  },
+  {
+    "deep_dive": {
+      "origin": "Hiện tượng được đặt tên theo câu đùa gán cho danh hài Will Rogers về làn sóng di cư Dust Bowl thời Đại suy thoái: khi người Oklahoma rời quê tới California, họ đã nâng mức trí tuệ trung bình của cả hai bang. Bác sĩ Alvan Feinstein đặt tên hiện tượng này năm 1985, dựa trên nhận xét của một người bạn.",
+      "related_ids": [
+        "NL-028"
+      ],
+      "unverified": [],
+      "variant": "Ví dụ thực tế nổi tiếng nhất là di cư giai đoạn ung thư. Kỹ thuật chẩn đoán nhạy hơn phát hiện bệnh ở những người trước đây bị phân loại nhầm là khỏe mạnh, và việc chuyển họ sang nhóm bệnh nhân lại nâng tuổi thọ trung bình của cả hai nhóm.",
+      "why_it_matters": "Nó cảnh báo rằng so sánh trung bình giữa các nhóm có thể gây hiểu lầm khi cách phân nhóm thay đổi. Nó là một trong những thiên lệch quan trọng nhất khi dùng nhóm đối chứng lịch sử trong thử nghiệm điều trị ung thư."
+    },
+    "id": "NL-109"
+  }
+]
