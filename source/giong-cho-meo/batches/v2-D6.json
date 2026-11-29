@@ -29,7 +29,16 @@
     "tac_gia": "HenriDavel"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Westminster Kennel Club",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/ZkjjsjhJYLM",
+   "platform": "youtube",
+   "title": "Shetland Sheepdogs | Breed Judging 2026",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Westminster Kennel Club. Dự phòng: yCarFtHnAeo (Dogs101 Shetland Sheepdog). Lưu ý chung: oEmbed không kiểm tra được trực tiếp qua tool (xem D6-notes.md).",
+   "video_id": "ZkjjsjhJYLM",
+   "watch_url": "https://www.youtube.com/watch?v=ZkjjsjhJYLM"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; trưởng thành thường 2 bữa/ngày (sáng và tối), chó con 3–4 bữa/ngày (PetMD). Dễ béo phì nếu ít vận động nên không cho ăn quá nhiều; chó thi đấu thể thao có thể được bác sĩ thú y đề nghị bổ sung glucosamine/chondroitin và omega-3. Luôn hỏi bác sĩ thú y để có khẩu phần riêng.",
   "cham_soc_long": "Chải lông ít nhất 2 lần/tuần để ngừa rối và thu gom lông rụng (PetMD); tắm thỉnh thoảng, tốt nhất nhờ groomer chuyên nghiệp gỡ các búi rối thường hình thành sau tai và dưới chân. Rụng lông nhiều, đặc biệt khi thay lớp lót.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi Sheltie ở khí hậu Việt Nam; (2) số phút vận động chuẩn/ngày — không có số từ nguồn nên để trống; (3) mức thân thiện với trẻ em và vật khác là suy luận từ mô tả chung của PetMD ('phù hợp với gia đình có trẻ em và thú cưng khác'), không có thang đo trực tiếp; (4) tuổi thọ có 3 số khác nhau giữa các nguồn (13,4 năm nghiên cứu Anh / 14,3 năm nghiên cứu Nhật / 12–14 năm PetMD) — v1 giữ khoảng 12–14 năm.",
@@ -280,7 +289,16 @@
     "tac_gia": "Томасина"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "まるぽんずちゃんねる",
+   "duration_sec": 20,
+   "embed_url": "https://www.youtube.com/embed/WnbylnNVZGg",
+   "platform": "youtube",
+   "title": "Cuddly Moments with Our Shih Tzus, Maru and Ponsu!",
+   "verified_how": "Mở trang watch: tiêu đề + mô tả ghi rõ Shih Tzu (Maru 11 tuổi, Ponsu 3 tuổi); nguồn tailwagtv.",
+   "video_id": "WnbylnNVZGg",
+   "watch_url": "https://www.youtube.com/watch?v=WnbylnNVZGg"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; chia bữa cố định, hạn chế đồ thưởng dưới 10% tổng calo vì giống dễ béo phì (PetMD). Nên cho ăn hạt khô thay vì đồ hộp để giảm mảng bám răng; có thể dùng thức ăn chăm sóc răng theo chỉ định bác sĩ thú y.",
   "cham_soc_long": "Chải lông ít nhất vài lần/tuần, tốt nhất là hằng ngày bằng lược kim hoặc lược răng để ngừa rối (PetMD); tắm hàng tuần nếu để lông dài, cắt ngắn kiểu 'puppy cut' để giảm chăm sóc; cần tỉa lông quanh mắt hoặc buộc lên để tránh kích ứng mắt; vệ sinh tai thường xuyên vì lông mọc trong tai dễ gây viêm tai; lau vệt nước mắt.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) xếp hạng trí thông minh Coren — không có trong nguồn đã tra; (3) tuổi thọ có 4 số khác nhau giữa các nguồn (11 / 12,8 / 15 / 10–18 năm) — v1 giữ 10–18 năm.",
@@ -406,7 +424,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Animal Watch (Anneka Svenska)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/1ieayUGMa4U",
+   "platform": "youtube",
+   "title": "THE SHIKOKU INU - JAPANESE WOLF DOG? 四国犬",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống; Dogster nhúng trong bài Shikoku. Đã bỏ p1zqgHNATQA (video placeholder chung của petidregister, cấm dùng) và -VI6kvmKKlg (thực ra là Shiba Inu).",
+   "video_id": "1ieayUGMa4U",
+   "watch_url": "https://www.youtube.com/watch?v=1ieayUGMa4U"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; chia bữa cố định. Không có hướng dẫn ăn uống riêng theo giống trong các nguồn đã tra — hỏi bác sĩ thú y để có khẩu phần riêng.",
   "cham_soc_long": "Lông dày, thô — cần chải thường xuyên để gỡ lông rụng và giữ lông sạch. Tần suất chải cụ thể (mấy lần/tuần) không có trong nguồn đã tra — chưa kiểm chứng.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với trẻ em, vật khác và người lạ — không có đánh giá trực tiếp từ nguồn; (3) mức sủa; (4) số phút vận động chuẩn và tần suất chải lông; (5) xếp hạng trí thông minh Coren; (6) tuổi thọ v1 (10–12 năm) và cân nặng v1 chưa đối chiếu được với nguồn mới.",
@@ -644,7 +671,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Westminster Kennel Club",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/C2MMOO10mi8",
+   "platform": "youtube",
+   "title": "Skye Terriers | Breed Judging 2026",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Westminster Kennel Club. Đã bỏ scWun5Sdc04.",
+   "video_id": "C2MMOO10mi8",
+   "watch_url": "https://www.youtube.com/watch?v=C2MMOO10mi8"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO; chó con ăn thức ăn cho chó con rồi chuyển sang thức ăn trưởng thành khoảng 1 tuổi (PetMD). Thường cho ăn 2 bữa/ngày, chó con có thể tới 4 bữa/ngày để tránh hạ đường huyết; đồ thưởng và đồ nhai tính vào tổng calo, không quá 10% khẩu phần.",
   "cham_soc_long": "Chải lông tới da ít nhất 1 lần/tuần, tốt hơn là thường xuyên hơn, bằng lược kim và lược răng để gỡ rối — đặc biệt sau chân trước và giữa các ngón chân (PetMD); tắm thỉnh thoảng, khi tắm vuốt nhẹ dầu gội thay vì chà để tránh gãy lông. Có thể cắt ngắn lông để giảm chăm sóc; lông Skye dễ chăm hơn nhiều giống sục khác vì không cần stripping bằng tay.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) xếp hạng trí thông minh Coren — không có trong nguồn đã tra; (3) mức thân thiện với trẻ em/vật khác là suy luận từ mô tả của PetMD, không có thang đo trực tiếp.",
@@ -866,7 +902,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Animaltv.sk",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/h50IYjbKUOY",
+   "platform": "youtube",
+   "title": "Animaltv.sk Slovenský čuvač Janin ranč",
+   "verified_how": "Mở trang watch: video giới thiệu trại giống Cuvac thật (Janin ranč). LƯU Ý: tiêu đề tiếng Slovak, không phải tiếng Anh — chấp nhận vì không tìm được video tiếng Anh nào xác minh được. Dự phòng: QIOzXDUzmJw (kennel Bílý kamínek, cũng tiêu đề Slovak).",
+   "video_id": "h50IYjbKUOY",
+   "watch_url": "https://www.youtube.com/watch?v=h50IYjbKUOY"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; chia bữa cố định. Không có hướng dẫn ăn uống riêng theo giống trong các nguồn đã tra — hỏi bác sĩ thú y để có khẩu phần riêng (giống lớn 31–44 kg nên cần khẩu phần phù hợp thể trạng).",
   "cham_soc_long": "Chải lông thường xuyên để giữ bộ lông trắng sạch và giảm lông trắng bám đồ đạc; đợt rụng lớp lót dày hằng năm vào mùa xuân cần chải mạnh và tắm nhiều (Wikipedia). Tần suất chải cụ thể không có trong nguồn.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức sủa; (3) mức thân thiện với người lạ là suy luận từ vai trò canh giữ; (4) huấn luyện và xếp hạng Coren — không có trong nguồn; (5) số phút vận động chuẩn và tần suất chải lông; (6) bệnh thường gặp và tuổi thọ — không có trong nguồn đã tra (v1 cũng để tuổi thọ 'chưa kiểm chứng').",
@@ -955,7 +1000,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Project Upland Magazine",
+   "duration_sec": 1500,
+   "embed_url": "https://www.youtube.com/embed/nvIrYsdAjg0",
+   "platform": "youtube",
+   "title": "The Slovakian Rough-Haired Pointer: What Does It Take to Create a New Dog Breed?",
+   "verified_how": "Tiêu đề + kênh xác nhận qua kết quả tìm kiếm (kênh youtube.com/channel/UCb9TKDqBL0MX3UKBxXRLfqw; Hunting Dog Confidential là podcast của Project Upland, host Craig Koshyk). Trang watch mở bị 429 nên chưa mở lại được để đối chiếu trực tiếp. Duration ~1500s theo radio.net (25 phút).",
+   "video_id": "nvIrYsdAjg0",
+   "watch_url": "https://www.youtube.com/watch?v=nvIrYsdAjg0"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; chia bữa cố định. Không có hướng dẫn ăn uống riêng theo giống trong các nguồn đã tra — hỏi bác sĩ thú y.",
   "cham_soc_long": "Lông thô, cứng — chải để gỡ lông rụng và giữ ria mép sạch. Tần suất chải cụ thể không có trong nguồn đã tra — chưa kiểm chứng.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với trẻ em, vật khác, người lạ và mức sủa — không có nguồn; (3) số phút vận động chuẩn và tần suất chải lông; (4) xếp hạng Coren; (5) bệnh thường gặp, cân nặng và tuổi thọ — không có trong nguồn đã tra. ĐÃ KIỂM CHỨNG MỚI: chiều cao đực 62–68 cm, cái 57–64 cm (FCI 320) — đề xuất cập nhật chieu_cao trong breeds.json. Lưu ý: năm FCI công nhận có mâu thuẫn trong Wikipedia (1985 hoặc 1995).",
@@ -1046,7 +1100,16 @@
     "tac_gia": "Kopovhound"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Pets Aplenty (@petsaplenty)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/KSdrGcsqyk0",
+   "platform": "youtube",
+   "title": "SLOVENSKY KOPOV Dog Breed | The Hidden Gem of Scent Hounds",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Pets Aplenty. Đã bỏ 1sr7HBCN1PE.",
+   "video_id": "KSdrGcsqyk0",
+   "watch_url": "https://www.youtube.com/watch?v=KSdrGcsqyk0"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; chia bữa cố định. Không có hướng dẫn ăn uống riêng theo giống trong các nguồn đã tra — hỏi bác sĩ thú y.",
   "cham_soc_long": "Lông ngắn, ôm sát — chải nhẹ để gỡ lông rụng, ít cần chăm sóc. Tần suất chải cụ thể không có trong nguồn đã tra — chưa kiểm chứng.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với vật khác — không có nguồn; (3) số phút vận động chuẩn và tần suất chải lông; (4) xếp hạng Coren; (5) bệnh thường gặp và tuổi thọ v1 (12–13 năm) chưa đối chiếu được với nguồn mới. ĐÃ KIỂM CHỨNG MỚI: cân nặng 15–20 kg và chiều cao đực 45–50 cm, cái 40–45 cm (FCI 244) — khớp với v1 (15–20 kg / 41–51 cm) trừ khoảng chiều cao hơi khác.",
@@ -1123,7 +1186,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Ani P.",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Yoj5Cg141dw",
+   "platform": "youtube",
+   "title": "Smålandsstövare / Smalands Hound / Смаландстеваре",
+   "verified_how": "Mở trang watch qua youtu.be: tiêu đề có tên giống tiếng Anh; mascotarios.org liệt kê làm video của giống. Kênh không xác định được (kênh slideshow nhiều giống; đã search theo video ID 2 lần, không ra tên kênh). Dự phòng: LgrUGybCm9E (cảnh săn thật của 1 chó Smaland tên Diva, tiêu đề tiếng Thụy Điển). | kênh điền từ oEmbed author_name (coordinator).",
+   "video_id": "Yoj5Cg141dw",
+   "watch_url": "https://www.youtube.com/watch?v=Yoj5Cg141dw"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; chia bữa cố định. Không có hướng dẫn ăn uống riêng theo giống trong các nguồn đã tra — hỏi bác sĩ thú y.",
   "cham_soc_long": "Lông dài vừa, thô — chải thường xuyên để gỡ lông rụng. Tần suất chải cụ thể không có trong nguồn đã tra — chưa kiểm chứng.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với vật khác và mức sủa — không có nguồn; (3) mức thân thiện với trẻ em là suy luận từ mô tả 'hiền lành và có tính bảo vệ'; (4) số phút vận động chuẩn và tần suất chải lông; (5) xếp hạng Coren. ĐÃ KIỂM CHỨNG MỚI: cân nặng khoảng 15–20 kg và tuổi thọ 12–15 năm (Wikipedia) — lấp được 2 chỗ trống 'chưa kiểm chứng' ở dữ liệu v1, đề xuất cập nhật can_nang và tuoi_tho trong breeds.json; chiều cao FCI 129 (đực 46–54 cm, cái 42–50 cm) khớp khoảng v1 (43–53 cm).",
@@ -1214,7 +1286,16 @@
     "tac_gia": "Pleple2000"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Pets Aplenty",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/i_MFSWxO-HM",
+   "platform": "youtube",
+   "title": "This Small Munsterlander Is the CUTEST Companion You'll Ever Meet!",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Pets Aplenty (timestamps tới 08:41). Đã bỏ -0Bo7mXKg7w. Dự phòng: TYTodrWMPcc (có cả Silver Lab, kém hơn).",
+   "video_id": "i_MFSWxO-HM",
+   "watch_url": "https://www.youtube.com/watch?v=i_MFSWxO-HM"
+  },
   "an_uong": "Thức ăn đạt chuẩn AAFCO theo giai đoạn sống; chia bữa cố định. Không có hướng dẫn ăn uống riêng theo giống trong các nguồn đã tra — hỏi bác sĩ thú y.",
   "cham_soc_long": "Chải lông dài vừa thường xuyên để gỡ rối và lông rụng; bơi giỏi nên cần lau khô và kiểm tra tai sau khi bơi vì nước vào tai là vấn đề hiếm gặp của giống (Wikipedia). Tần suất chải cụ thể không có trong nguồn.",
   "ghi_chu_chua_kiem_chung": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức sủa — không có nguồn; (3) mức thân thiện với trẻ em là suy luận từ mô tả FCI/Wikipedia; (4) tần suất chải lông cụ thể; (5) xếp hạng Coren; (6) tuổi thọ v1 (12–14 năm) chưa đối chiếu được. Lưu ý: chiều cao v1 (52–53 cm) hơi khác chuẩn FCI 2019 (đực 54 cm, cái 52 cm, ±2 cm) — giữ nguyên v1 và ghi nhận mâu thuẫn nhỏ ở đây.",
@@ -1314,7 +1395,16 @@
     "tac_gia": "David Shankbone"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Westminster Kennel Club",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/o-BrnseHi7g",
+   "platform": "youtube",
+   "title": "Collies (Smooth) | Breed Judging 2026",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Westminster Kennel Club. Đã bỏ dI5xP0cvAK8. Dự phòng: 8lSDMZtr47s (Working Dog Club Champ Show 31 Oct 2026, Smooth Collie judging).",
+   "video_id": "o-BrnseHi7g",
+   "watch_url": "https://www.youtube.com/watch?v=o-BrnseHi7g"
+  },
   "nguon_goc": {
    "xuat_xu": "Scotland, Vương quốc Anh (vùng cao nguyên Scotland)",
    "lich_su": "Nguồn gốc xa xưa của Collie lông ngắn còn gây tranh cãi — tên giống có thể bắt nguồn từ 'coaly' (màu đen như than), từ giống cừu mặt đen 'Colley', hoặc từ tiếng Gaelic/Ireland nghĩa là 'chó con'. Lịch sử hiện đại của cả hai biến thể lông ngắn và lông dài bắt đầu dưới thời Nữ hoàng Victoria: năm 1860 bà mua vài con chó chăn cừu ở lâu đài Balmoral, khiến giống chó này trở thành mốt và chuyển từ chó làm việc ngoài trang trại thành chó cảnh và chó trình diễn. Kennel Club (Anh) cho phép lai hai biến thể tới năm 1993; FCI công nhận chính thức giống năm 1974.",
@@ -1430,7 +1520,16 @@
     "tac_gia": "Svenska Mässan from Sweden"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "DogsWiz (@DogsWiz, dogswiz.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/tE7Fq42iI9Q",
+   "platform": "youtube",
+   "title": "Smooth Fox Terrier - Top 10 Facts (The Gentleman Terrier)",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh DogsWiz; furlyo.com nhúng trong bài Smooth Fox Terrier 101.",
+   "video_id": "tE7Fq42iI9Q",
+   "watch_url": "https://www.youtube.com/watch?v=tE7Fq42iI9Q"
+  },
   "nguon_goc": {
    "xuat_xu": "Anh",
    "lich_su": "Giống chó sục này đã được biết tới như một giống riêng ở Anh ít nhất từ thế kỷ 18; bằng chứng ghi chép đầu tiên là năm 1790, khi đại tá Thornton vẽ chân dung con chó Pitch của mình. Đây là giống đầu tiên trong họ Fox Terrier được Kennel Club chính thức công nhận (khoảng 1875, tiêu chuẩn giống 1876) và là một trong những giống vào sàn trình diễn sớm nhất. AKC công nhận Fox Terrier năm 1885; tới giữa thập niên 1980, Smooth và Wire mới được tách thành hai giống riêng thay vì hai biến thể của một giống.",
@@ -1557,7 +1656,16 @@
     "tac_gia": "SusanSmithGSU"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Animal Platoon (#AnimalPlatoon)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/IF-gTFA0GY4",
+   "platform": "youtube",
+   "title": "Soft Coated Wheaten Terrier Breed Profile History - Price - Traits - Grooming Needs - Lifespan",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Animal Platoon; emma.ca nhúng. Dự phòng: Shorts sW2GCcuiI4U.",
+   "video_id": "IF-gTFA0GY4",
+   "watch_url": "https://www.youtube.com/watch?v=IF-gTFA0GY4"
+  },
   "nguon_goc": {
    "xuat_xu": "Ireland",
    "lich_su": "Wheaten được lai tạo ở Ireland hơn 200 năm làm chó nông trại đa năng: chăn gia súc, canh giữ và diệt sâu bọ; cùng nguồn gốc với Kerry Blue Terrier và Irish Terrier nhưng không thuộc về giới quý tộc — vì người Ireland bị cấm nuôi chó săn như Irish Wolfhound nên họ lai tạo Wheaten thay thế, được gọi là 'Poor Man's Wolfhound' (chó sói của người nghèo). Irish Kennel Club công nhận giống năm 1937, British Kennel Club năm 1943, AKC năm 1973; những con Wheaten đầu tiên tới Mỹ vào thập niên 1940.",
@@ -1681,7 +1789,16 @@
     "tac_gia": "Không rõ"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "CuoriDAcciaio",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/ojLuEhImfFo",
+   "platform": "youtube",
+   "title": "Running with south russian ovcharkas!",
+   "verified_how": "Mở trang watch: cảnh quay thật chó South Russian Ovcharka đang chạy; mô tả ghi trại Cuori d'Acciaio (www.cuoridacciaio.com, chó Baikal/Bravo Bojana Balandis). Kênh không xác định được. Nguồn: nationalpurebreddogday.com nhúng làm 'video of the breed'. Trang mascotarios.org mục Videos của giống này TRỐNG. | kênh điền từ oEmbed author_name (coordinator).",
+   "video_id": "ojLuEhImfFo",
+   "watch_url": "https://www.youtube.com/watch?v=ojLuEhImfFo"
+  },
   "nguon_goc": {
    "xuat_xu": "Thảo nguyên Nga-Ukraine (vùng nay là Ukraine và miền nam Nga)",
    "lich_su": "Giống được cho là lai giữa chó bản địa thảo nguyên Nga (dạng chó canh giữ và chó săn thị giác) với chó chăn cừu lông dài từ Tây Ban Nha đưa tới cùng đàn cừu Merino cuối thế kỷ 18; chó Tây Ban Nha này có thể giống chó Gos d'Atura Català ngày nay. Một con chó lai kiểu Nam Nga đã đoạt huy chương vàng tại Exposition Universelle Paris 1867. Phần lớn chọn giống diễn ra đầu thế kỷ 20 tại trang trại Askania-Nova của Friedrich von Falz-Fein (nay thuộc tỉnh Kherson, Ukraine); tiêu chuẩn giống được phê duyệt đầu thập niên 1930 và FCI công nhận chính thức ngày 30/9/1983.",
@@ -1773,7 +1890,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Dogumentary TV (@dogumentarytv)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/9HwL0pMN_z0",
+   "platform": "youtube",
+   "title": "SPANISH MASTIFF: THE LARGEST DOG BREED YOU DIDN'T KNOW EXISTED",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Dogumentary TV; breeder Brenda Negri, Cinco Deseos Ranch. Dự phòng: xlcLM9X3A_8 (Let's Talk About Dogs, tiếng Tây Ban Nha).",
+   "video_id": "9HwL0pMN_z0",
+   "watch_url": "https://www.youtube.com/watch?v=9HwL0pMN_z0"
+  },
   "nguon_goc": {
    "xuat_xu": "Tây Ban Nha",
    "lich_su": "Chó ngao Tây Ban Nha được cho là đã tồn tại hàng nghìn năm; chúng làm chó canh giữ đàn gia súc từ khi người La Mã tới bán đảo Iberia. Vào thời Trung cổ, chúng theo đàn cừu, dê di chuyển từ bắc xuống nam Tây Ban Nha, bảo vệ gia súc khỏi sói và thú săn mồi, đeo vòng cổ kim loại có gai nhọn để tự vệ. FCI ban hành tiêu chuẩn giống đầu tiên năm 1946; năm 1981, hiệp hội Asociación Española del Perro Mastín Español được thành lập với chương trình khôi phục giống ngao lớn, khỏe kiểu xưa.",
@@ -1880,7 +2006,16 @@
     "tac_gia": "Julian vernot"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "American Kennel Club (@americankennelclub)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/g9W6nsurJf8",
+   "platform": "youtube",
+   "title": "Meet the Spanish Water Dog",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh AKC; breeder Sheryl Gaines, SWD Club of America. Nguồn: AKC + yourdogadvisor.com cùng nhúng. Dự phòng: Y5qBs86Pjfs (Dogs Wiz).",
+   "video_id": "g9W6nsurJf8",
+   "watch_url": "https://www.youtube.com/watch?v=g9W6nsurJf8"
+  },
   "nguon_goc": {
    "xuat_xu": "Tây Ban Nha (Andalusia, Cantabria, Asturias)",
    "lich_su": "Perro de Agua là quần thể chó truyền thống của Tây Ban Nha, tồn tại hơn 800 năm theo PetMD; số lượng ổn định tới thập niên 1970–1980 rồi giảm mạnh do thay đổi phương thức nông nghiệp và đánh cá, tới mức có nguy cơ tuyệt chủng. Nghiên cứu khoa học về giống bắt đầu từ thập niên 1980 ở tỉnh Málaga và Đại học Córdoba thập niên 1990. Giống được kennel club Tây Ban Nha công nhận năm 1975, FCI công nhận chính thức năm 1999; quần thể Norteño được công nhận riêng là giống Cantabrian Water Dog năm 2012.",
@@ -2017,7 +2152,16 @@
     "tac_gia": "Roman Haider"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "DogsWiz",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/4s2mYkdDvrg",
+   "platform": "youtube",
+   "title": "Spinone Italiano - Top 10 Facts",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh DogsWiz (chapters tới 7:49). Nguồn: happypetzone.com + toppetshop.co.uk cùng nhúng.",
+   "video_id": "4s2mYkdDvrg",
+   "watch_url": "https://www.youtube.com/watch?v=4s2mYkdDvrg"
+  },
   "nguon_goc": {
    "xuat_xu": "Ý (vùng Piedmont, tây bắc Ý)",
    "lich_su": "Nguồn gốc Spinone không rõ; chó lông thô kiểu pointer đã xuất hiện ở bán đảo Ý ít nhất từ thời Phục Hưng — một bức bích họa của Andrea Mantegna khoảng năm 1470 ở Mantua đã vẽ một con chó kiểu này nằm dưới ghế của công tước Ludovico III Gonzaga. Spinone hiện đại bắt nguồn từ Piedmont thế kỷ 19 và từng là giống săn quan trọng nhất vùng. Trong Thế chiến II, chúng được du kích dùng để truy dấu kẻ thù và vận chuyển thực phẩm; sau chiến tranh số lượng giảm mạnh, hiệp hội Famiglia dello Spinone thành lập năm 1949 và giống được tái lập từ khoảng 1950; FCI công nhận chính thức năm 1955.",
@@ -2143,7 +2287,16 @@
     "tac_gia": "Không rõ"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "CKC — Continental Kennel Club (ckcusa.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/FCtots8xIWs",
+   "platform": "youtube",
+   "title": "St. Bernard | CKC Breed Facts & Profile",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh CKC, series CKC Breed Spotlight. Dự phòng: eT0WhiKnTZY (có AI-generated historical reconstructions, kém hơn), RscapdXADhQ (không rõ title/kênh).",
+   "video_id": "FCtots8xIWs",
+   "watch_url": "https://www.youtube.com/watch?v=FCtots8xIWs"
+  },
   "nguon_goc": {
    "xuat_xu": "Thụy Sĩ (đèo Great St Bernard, biên giới Ý–Thụy Sĩ, dãy Tây Alps)",
    "lich_su": "Chó của tu viện Great St Bernard xuất hiện trong văn bản từ năm 1707, với tranh vẽ từ năm 1690; tu viện do tu sĩ Bernard ở Menthon sáng lập đã nuôi chó từ khoảng 1660–1670. Chó nổi tiếng nhất là Barry, được cho là đã cứu 40–100 mạng người; xác nhồi bông của Barry được lưu tại Bảo tàng Lịch sử Tự nhiên Bern. Mùa đông khắc nghiệt 1816–1818 gây nhiều vụ tuyết lở giết chết nhiều chó giống; để bảo tồn, chó còn lại được lai với Newfoundland từ thập niên 1850, khiến ngoại hình thay đổi lớn — lông dài thừa hưởng từ Newfoundland đóng băng trên tuyết, làm giảm hiệu quả cứu hộ. Câu lạc bộ St. Bernard Thụy Sĩ thành lập ngày 15/3/1884; giống là chó quốc gia Thụy Sĩ. Lần cứu hộ trên núi cuối cùng được ghi nhận là năm 1955; ngày nay chó ở tu viện chỉ còn vì truyền thống.",
@@ -2263,7 +2416,16 @@
     "tac_gia": "mjk23"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "SelmaFreija",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/i0jFQHo3MLo",
+   "platform": "youtube",
+   "title": "Stabyhoun puppies hunting  food",
+   "verified_how": "Mở trang watch: cảnh quay thật chó con Stabyhoun; tiêu đề ghi rõ tên giống. Kênh không xác định được. Nguồn: dogbreedstandards.com. Dự phòng: lHffB3M-7xE (tập phim truyền hình Nga về giống, tiêu đề tiếng Nga), vIz3ukjcLGo (video nhà, tiếng Đan Mạch). | kênh điền từ oEmbed author_name (coordinator).",
+   "video_id": "i0jFQHo3MLo",
+   "watch_url": "https://www.youtube.com/watch?v=i0jFQHo3MLo"
+  },
   "nguon_goc": {
    "xuat_xu": "Hà Lan (tỉnh Friesland)",
    "lich_su": "Stabyhoun được nhắc trong văn học Friesland đầu thế kỷ 19; xưa kia là chó nông trại đa năng trên các trang trại Friesland — săn cáo, thú nhỏ và chim, bắt chuột chũi, canh giữ và kéo xe. Tên Stabijhoun dịch nôm na là 'chó luôn ở bên tôi' ('stand by [me] dog'). Giống được công nhận chính thức năm 1942, từ đó ngừng lai với Wetterhoun để tránh tuyệt chủng; tới thập niên 1960 mới được biết tới ngoài tỉnh nhà, những con đầu tiên rời Hà Lan vào thập niên 2000. Ngày nay chỉ còn vài nghìn con trên toàn thế giới và được coi là báu vật quốc gia Hà Lan.",
@@ -2527,7 +2689,16 @@
     "tac_gia": "Madwren"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "CKC — Continental Kennel Club",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/F9o-7PZvw3I",
+   "platform": "youtube",
+   "title": "Schnauzer Standard | CKC Breed Facts & Profile",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh CKC. Nguồn: ckcusa.com. Dự phòng: 15DuzlJVGNM (happypetzone + furlyo nhúng).",
+   "video_id": "F9o-7PZvw3I",
+   "watch_url": "https://www.youtube.com/watch?v=F9o-7PZvw3I"
+  },
   "nguon_goc": {
    "xuat_xu": "Đức (miền nam nước Đức)",
    "lich_su": "Schnauzer có chung lịch sử với German Pinscher; chó kiểu này — lông thô và lông mượt — truyền thống được nuôi làm chó xe ngựa và chó giữ chuồng ngựa, giỏi bắt chuột, đôi khi gọi là Stallpinscher. Năm 1880 Pinscher được ghi vào sổ giống Đức và tiêu chuẩn đầu tiên được soạn; năm 1895 câu lạc bộ Pinscherklub thành lập; năm 1917 tên chính thức của giống lông thô đổi từ Rauhaarige Pinscher thành Schnauzer. FCI công nhận chính thức năm 1955. Ở Đức, giống hiện là giống nguy cấp (hạng III trong Sách đỏ), số đăng ký mỗi năm 2007–2021 chỉ 370–582 con.",
@@ -2696,7 +2867,16 @@
    "hoat_dong_goi_y": "Săn bắn, truy dấu thú bị thương ở địa hình núi, đi bộ đường dài và các hoạt động ngoài trời cường độ cao.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "W-TVA",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/jnIJrXWQPn4",
+   "platform": "youtube",
+   "title": "Jagdhund - Steirische Rauhhaarbracke (Peintinger Bracke) - a fantastic hunting dog!",
+   "verified_how": "Mở trang watch: cảnh săn thật; tiêu đề có tên giống tiếng Đức (Steirische Rauhhaarbracke). LƯU Ý: tiêu đề tiếng Đức + tiếng Anh, không phải tiếng Anh thuần — chấp nhận vì giống hiếm, không có video tiếng Anh xác minh được. Kênh không xác định được. Nguồn: mascotarios.org (video đầy đủ, không phải trailer). | kênh điền từ oEmbed author_name (coordinator).",
+   "video_id": "jnIJrXWQPn4",
+   "watch_url": "https://www.youtube.com/watch?v=jnIJrXWQPn4"
+  }
  },
  {
   "an_uong": "Cho ăn thức ăn thương mại chất lượng cao đạt chuẩn AAFCO; chó trưởng thành chia 2 bữa/ngày (một bữa sáng, một bữa tối) theo PetMD. Lượng ăn bắt đầu từ hướng dẫn trên bao bì theo cân nặng rồi điều chỉnh theo thể trạng và mức vận động; hỏi bác sĩ thú y để có khẩu phần riêng. Bổ sung khớp chỉ dùng khi bác sĩ thú y khuyên.",
@@ -2814,7 +2994,16 @@
    "hoat_dong_goi_y": "Đi bộ dài mỗi ngày, nose work, chơi fetch, săn bắn, agility, hiking, dock diving, đồ chơi tương tác và puzzle feeder.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "DogsWiz",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/2s7ijvwua0M",
+   "platform": "youtube",
+   "title": "Sussex Spaniel - Top 10 Facts",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh DogsWiz. Nguồn: happypetzone.com + dogster.com cùng nhúng.",
+   "video_id": "2s7ijvwua0M",
+   "watch_url": "https://www.youtube.com/watch?v=2s7ijvwua0M"
+  }
  },
  {
   "an_uong": "Cho ăn thức ăn thương mại chất lượng cao đạt chuẩn AAFCO theo giai đoạn sống, chia 2 bữa/ngày vào giờ cố định; lượng ăn theo hướng dẫn trên bao bì và thể trạng từng con, hỏi bác sĩ thú y để có khẩu phần riêng. Không có khẩu phần chuẩn riêng cho giống trong các nguồn đã tra.",
@@ -2898,7 +3087,16 @@
    "hoat_dong_goi_y": "Chăn gia súc, obedience, agility, rally obedience, freestyle, truy dấu vết máu, đi bộ đường dài, chơi fetch.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "ROCADOG (linktr.ee/rocadog)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/qQ1ER-JuOdI",
+   "platform": "youtube",
+   "title": "Swedish Lapphund - TOP 10 Interesting Facts",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh ROCADOG (timestamps tới 4:30). Nguồn: rocadog.com. Đã bỏ tcYhFMQjSPo (watch trả title trống, nghi video đã gỡ).",
+   "video_id": "qQ1ER-JuOdI",
+   "watch_url": "https://www.youtube.com/watch?v=qQ1ER-JuOdI"
+  }
  },
  {
   "an_uong": "Cho ăn thức ăn thương mại chất lượng cao đạt chuẩn AAFCO theo giai đoạn sống, chia 2 bữa/ngày vào giờ cố định; lượng ăn theo hướng dẫn trên bao bì và thể trạng từng con, hỏi bác sĩ thú y để có khẩu phần riêng. Không có khẩu phần chuẩn riêng cho giống trong các nguồn đã tra.",
@@ -2989,7 +3187,16 @@
    "hoat_dong_goi_y": "Agility, obedience, rally obedience, flyball, tracking, hiking, herding; đi bộ và chơi ngoài trời mỗi ngày.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "Doggie Footprints (Stephen, doggiefootprints.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/t72XZ4nDkck",
+   "platform": "youtube",
+   "title": "Swedish Vallhund | Wolf or Corgi? | Doggie Footprints",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Doggie Footprints. Nguồn: furlyo.com nhúng trong bài Swedish Vallhund 101. Dự phòng: yO4mtRkfSLg (whitewolfpack), SegvjS0akW8 (Hepper).",
+   "video_id": "t72XZ4nDkck",
+   "watch_url": "https://www.youtube.com/watch?v=t72XZ4nDkck"
+  }
  },
  {
   "an_uong": "Cho ăn thức ăn thương mại chất lượng cao đạt chuẩn AAFCO theo giai đoạn sống, chia 2 bữa/ngày vào giờ cố định; lượng ăn theo hướng dẫn trên bao bì và thể trạng từng con, hỏi bác sĩ thú y để có khẩu phần riêng. Wikipedia ghi giống 'không đòi hỏi nhiều về dinh dưỡng'. Không có khẩu phần chuẩn riêng cho giống trong các nguồn đã tra.",
@@ -3156,7 +3363,16 @@
    "hoat_dong_goi_y": "Canh gác, tuần tra quanh nhà/đất rộng, đi bộ vùng núi, vận động ngoài trời mỗi ngày.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "Weary Panda (wearypanda.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/8h8htZWp9DY",
+   "platform": "youtube",
+   "title": "Tatra Shepherd Dogs: What You Need to Know",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Weary Panda. Nguồn: dogster.com nhúng. Dự phòng: T2Pu1H5NJN4 (tiếng Ba Lan, 2009).",
+   "video_id": "8h8htZWp9DY",
+   "watch_url": "https://www.youtube.com/watch?v=8h8htZWp9DY"
+  }
  },
  {
   "an_uong": "Cho ăn thức ăn thương mại chất lượng cao đạt chuẩn AAFCO theo giai đoạn sống, chia 2 bữa/ngày vào giờ cố định; lượng ăn theo hướng dẫn trên bao bì và thể trạng từng con, hỏi bác sĩ thú y để có khẩu phần riêng. Không có khẩu phần chuẩn riêng cho giống trong các nguồn đã tra.",
@@ -3241,7 +3457,16 @@
    "hoat_dong_goi_y": "Đi bộ mỗi ngày, chơi ngoài trời, canh gác quanh nhà; huấn luyện obedience.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "Animal Platoon (#AnimalPlatoon)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/WRhQtzoLOWI",
+   "platform": "youtube",
+   "title": "Thai Bangkaew Dog Pros and Cons | Thai Bangkaew Dog Advantages and Disadvantages",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Animal Platoon. Dự phòng: tvbjfq9x0V0 (decorexpro), oU7YH3rwfFo (Hepper), 11XE1QsEfmk (Dogster).",
+   "video_id": "WRhQtzoLOWI",
+   "watch_url": "https://www.youtube.com/watch?v=WRhQtzoLOWI"
+  }
  },
  {
   "an_uong": "Thức ăn hàng ngày chủ yếu là thức ăn cân bằng chất lượng cao (90%), treats tối đa 10%; lượng ăn theo hướng dẫn trên bao bì và hỏi bác sĩ thú y để xác định khẩu phần theo cân nặng lý tưởng, giai đoạn sống và mức vận động (PetMD). Thức ăn đạt chuẩn AAFCO thì giống khỏe mạnh không cần bổ sung; bác sĩ thú y có thể đề nghị bổ sung khớp hoặc omega-3 nếu chó có loạn sản xương hông hoặc xoang bì ảnh hưởng cột sống.",
@@ -3337,7 +3562,16 @@
    "hoat_dong_goi_y": "Đi bộ, hiking, bơi lội, chạy trong sân có rào, chơi fetch, agility, rally, obedience, săn bắn.",
    "phut_toi_thieu": 60
   },
-  "video": null
+  "video": {
+   "channel": "Animal Watch (Anneka Svenska)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/VpGB9IX8KLA",
+   "platform": "youtube",
+   "title": "THE THAI RIDGEBACK - FIERCE GUARD DOG? ไทยหลังอาน",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Animal Watch; Anneka gặp Goblin, một trong số ít Thai Ridgeback ở UK. Dự phòng: UaAtZDlXUlI (Dogumentary TV), oR0lEcjese4 (Dogs Wiz), Owxm-2X6qBE (Smart Dog Lover).",
+   "video_id": "VpGB9IX8KLA",
+   "watch_url": "https://www.youtube.com/watch?v=VpGB9IX8KLA"
+  }
  },
  {
   "an_uong": "Chó con 6–8 tuần tuổi tới khoảng 2 tuổi ăn thức ăn large-breed puppy đạt chuẩn AAFCO (giống trưởng thành chậm nên ăn thức ăn chó con quá 1 tuổi); từ 2 tuổi chuyển sang thức ăn trưởng thành; chó già 6–7 tuổi trở lên dùng thức ăn senior đạt chuẩn AAFCO (PetMD). Chó trưởng thành ăn 2 bữa/ngày (sáng và tối); chó con 3 bữa/ngày. Không vận động trong 1 giờ sau khi ăn và chia nhỏ bữa để giảm nguy cơ xoắn dạ dày (GDV); chó rất năng động có thể cần thức ăn giàu đạm hơn, chó ít vận động tránh cho ăn quá nhiều (PetMD).",
@@ -3454,7 +3688,16 @@
    "hoat_dong_goi_y": "Đi bộ, chơi với đồ chơi, canh giữ gia súc, chơi trong tuyết; tuần tra trong sân rào rộng.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "Animal Watch (Anneka Svenska)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/7aIzWW0aP64",
+   "platform": "youtube",
+   "title": "CHINESE TIBETAN MASTIFF - The World's Most Expensive Dog",
+   "verified_how": "Mở trang watch: mô tả ghi Anneka thăm 2 Tibetan Mastiff lớn ở UK, giải thích sự thật về giống. LƯU Ý: tiêu đề có chữ 'Chinese' nhưng video là về Tibetan Mastiff nói chung. Đã bỏ RS341c1eb-I (watch trả title trống, nghi đã gỡ); dự phòng y4i6jlsZFqU (Dogs 101 fan re-upload, kênh không xác định).",
+   "video_id": "7aIzWW0aP64",
+   "watch_url": "https://www.youtube.com/watch?v=7aIzWW0aP64"
+  }
  },
  {
   "an_uong": "Cho ăn thức ăn chất lượng cao dành cho giống nhỏ hoặc vừa, đạt chuẩn AAFCO theo giai đoạn sống; chó trưởng thành ăn 2 bữa/ngày, chó con 3–4 bữa/ngày; treats không quá 10% khẩu phần (PetMD). Lượng ăn theo hướng dẫn trên bao bì theo cân nặng lý tưởng; hỏi bác sĩ thú y để có khẩu phần riêng. Chó khỏe mạnh ăn thức ăn đạt chuẩn AAFCO thường không cần bổ sung; bác sĩ thú y có thể đề nghị omega-3 nếu có viêm da cơ địa, hoặc bổ sung khớp nếu có vấn đề khớp (PetMD).",
@@ -3573,7 +3816,16 @@
    "hoat_dong_goi_y": "Đi bộ dài, hiking, agility, rally, nose work, flyball, chạy quanh sân; chơi tương tác mỗi ngày.",
    "phut_toi_thieu": 60
   },
-  "video": null
+  "video": {
+   "channel": "Dog Advice Videos",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/9_7JIdfVSGM",
+   "platform": "youtube",
+   "title": "Tibetan Terrier dog breed guide",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống; mô tả là video breed profile do chuyên gia chó + chủ nuôi giống từ đầu thập niên 1990 trình bày (tính khí, huấn luyện, grooming). Kênh không xác định được (đã search theo tiêu đề, không ra tên kênh). | kênh điền từ oEmbed author_name (coordinator).",
+   "video_id": "9_7JIdfVSGM",
+   "watch_url": "https://www.youtube.com/watch?v=9_7JIdfVSGM"
+  }
  },
  {
   "an_uong": "Cho ăn thức ăn thương mại (hạt hoặc ướt) đạt chuẩn AAFCO để đảm bảo khẩu phần đầy đủ và cân bằng; chó con ăn thức ăn dành cho chó con hoặc mọi giai đoạn sống, hỏi bác sĩ thú y để chọn loại tốt nhất (PetMD). Chó trưởng thành ăn lượng đo sẵn 2 bữa/ngày; chó con ăn ít nhất 3 bữa/ngày theo lịch cố định để ngừa hạ đường huyết. Bổ sung dinh dưỡng chỉ dùng khi bác sĩ thú y khuyên, không tự ý cho uống (PetMD).",
@@ -3675,7 +3927,16 @@
    "hoat_dong_goi_y": "Đi bộ ngắn có dây, agility, scent work, fetch, rally, âu yếm và chơi đùa cùng gia đình.",
    "phut_toi_thieu": null
   },
-  "video": null
+  "video": {
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/LVxGu3lzlYA",
+   "platform": "youtube",
+   "title": "Band of Tibetan Spaniels Face Off With Snake | Too Cute!",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Animal Planet; cảnh quay thật một bầy Tibetan Spaniel đối mặt với rắn (clip chương trình Too Cute!). Tìm được qua embed trên yourpuppyinfo.blogspot.com nhưng đã mở watch kiểm chứng trực tiếp (blogspot từng gắn nhầm video ở giống Shikoku nên không tin embed chưa kiểm chứng). Đã bỏ: video AKC chỉ có trên Facebook, video xYJbVu1g7DA / r1VZBgtyUlw là giống lai Tibetan Spaniel Poodle Mix (cấm).",
+   "video_id": "LVxGu3lzlYA",
+   "watch_url": "https://www.youtube.com/watch?v=LVxGu3lzlYA"
+  }
  },
  {
   "id": "cho-tornjak",
@@ -3766,7 +4027,16 @@
     "tac_gia": "Tomasz Waśko"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "ROCADOG (linktr.ee/rocadog)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/WWHxGlwXVTA",
+   "platform": "youtube",
+   "title": "Tornjak Dog Breed - Facts and Information",
+   "verified_how": "Mở trang watch: tiêu đề + mô tả ghi rõ tên giống, kênh ROCADOG (timestamps tới 4:07). Nguồn: toppetshop.co.uk + dogster.com cùng nhúng.",
+   "video_id": "WWHxGlwXVTA",
+   "watch_url": "https://www.youtube.com/watch?v=WWHxGlwXVTA"
+  }
  },
  {
   "id": "cho-tosa",
@@ -3858,7 +4128,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "DogsWiz (dogswiz.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/nc2zYZLK32Q",
+   "platform": "youtube",
+   "title": "Tosa Inu - Top 10 Facts (Japanese Mastiff)",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh DogsWiz (chapters tới 8:24). Nguồn: reptileknowledge.com nhúng. Đã mở NBmdHfkQHt4 (decorexpro) nhưng đó là clip chó con Tosa ở dog show, tiêu đề tiếng Nga — không chọn.",
+   "video_id": "nc2zYZLK32Q",
+   "watch_url": "https://www.youtube.com/watch?v=nc2zYZLK32Q"
+  }
  },
  {
   "id": "cho-transylvanian-hound",
@@ -3950,7 +4229,16 @@
     "tac_gia": "Czynk Ede"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "Pets Aplenty (@petsaplenty)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/1dOL61yQyds",
+   "platform": "youtube",
+   "title": "Meet the Mysterious Transylvanian Hound: What Makes It So Unique?",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Pets Aplenty (timestamps tới 8:44). Nguồn: emma.ca nhúng. Dự phòng: WYW1hiIfS9k 'Transylvanian Hound - TOP 10 Interesting Facts' (ROCADOG, đã mở watch xác nhận).",
+   "video_id": "1dOL61yQyds",
+   "watch_url": "https://www.youtube.com/watch?v=1dOL61yQyds"
+  }
  },
  {
   "id": "cho-tyrolean-hound",
@@ -4176,7 +4464,16 @@
     "tac_gia": "Eddie Moto"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "PetzPaws (Learn, Don't Return)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/XzSG0XA2Nk8",
+   "platform": "youtube",
+   "title": "🐶Vizsla -📚Learn,🚫Don't↩️Return -📜History #petzpaws #learndontreturn #vizsla",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh PetzPaws (series Learn, Don't Return); mô tả: lịch sử giống Vizsla hơn 1.000 năm. Nguồn: petzpaws.com nhúng. Dự phòng cùng series: js8IsaqutQs, Geyyt1eZi-U.",
+   "video_id": "XzSG0XA2Nk8",
+   "watch_url": "https://www.youtube.com/watch?v=XzSG0XA2Nk8"
+  }
  },
  {
   "id": "cho-volpino-italiano",
@@ -4273,7 +4570,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "ROCADOG (linktr.ee/rocadog)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Ot3uyndzOAI",
+   "platform": "youtube",
+   "title": "Volpino Italiano Dog Breed - Facts and Information",
+   "verified_how": "Mở trang watch: tiêu đề + mô tả ghi rõ tên giống, kênh ROCADOG (timestamps tới 3:34). Nguồn: rocadog.com + dogster.com + barkjunction cùng nhúng. Dự phòng: BlqMM99OREA (mascotarios), IpUL6v2k1m8 (decorexpro).",
+   "video_id": "Ot3uyndzOAI",
+   "watch_url": "https://www.youtube.com/watch?v=Ot3uyndzOAI"
+  }
  },
  {
   "id": "cho-weimaraner",
@@ -4391,7 +4697,16 @@
     "tac_gia": "Jamesdisher"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "CKC — Continental Kennel Club (ckcusa.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/CREUzCa3ElQ",
+   "platform": "youtube",
+   "title": "Weimaraner | CKC Breed Facts & Profile",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh CKC, series CKC Breed Spotlight. Nguồn: ckcusa.com. Dự phòng: vgmhf3MBtuo (AKC, Weimaraner làm việc ngoài đồng), gUeLy5fsL6Y (octadog).",
+   "video_id": "CREUzCa3ElQ",
+   "watch_url": "https://www.youtube.com/watch?v=CREUzCa3ElQ"
+  }
  },
  {
   "id": "cho-welsh-springer-spaniel",
@@ -4511,7 +4826,16 @@
     "tac_gia": "Siri"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "PetSupplies.com",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/_ngyxaAdPqU",
+   "platform": "youtube",
+   "title": "Welsh Springer Spaniel - Chapter 1",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống; mô tả: 'Here is the loyal Welsh Springer Spaniel... official PetSupplies.com YouTube channel'. Nguồn: canadogs.ca nhúng. Dự phòng: S9MXxmd04sM (furlyo, video grooming), I1ZVYu8ikdA (forum, nhiều chó Welsh).",
+   "video_id": "_ngyxaAdPqU",
+   "watch_url": "https://www.youtube.com/watch?v=_ngyxaAdPqU"
+  }
  },
  {
   "id": "cho-welsh-terrier",
@@ -4635,7 +4959,16 @@
     "tac_gia": "Brian chee"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "Darwyn Welsh Terriers",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/4kR8RW2BaTI",
+   "platform": "youtube",
+   "title": "Welsh Terrier BOB winner at National Dog Show 2025 - CH Darwyn's Black Magic",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống; mô tả: chó Welsh Terrier Draco thắng Best of Breed tại National Dog Show 2025, chiếu trên NBC, chủ/breeder Larisa Hotchin (Darwyn Welsh Terriers, Canada). LƯU Ý: đây là cảnh quay show-ring của 1 chó thắng giải, không phải video giới thiệu giống tổng quát — chọn vì các ứng viên khác yếu hơn (video grooming, video so sánh A vs B, video chó xem TV).",
+   "video_id": "4kR8RW2BaTI",
+   "watch_url": "https://www.youtube.com/watch?v=4kR8RW2BaTI"
+  }
  },
  {
   "id": "cho-west-highland-white-terrier",
@@ -4759,7 +5092,16 @@
     "tac_gia": "Cvmontuy"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "Burke's Backyard",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/S1SY-NhVpXc",
+   "platform": "youtube",
+   "title": "West Highland White Terrier Road Test. Burke's Backyard.",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Burke's Backyard (chương trình TV Úc); mô tả: phỏng vấn breeder + chủ nuôi về tính cách, chăm sóc, sức khỏe Westie. Nguồn: burkesbackyard.com.au nhúng. Đã bỏ W6VWSoX_cds (Know Your Breed — watch trả title trống, nghi đã gỡ) và dGFXGwHsA5Y (cũng title trống).",
+   "video_id": "S1SY-NhVpXc",
+   "watch_url": "https://www.youtube.com/watch?v=S1SY-NhVpXc"
+  }
  },
  {
   "id": "cho-west-siberian-laika",
@@ -4850,7 +5192,16 @@
     "tac_gia": "LS"
    }
   ],
-  "video": null
+  "video": {
+   "channel": "Critter Mountain",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/qloHeIPoVXg",
+   "platform": "youtube",
+   "title": "Hunting with the laikas in West Virginia! 🐻",
+   "verified_how": "Mở trang watch: mô tả ghi rõ 'this time with our West Siberian Laikas!' + hashtag #WestSiberianLaika; cảnh quay thật chó đi săn ở West Virginia. LƯU Ý: tiêu đề chỉ ghi 'laikas', tên đầy đủ nằm trong mô tả + hashtag. Dự phòng: QjdE6Xuy1jE (decorexpro, chưa mở watch).",
+   "video_id": "qloHeIPoVXg",
+   "watch_url": "https://www.youtube.com/watch?v=qloHeIPoVXg"
+  }
  },
  {
   "id": "cho-westphalian-dachsbracke",
@@ -4882,7 +5233,16 @@
     "tac_gia": "Stute.s"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Westfälische Dachsbracke",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/lKiZHPfs6-4",
+   "platform": "youtube",
+   "title": "Westfälische Dachsbracke - Jagd: Weidmannsheil!",
+   "verified_how": "Mở trang watch qua link youtu.be trên mascotarios.org: tiêu đề + mô tả tiếng Đức ghi rõ tên giống; cảnh săn thật — chó Xaver vom Loreleyfelsen đưa con mồi về cho chủ sau 2,5 km lần dấu. Kênh không xác định được (mô tả dẫn www.deutscher-bracken-club.de). LƯU Ý: tiêu đề tiếng Đức, không phải tiếng Anh — chấp nhận vì giống hiếm, không có video tiếng Anh xác minh được. Đã bỏ iceLjZ_86t0 (Dogster nhúng NHẦM video Alpine Dachsbracke lên trang Westphalian — mở watch mới biết sai giống). Dự phòng: kF_II-ZJR1Q (chó Lea 10 tháng tuổi, video nhà, tiêu đề tiếng Đức). | kênh điền từ oEmbed author_name (coordinator).",
+   "video_id": "lKiZHPfs6-4",
+   "watch_url": "https://www.youtube.com/watch?v=lKiZHPfs6-4"
+  },
   "nguon_goc": {
    "xuat_xu": "Westphalia, Đức",
    "lich_su": "Giống chó săn mùi chân ngắn này được mô tả lần đầu năm 1886 như một dạng của chó săn Đức (German Hound), và được Câu lạc bộ Chó giống Đức (VDH) công nhận với tên hiện tại năm 1935; FCI công nhận là giống số 100, nhóm 6 (chó săn mùi), mục 1.3 (chó săn cỡ nhỏ). Đây là giống tổ tiên của chó Drever Thụy Điển — Drever được đăng ký lần đầu ở Thụy Điển năm 1910 dưới tên Westfälische Dachsbracke, rồi đổi tên năm 1947. Việc dùng Westphalian Dachsbracke để săn đã phần lớn bị Drever thay thế, và giống này nay hiếm gặp ngay cả ở quê hương Đức (Wikipedia).",
@@ -4972,7 +5332,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Dogs Online",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/r3yw308ebUg",
+   "platform": "youtube",
+   "title": "The Wetterhoun (english spoken)",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống + 'english spoken'; trang Stabyhoun UK giới thiệu là video chó Wetterhoun đang làm việc. Mô tả video trống, kênh không xác định được. Dự phòng: L529HApU_e8 (emma.ca nhúng, chưa mở watch). | kênh điền từ oEmbed author_name (coordinator).",
+   "video_id": "r3yw308ebUg",
+   "watch_url": "https://www.youtube.com/watch?v=r3yw308ebUg"
+  },
   "nguon_goc": {
    "xuat_xu": "Tỉnh Friesland, Hà Lan",
    "lich_su": "Wetterhoun (tiếng Frisia Wetterhûn, nghĩa là 'chó nước') đã sống ở Friesland ít nhất 400 năm, được cho là xuất phát từ chó của người Romani lai với chó Frisia bản địa, có thể là giống Old Water Dog nay đã tuyệt chủng. Chúng từng được dùng để săn chồn hôi (fitch) và rái cá nguy hiểm dưới nước, tha mồi chim nước và canh gác. Giống suýt tuyệt chủng trong Thế chiến II rồi được những người yêu giống khôi phục bằng lai tạo cẩn thận; quần thể toàn cầu khoảng 1.000 con (FCI, số liệu 2013). FCI công nhận ở nhóm 8, mục chó nước; United Kennel Club công nhận ở nhóm chó săn (Wikipedia, FCI).",
@@ -5065,7 +5434,16 @@
     "tac_gia": "Svenska Mässan"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "CKC — Continental Kennel Club (ckcusa.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/B5ZPfT9iU1U",
+   "platform": "youtube",
+   "title": "Whippet  | CKC Breed Facts & Profile",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh CKC, series CKC Breed Spotlight. Nguồn: ckcusa.com. Dự phòng: _BS1t3KDIbE ('The Whippet | Everyone Gets Whippets Wrong'), xPeJuUpF8Do (ShowPaws).",
+   "video_id": "B5ZPfT9iU1U",
+   "watch_url": "https://www.youtube.com/watch?v=B5ZPfT9iU1U"
+  },
   "nguon_goc": {
    "xuat_xu": "Anh (miền Bắc nước Anh)",
    "lich_su": "Whippet là chó săn thị giác Anh, cỡ nằm giữa Greyhound và Italian Greyhound. Từ 'whippet' xuất hiện lần đầu trong tiếng Anh năm 1610; tên giống bắt nguồn từ từ thế kỷ 17 nghĩa là 'di chuyển nhanh nhẹn'. Thế kỷ 19, đua Whippet là môn thể thao phổ biến ở miền Bắc nước Anh và xứ Wales, khiến giống có biệt danh 'ngựa đua của người nghèo'. The Kennel Club công nhận giống năm 1891; AKC công nhận sớm hơn, năm 1888 (Wikipedia).",
@@ -5286,7 +5664,16 @@
     "tac_gia": "Alicia Nijdam"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "ROCADOG (linktr.ee/rocadog)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/r1goFwEqCek",
+   "platform": "youtube",
+   "title": "Wire Fox Terrier - TOP 10 Interesting Facts",
+   "verified_how": "Mở trang watch: tiêu đề + mô tả ghi rõ tên giống, kênh ROCADOG (timestamps tới 3:32). Nguồn: rocadog.com nhúng. Dự phòng: 3JmDM2xVpo8 (Animal Platoon, Pros and Cons), M4H3A8nJSyY (emma.ca).",
+   "video_id": "r1goFwEqCek",
+   "watch_url": "https://www.youtube.com/watch?v=r1goFwEqCek"
+  },
   "nguon_goc": {
    "xuat_xu": "Anh",
    "lich_su": "Wire Fox Terrier được phát triển ở Anh bởi những người đam mê săn cáo, được cho là hậu duệ của giống chó sục lông thô đen-nâu nay đã tuyệt chủng ở xứ Wales, Derbyshire và Durham; chúng được lai tạo để đuổi cáo vào hang — đuôi ngắn, khỏe (thường cắt ngắn) từng được thợ săn dùng như tay cầm để kéo chó ra. Vua Edward VII từng nuôi một con tên Caesar; giống nổi tiếng toàn cầu nhờ loạt phim The Thin Man thập niên 1930 (chó Asta) và nhân vật Milou (Snowy) trong truyện Tintin. Tính đến 2019, giống giữ kỷ lục 15 lần Best in Show tại Westminster — nhiều hơn bất kỳ giống nào (Wikipedia).",
@@ -5394,7 +5781,16 @@
     "tac_gia": "CarolPtak"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Project Upland Magazine (Hunting Dog Confidential)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/inr6TiuQN1c",
+   "platform": "youtube",
+   "title": "Where Did the Wirehaired Pointing Griffon Come From?",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống; mô tả: tập Hunting Dog Confidential, host Craig Koshyk kể lịch sử giống từ Eduard Korthals. LƯU Ý: video tập trung vào lịch sử giống (narration + ảnh/clip), không phải breed profile tổng quát. Nguồn: griffonsoutwest.com nhúng. Dự phòng: t3WHxridWjU (furlyo), nx0jbnNgU9M (canadogs).",
+   "video_id": "inr6TiuQN1c",
+   "watch_url": "https://www.youtube.com/watch?v=inr6TiuQN1c"
+  },
   "nguon_goc": {
    "xuat_xu": "Hà Lan / Đức / Pháp (người sáng lập Eduard Karel Korthals, quốc tịch Hà Lan; trại Ipenwoud ở Biebesheim am Rhein, Đức)",
    "lich_su": "Eduard Karel Korthals được ghi công tạo ra giống khoảng năm 1873 với ước mơ tạo chó săn đa năng lý tưởng: bền bỉ, sung sức và tận tụy với chủ. Dòng lai bắt đầu năm 1874 với chó cái nền 'Mouche' cùng 5 chó 'Griffon' khác; các con cháu Moustache I, Lina và Querida được gọi là 'Korthals Patriarchs'. Câu lạc bộ griffon đầu tiên thành lập năm 1888. Con Griffon đầu tiên AKC đăng ký là 'Zolette' năm 1887 (ghi là 'Russian Setter'); giống được AKC công nhận chính thức với tên Wirehaired Pointing Griffon năm 1916, cùng năm 16 con xuất hiện tại Westminster (Wikipedia).",
@@ -5506,7 +5902,16 @@
     "tac_gia": "Pleple2000"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "DogsWiz (dogswiz.com)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/71N-lCyiFMA",
+   "platform": "youtube",
+   "title": "Wirehaired Vizsla - Top 10 Facts",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh DogsWiz; mô tả: top 10 facts về Wirehaired Vizsla. Nguồn: furlyo.com + canadogs.ca + happypetzone.com cùng nhúng. Dự phòng: YquKduDBlX4 (chó làm việc với chim cút), eZcpQLk4AhQ (Dogster).",
+   "video_id": "71N-lCyiFMA",
+   "watch_url": "https://www.youtube.com/watch?v=71N-lCyiFMA"
+  },
   "nguon_goc": {
    "xuat_xu": "Hungary",
    "lich_su": "Wirehaired Vizsla là giống hoàn toàn riêng biệt với Vizsla lông ngắn quen thuộc hơn. Giống được phát triển vào thập niên 1930 bởi Vasas Jozsef và Gresznarik Laszlo: lai hai chó cái Vizsla (Zsuzsi và Csibi) với chó đực German Wirehaired Pointer toàn màu gan (Astor von Potat), nhằm giữ màu lông của Vizsla nhưng có bộ lông dày hơn và khung xương chắc hơn để làm việc trong thời tiết lạnh và tha mồi từ nước băng. FCI công nhận năm 1963; AKC công nhận đầy đủ ngày 2/7/2014. Năm 2009, toàn thế giới có khoảng 2.500–3.000 con, trong đó Mỹ khoảng 400–450 con (Wikipedia).",
@@ -5617,7 +6022,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Dogumentary TV (@dogumentarytv)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/0Vk5iKiOd8w",
+   "platform": "youtube",
+   "title": "ALL ABOUT XOLOITZCUINTLI: THE MEXICAN HAIRLESS DOG",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống, kênh Dogumentary TV; Kay Lawson (breeder + AKC judge, Xoloitzcuintli Club of America) giới thiệu giống từ A–Z. Có transcript độc lập trên youtubetotranscript.com khớp nội dung.",
+   "video_id": "0Vk5iKiOd8w",
+   "watch_url": "https://www.youtube.com/watch?v=0Vk5iKiOd8w"
+  },
   "nguon_goc": {
    "xuat_xu": "Mexico",
    "lich_su": "Xoloitzcuintle (gọi tắt Xolo) là một trong những giống chó không lông cổ xưa nhất; tượng gốm hình chó không lông đã được tìm thấy trong các khu chôn cất ở miền Tây Mexico cổ đại, nơi chó được hiến tế và chôn cùng chủ để dẫn linh hồn sang thế giới bên kia. Tên giống bắt nguồn từ tiếng Nahuatl: thần Xolotl + itzcuintli (nghĩa là 'chó'). Giống suýt tuyệt chủng cho tới 'Xolo Expedition' năm 1954 tìm được 10 con thuần chủng làm nền tảng khôi phục; FCI công nhận ngày 1/5/1956. AKC đăng ký con đầu tiên năm 1887, loại khỏi stud book năm 1959 vì khan hiếm, rồi nhận lại năm 2009 và vào stud book tháng 12/2010. Ngày 12/8/2016, Thị trưởng Mexico City công nhận Xolo là di sản văn hóa của thành phố (Wikipedia).",
@@ -5730,7 +6144,16 @@
     "tac_gia": "Canarian"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Dog Verse",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/tXrI1o2W968",
+   "platform": "youtube",
+   "title": "Yakutian Laika Dog Breed Profile: Care, Temperament, History & Facts",
+   "verified_how": "Mở trang watch: tiêu đề + mô tả ghi rõ tên giống, kênh Dog Verse; breed profile đầy đủ (lịch sử, ngoại hình, tính khí, tập luyện, grooming, chịu lạnh). Dự phòng: Wpz_2UE_OzU ('Earth's Coldest Supermodel'), jhYMOzm-3WA ('Russia's Super Sled Dogs'), lmrBMMQdblk (decorexpro).",
+   "video_id": "tXrI1o2W968",
+   "watch_url": "https://www.youtube.com/watch?v=tXrI1o2W968"
+  },
   "nguon_goc": {
    "xuat_xu": "Yakutia (Sakha), Siberia, Nga",
    "lich_su": "Yakutian Laika là giống chó cổ xưa do người Yakut bản địa phát triển làm chó đa năng: săn thú và chim, chăn tuần lộc và kéo xe trượt tuyết; trong tiếng Sakha, giống gọi là 'Sakha yta' (chó Yakut). Bằng chứng khảo cổ về giống có niên đại tới 12.500 năm, tàn tích xe trượt và dây cương có niên đại phóng xạ 7.800–8.000 năm. Số lượng suy giảm từ thập niên 1940 tới 1990, xuống thấp nhất 3.000 con năm 1998 rồi được khôi phục; giống được Câu lạc bộ Chó giống Nga và FCI công nhận, vào Foundation Stock Service của AKC năm 2017 và chuyển sang nhóm Miscellaneous của AKC năm 2024 (Wikipedia).",
@@ -5946,7 +6369,16 @@
     "tac_gia": "Pleple2000"
    }
   ],
-  "video": null,
+  "video": {
+   "channel": "Project Upland Magazine (Hunting Dog Confidential)",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/OYnC-UuQG28",
+   "platform": "youtube",
+   "title": "Did the Český Fousek Shape the Wirehaired Dog Breeds?",
+   "verified_how": "Mở trang watch: tiêu đề ghi rõ tên giống; mô tả: Craig Koshyk truy vết lịch sử, di truyền và di sản của Český Fousek. LƯU Ý: video tập trung vào lịch sử + ảnh hưởng của giống lên các giống wirehaired khác, không phải breed profile tổng quát. Nguồn: projectupland.com.",
+   "video_id": "OYnC-UuQG28",
+   "watch_url": "https://www.youtube.com/watch?v=OYnC-UuQG28"
+  },
   "nguon_goc": {
    "xuat_xu": "Séc (Bohemia)",
    "lich_su": "Český Fousek (tiếng Séc: český = thuộc Séc, fousek bắt nguồn từ vousy/vousky = râu ria) là chó săn đa năng của Séc, với tiêu chuẩn viết đầu tiên từ thế kỷ 19 và FCI công nhận năm 1964. Giống suýt tuyệt chủng vào thập niên 1920, được các nhà nhân giống Séc cứu bằng cách lai với chó săn đa năng khác như German Shorthaired Pointer và German Wirehaired Pointer — việc này khiến Câu lạc bộ Chó giống Đức phản đối công nhận vì giống gần như giống hệt Stichelhaar về di truyền. Giống còn được dùng để tạo đàn nền cho chó Slovak Rough-haired Pointer (Wikipedia).",
