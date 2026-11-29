@@ -1,0 +1,554 @@
+[
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Wikipedia EN ghi 2.000–7.000 m ở vùng ôn đới; trong bài viết chi tiết ghi thường hình thành ở 2.000–6.100 m. Thuộc tầng giữa (Family B, middle-level).",
+    "bao_hieu_thoi_tiet": "Thường gặp trong thời tiết ổn định, tự nó hầu như không gây mưa — chỉ có virga (mưa rơi rồi bay hơi trước khi chạm đất). Tuy nhiên các loài castellanus và floccus báo hiệu không khí tầng giữa bất ổn, có thể phát triển thành giông vào cuối ngày.",
+    "en_name": "Altocumulus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b01-altocumulus",
+    "khi_nao_thuong_thay": "Rất phổ biến quanh năm; thường thấy giữa frông nóng và frông lạnh của một vùng áp thấp, hoặc khi lớp mây trung tầng bắt đầu vỡ ra. Buổi sáng thấy castellanus hoặc floccus thì cần để ý thời tiết chiều.",
+    "latin_full": "Altocumulus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây tầng giữa gồm các khối cầu hoặc cuộn mây xếp thành lớp hoặc từng mảng, từng phần tử lớn hơn và sẫm hơn mây ti tích (cirrocumulus) nhưng nhỏ hơn mây tầng tích (stratocumulus). Mây có màu trắng hoặc xám, thường có mặt sẫm bóng; các khối mây rời nhau, có thể trải rộng hàng nghìn km vuông. Đây là chi mây đa dạng nhất về loài và dạng biến thể.",
+    "notes": "Tên tiếng Việt 'Mây trung tích' là tên chuẩn theo Wikipedia tiếng Việt. Ảnh tải về là bản thu nhỏ 1280 px từ file gốc trên Commons.",
+    "photo": {
+      "author": "Rubbish computer",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_Galley_Common_July_31_2021.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Altocumulus_Galley_Common_July_31_2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "local_file": "images/b01-altocumulus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      },
+      {
+        "label": "Wikipedia tiếng Việt — Đám mây (bảng tên chi)",
+        "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A1m_m%C3%A2y"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích",
+    "en": {
+      "description": "A middle-level cloud made up of rounded masses or rolls arranged in layers or patches; each element is larger and darker than cirrocumulus but smaller than stratocumulus. The cloud is white or grey, often with a shaded underside; the masses are separate from one another and can spread over thousands of square kilometres. This is the most diverse genus in terms of species and varieties.",
+      "weather_sign": "Usually seen in settled weather; on its own it almost never brings rain — only virga (rain that evaporates before reaching the ground). However, the castellanus and floccus species signal instability in the middle level and can develop into thunderstorms by late in the day.",
+      "when_seen": "Very common all year round; often seen between the warm front and the cold front of a low-pressure system, or when a layer of altostratus begins to break up. If castellanus or floccus is seen in the morning, watch the weather in the afternoon.",
+      "notes": "The Vietnamese name 'Mây trung tích' is the standard name according to Vietnamese Wikipedia. The downloaded image is a 1280 px thumbnail of the original file on Commons.",
+      "altitude_note": "Wikipedia EN gives 2,000–7,000 m in temperate regions; in the detailed article it is usually formed at 2,000–6,100 m. It belongs to the middle level (Family B, middle-level)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Vùng cực 2.000–4.000 m, vùng ôn đới 2.000–7.000 m, vùng nhiệt đới tới 8.000 m (theo Wikipedia EN). Dày 1.000–5.000 m, có thể phủ hàng trăm km.",
+    "bao_hieu_thoi_tiet": "Thường hình thành trước frông nóng hoặc frông tắc, báo hiệu frông đang tới; mưa hoặc tuyết liên tục thường bắt đầu trong 12–24 giờ sau đó, khi lớp mây dày lên thành mây vũ tầng. Bản thân altostratus ít gây mưa đáng kể, chỉ có thể mưa phùn nhẹ hoặc virga; giông có thể lẫn bên trong nhưng không phải do chính nó tạo ra.",
+    "en_name": "Altostratus",
+    "genus_parent": "Altostratus",
+    "group": "Mây trung",
+    "id": "b02-altostratus",
+    "khi_nao_thuong_thay": "Khi frông nóng đang tiến tới: mây ti tầng dày dần và hạ thấp thành altostratus. Cũng gặp khi mây vũ tầng mỏng đi, hoặc do đỉnh mây giông lan ra. Phủ trung bình khoảng 16% bề mặt Trái Đất, ít hơn vào mùa hè ở vùng ôn đới.",
+    "latin_full": "Altostratus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Tấm mây xám hoặc xám xanh đồng nhất, phẳng, gần như không có chi tiết, phủ một phần hoặc toàn bộ bầu trời. Mặt Trời nhìn xuyên qua lớp mây mỏng trông mờ như qua kính mờ, không tạo bóng rõ — đây là dấu hiệu nhận biết đáng tin cậy. Không chia loài (species) vì hình dạng quá đơn điệu; chỉ có 5 dạng biến thể: duplicatus, opacus, radiatus, translucidus, undulatus.",
+    "notes": "Tên tiếng Việt 'Mây trung tầng' là tên chuẩn theo Wikipedia tiếng Việt. WMO và Wikipedia đều xác nhận Altostratus không có species. Ảnh tải về là bản thu nhỏ 1280 px từ file gốc trên Commons.",
+    "photo": {
+      "author": "John Robert McPherson",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altostratus_at_sunrise_7th_Brigade_Park_Chermside_P1080043.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Altostratus_at_sunrise_7th_Brigade_Park_Chermside_P1080043.jpg",
+      "license": "CC BY-SA 4.0",
+      "local_file": "images/b02-altostratus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altostratus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altostratus_cloud"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      },
+      {
+        "label": "Wikipedia tiếng Việt — Đám mây (bảng tên chi)",
+        "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A1m_m%C3%A2y"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tầng",
+    "en": {
+      "description": "A uniform grey or blue-grey sheet of cloud, flat and almost featureless, covering part or all of the sky. The Sun seen through a thin layer looks blurred, as through frosted glass, and casts no clear shadow — a reliable identification sign. It has no species (the shape is too monotonous); there are only 5 varieties: duplicatus, opacus, radiatus, translucidus, undulatus.",
+      "weather_sign": "Usually forms ahead of a warm front or an occluded front, signalling that the front is approaching; steady rain or snow typically begins 12–24 hours later, as the layer thickens into nimbostratus. Altostratus itself rarely causes significant precipitation, only light drizzle or virga; thunderstorms may be embedded within it, but it does not generate them itself.",
+      "when_seen": "When a warm front is approaching: cirrostratus thickens and lowers into altostratus. Also seen when nimbostratus thins out, or from the spreading tops of thunderstorm clouds. It covers on average about 16% of the Earth's surface, less in summer in temperate regions.",
+      "notes": "The Vietnamese name 'Mây trung tầng' is the standard name according to Vietnamese Wikipedia. WMO and Wikipedia both confirm that Altostratus has no species. The downloaded image is a 1280 px thumbnail of the original file on Commons.",
+      "altitude_note": "Polar regions 2,000–4,000 m, temperate regions 2,000–7,000 m, tropical regions up to 8,000 m (according to Wikipedia EN). 1,000–5,000 m thick, and can cover hundreds of kilometres."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "Đáy từ ~500 m, thân mây trải lên tới ~5.500 m",
+    "altitude_note": "Wikipedia EN ghi 500–5.500 m; đáy mây khuếch tán, thường ở tầng thấp tới 2.000–4.000 m ở tầng giữa. Đây là chi đa tầng (multi-level): hình thành phổ biến nhất ở tầng giữa rồi lan dọc lên tầng cao và xuống tầng thấp. Trong trang này xếp vào nhóm Mây trung theo phân loại WMO (cùng nhóm với Altocumulus, Altostratus trong bảng tầng giữa), nhưng đáy mây thuộc tầng thấp.",
+    "bao_hieu_thoi_tiet": "Đây là mây gây mưa chính: mưa, tuyết hoặc mưa đá nhỏ liên tục, vừa phải, có thể kéo dài nhiều giờ tới nhiều ngày tùy tốc độ di chuyển của frông. Không có sấm sét — nếu có sấm sét thì đó là mây vũ tích lẫn bên trong, không phải do nimbostratus tạo ra.",
+    "en_name": "Nimbostratus",
+    "genus_parent": "Nimbostratus",
+    "group": "Mây trung",
+    "id": "b03-nimbostratus",
+    "khi_nao_thuong_thay": "Dọc theo frông nóng hoặc frông tắc, khi khối không khí ấm ẩm dâng lên chậm; thường do mây trung tầng dày dần và hạ thấp mà thành. Sau khi frông đi qua, nimbostratus thường được thay bằng mây tầng hoặc mây tầng tích. Gặp nhiều nhất ở vĩ độ giữa.",
+    "latin_full": "Nimbostratus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Lớp mây xám sẫm, dày, gần như đồng nhất và không có chi tiết, đáy mây mờ khuếch tán, đủ dày để che khuất hoàn toàn Mặt Trời. Mây trải rộng trên diện tích lớn, thường trông như được chiếu sáng từ bên trong dù đáy rất tối. Rất dày, mờ đục và đơn điệu nên không chia loài hay dạng biến thể; chỉ có đặc điểm bổ sung là mưa (praecipitatio), virga và mây phụ pannus ở dưới.",
+    "notes": "Tên tiếng Việt 'Mây vũ tầng' là tên chuẩn theo Wikipedia tiếng Việt. WMO và Wikipedia đều xác nhận Nimbostratus không có species hay variety. Ảnh Ns1.jpg là ảnh minh họa chính trong bài Wikipedia EN, mô tả 'Nimbostratus with pannus' (mây vũ tầng kèm mây phụ pannus). Tác giả không ghi trong metadata Commons.",
+    "photo": {
+      "author": "Không rõ (metadata Commons không ghi tác giả)",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Ns1.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ns1.jpg",
+      "license": "CC BY-SA 3.0",
+      "local_file": "images/b03-nimbostratus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Nimbostratus cloud",
+        "url": "https://en.wikipedia.org/wiki/Nimbostratus_cloud"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      },
+      {
+        "label": "Wikipedia tiếng Việt — Đám mây (bảng tên chi)",
+        "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%A1m_m%C3%A2y"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây vũ tầng",
+    "en": {
+      "description": "A dark grey, thick, almost uniform layer of cloud with no detail, its base diffuse and ill-defined, thick enough to completely hide the Sun. The cloud spreads over a large area, often looking as if lit from within even though its base is very dark. It is so thick, opaque and monotonous that it has no species or varieties; its only supplementary features are precipitation (praecipitatio), virga and the pannus accessory cloud below.",
+      "weather_sign": "This is the main rain cloud: steady, moderate rain, snow or small hail that can last many hours to many days, depending on how fast the front moves. No thunder or lightning — if there is thunder and lightning, it comes from cumulonimbus embedded within, not from nimbostratus itself.",
+      "when_seen": "Along a warm front or an occluded front, when a mass of warm, moist air rises slowly; usually formed by altostratus gradually thickening and lowering. After the front passes, nimbostratus is usually replaced by stratus or stratocumulus. Most common in mid-latitudes.",
+      "notes": "The Vietnamese name 'Mây vũ tầng' is the standard name according to Vietnamese Wikipedia. WMO and Wikipedia both confirm that Nimbostratus has no species or variety. The image Ns1.jpg is the main illustration in the Wikipedia EN article, captioned 'Nimbostratus with pannus' (nimbostratus with the pannus accessory cloud). No author is given in the Commons metadata.",
+      "altitude_note": "Wikipedia EN gives 500–5,500 m; the cloud base is diffuse, usually in the low level up to 2,000–4,000 m in the middle level. This is a multi-level genus: it most commonly forms in the middle level and then extends upward into the high level and downward into the low level. On this page it is placed in the middle-level group under the WMO classification (in the same group as Altocumulus and Altostratus in the middle-level table), although its base belongs to the low level."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Chỉ báo mức bất ổn đối lưu hạn chế ở tầng giữa; tự nó không gây mưa chạm đất, chỉ có virga. Nếu lớp mây dày lên và tối dần thì thời tiết có thể xấu đi.",
+    "en_name": "Altocumulus stratiformis",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b04-altocumulus-stratiformis",
+    "khi_nao_thuong_thay": "Rất thường gặp, quanh năm, ở dạng từng mảng hoặc phủ rộng; hay xuất hiện khi lớp mây trung tầng bắt đầu vỡ vụn, hoặc giữa các frông trong vùng áp thấp.",
+    "latin_full": "Altocumulus stratiformis",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Loài phổ biến nhất của mây trung tích: các mảng hoặc lớp mây tương đối phẳng, trải rộng thành tấm, gồm những khối mây tròn xếp khít nhau nhưng vẫn tách ra bởi những khe trời hẹp như dòng sông nhỏ. Có thể trải khắp bầu trời, nhưng thường gặp hơn ở từng mảng nhỏ. Luôn có thể chia tiếp theo độ mờ đục thành ba dạng: translucidus, perlucidus và opacus.",
+    "notes": "Species (loài) của chi Altocumulus theo WMO. Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt. Ảnh gốc trên Commons chỉ có độ phân giải 605×466 px (24.458 byte, vẫn trên 20 KB) và metadata không ghi tác giả hay mô tả — nên ghi đúng như vậy khi hiển thị credit; không dùng ảnh khác rõ hơn nhưng lại mang thêm variety khác làm sai lệch loài thuần.",
+    "photo": {
+      "author": "Không rõ (metadata Commons không ghi tác giả)",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_stratiformis_01.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Altocumulus_stratiformis_01.jpg",
+      "license": "Public domain",
+      "local_file": "images/b04-altocumulus-stratiformis.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng tầng trải",
+    "en": {
+      "description": "The most common species of altocumulus: relatively flat sheets or layers of cloud spread out into a sheet, made up of rounded masses packed closely together yet still separated by narrow gaps of sky like small rivers. It can cover the whole sky, but is more often seen in smaller patches. It can always be further divided by opacity into three varieties: translucidus, perlucidus and opacus.",
+      "weather_sign": "It indicates only limited convective instability in the middle level; on its own it does not cause rain to reach the ground, only virga. If the layer thickens and darkens, the weather may deteriorate.",
+      "when_seen": "Very common, all year round, in patches or widespread sheets; often appears when a layer of altostratus begins to break up, or between fronts in a low-pressure system.",
+      "notes": "A species of the genus Altocumulus according to the WMO. The Vietnamese name is a descriptive translation; there is no standard Vietnamese name. The original image on Commons is only 605×466 px (24,458 bytes, still over 20 KB) and its metadata gives neither author nor description — this should be stated as such when displaying the credit; do not use a sharper image that carries an additional variety and would misrepresent the pure species.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Báo hiệu gió mạnh ở tầng trên và sóng núi đang hoạt động; thường đi kèm thời tiết ấm hơn và gió mạnh hơn sắp tới. Bản thân nó không gây mưa.",
+    "en_name": "Altocumulus lenticularis",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b05-altocumulus-lenticularis",
+    "khi_nao_thuong_thay": "Ở phía khuất gió của núi, đồi hoặc dãy núi cao, khi có gió ngang mạnh thổi qua địa hình; có thể thấy từng chiếc riêng lẻ hoặc xếp chồng thành nhiều lớp. Gặp quanh năm ở vùng núi.",
+    "latin_full": "Altocumulus lenticularis",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây hình thấu kính hoặc hình quả hạnh, mặt nhẵn, mép mỏng, thường đứng yên một chỗ rất lâu dù gió thổi mạnh. Hình thành khi luồng gió ổn định vượt qua núi đồi tạo sóng đứng trong khí quyển, hơi ẩm ngưng tụ ở đỉnh sóng. Vì hình dạng lạ giống đĩa bay nên đôi khi bị nhầm là vật thể bay không xác định. Thường có mặt xám bóng.",
+    "notes": "Species (loài) của chi Altocumulus theo WMO. Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt. Ảnh ghi 'Altocumulus lenticularis duplicatus' — dạng thấu kính đúng loài, có thêm lớp duplicatus (nhiều lớp chồng nhau); hình thấu kính vẫn là đặc điểm chính trong ảnh.",
+    "photo": {
+      "author": "GerritR",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_lenticularis_duplicatus.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Altocumulus_lenticularis_duplicatus.jpg",
+      "license": "CC BY-SA 4.0",
+      "local_file": "images/b05-altocumulus-lenticularis.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng thấu kính",
+    "en": {
+      "description": "A lens-shaped or almond-shaped cloud with a smooth surface and thin edges, usually staying in one place for a long time even in strong wind. It forms when a steady airflow passes over hills or mountains and creates standing waves in the atmosphere, with moisture condensing at the wave crests. Because of its strange, flying-saucer-like shape it is sometimes mistaken for an unidentified flying object. It often has a shaded underside.",
+      "weather_sign": "It signals strong winds aloft and active mountain waves; it is often accompanied by warmer weather and stronger winds to come. It does not cause rain itself.",
+      "when_seen": "On the lee side of mountains, hills or high mountain ranges, when strong crosswinds blow over the terrain; it can be seen as a single cloud or stacked in several layers. Found all year round in mountain regions.",
+      "notes": "A species of the genus Altocumulus according to the WMO. The Vietnamese name is a descriptive translation; there is no standard Vietnamese name. The image is captioned 'Altocumulus lenticularis duplicatus' — the lens shape is the correct species, with the additional duplicatus variety (multiple overlapping layers); the lens shape remains the main feature in the image.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "Đáy 2.000–6.000 m",
+    "altitude_note": "Theo bài Wikipedia EN riêng về loài này: đáy mây thấp nhất 2.000 m, cao nhất 6.000 m; tháp mây vươn cao hơn nữa từ đáy chung.",
+    "bao_hieu_thoi_tiet": "Dấu hiệu rõ của không khí tầng giữa bất ổn và độ giảm nhiệt theo cao độ lớn: thường báo trước mưa rào mạnh và giông vào cuối ngày, vì đối lưu mặt đất có thể nối lên lớp bất ổn này và phát triển thành mây vũ tích. Là một trong ba loại mây cảnh báo của ngành hàng không (cùng mây tích tháp và mây vũ tích), kèm nhiễu động vừa và nguy cơ đóng băng.",
+    "en_name": "Altocumulus castellanus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b06-altocumulus-castellanus",
+    "khi_nao_thuong_thay": "Thường xuất hiện vào buổi sáng khi tầng giữa bắt đầu bất ổn, rồi phát triển mạnh dần trong ngày; gặp nhiều vào mùa nóng ẩm có đối lưu. Nếu thấy tháp mây mọc cao dần thì khả năng giông chiều tăng lên.",
+    "latin_full": "Altocumulus castellanus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây trung tích có các tháp mây (turret) nhô lên từ một đáy chung, trông như tháp canh của lâu đài — tháp cao hơn rộng, xếp thành hàng, nối nhau ở chân. Các khối mây dính nhau ở đáy, khác với mây tích đối lưu mọc riêng lẻ. Thường có mặt xám bóng và đạt độ phát triển thẳng đứng đáng kể so với các loài mây trung tích khác.",
+    "notes": "Species (loài) của chi Altocumulus theo WMO. Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt. Ảnh: tháp castellanus mọc lên từ lớp mây do không khí bị ép dâng trên rìa giông đang lan rộng, Norman, Oklahoma, Mỹ. Ảnh gốc 940×1200 px, tải nguyên gốc.",
+    "photo": {
+      "author": "Stephen and Sarah Corfidi",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_castellanus_%28Corfidi%29.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Altocumulus_castellanus_%28Corfidi%29.jpg",
+      "license": "Public domain",
+      "local_file": "images/b06-altocumulus-castellanus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus castellanus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_castellanus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng tháp",
+    "en": {
+      "description": "Altocumulus with turrets rising from a common base, looking like the watchtowers of a castle — the turrets are taller than they are wide, arranged in a row and joined at their feet. The cloud masses are attached to each other at the base, unlike convective cumulus that grows in separate columns. It often has a shaded underside and reaches considerable vertical development compared with other altocumulus species.",
+      "weather_sign": "A clear sign of instability in the middle level and a large lapse rate: it often precedes heavy showers and thunderstorms later in the day, because surface convection can connect with this unstable layer and develop into cumulonimbus. It is one of the three warning cloud types for aviation (along with towering cumulus and cumulonimbus), associated with moderate turbulence and a risk of icing.",
+      "when_seen": "Usually appears in the morning when the middle level begins to become unstable, then grows stronger through the day; common in hot, humid weather with convection. If the turrets are seen growing taller, the chance of afternoon thunderstorms increases.",
+      "notes": "A species of the genus Altocumulus according to the WMO. The Vietnamese name is a descriptive translation; there is no standard Vietnamese name. Photo: castellanus turrets rising from a cloud layer forced upward at the edge of a spreading thunderstorm, Norman, Oklahoma, USA. Original image 940×1200 px, downloaded at full size.",
+      "altitude_note": "According to the dedicated Wikipedia EN article on this species: the cloud base is at least 2,000 m and at most 6,000 m; the turrets extend higher still from the common base."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Báo hiệu không khí tầng giữa bất ổn ở mức cao hơn; giống castellanus, floccus vào buổi sáng có thể là dấu hiệu giông phát triển vào cuối ngày. Tự nó không gây mưa chạm đất.",
+    "en_name": "Altocumulus floccus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b07-altocumulus-floccus",
+    "khi_nao_thuong_thay": "Thường đi kèm altocumulus castellanus vào buổi sáng hoặc trong ngày có đối lưu tầng giữa; gặp khi lớp mây trung tích bắt đầu vỡ thành từng búi do bất ổn tăng lên.",
+    "latin_full": "Altocumulus floccus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây trung tích dạng từng búi nhỏ rời rạc, mỗi búi có đầu phồng như mây tích thu nhỏ và chân mây xơ xác, rách tươm, thường kèm virga rơi từ chân búi. Các búi nhỏ hơn và rách hơn so với castellanus, thường xuất hiện cùng castellanus. Cùng mã quan trắc SYNOP CM8 với castellanus.",
+    "notes": "Species (loài) của chi Altocumulus theo WMO. Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt. Ảnh: mây floccus tạo tia đối nhật (anticrepuscular rays) lúc chiều tà.",
+    "photo": {
+      "author": "GerritR",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_erzeugt_Anticrepuscularstrahlen.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Altocumulus_floccus_erzeugt_Anticrepuscularstrahlen.jpg",
+      "license": "CC BY-SA 4.0",
+      "local_file": "images/b07-altocumulus-floccus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng cụm bông",
+    "en": {
+      "description": "Altocumulus in the form of small, scattered tufts, each tuft with a puffy top like a miniature cumulus and a ragged, frayed base, often with virga falling from the base of the tuft. The tufts are smaller and more ragged than those of castellanus and often appear together with castellanus. It shares the SYNOP observation code CM8 with castellanus.",
+      "weather_sign": "It signals a higher level of instability in the middle level; like castellanus, floccus in the morning can be a sign of thunderstorms developing later in the day. On its own it does not cause rain to reach the ground.",
+      "when_seen": "Often accompanies altocumulus castellanus in the morning or on days with mid-level convection; seen when a layer of altocumulus begins to break into tufts as instability increases.",
+      "notes": "A species of the genus Altocumulus according to the WMO. The Vietnamese name is a descriptive translation; there is no standard Vietnamese name. Photo: floccus clouds creating anticrepuscular rays at dusk.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Tự nó không gây mưa; nó đánh dấu một sóng khí quyển (undular bore / sóng soliton) đang lan truyền ở tầng giữa. Sóng này có thể liên quan tới rìa giông đã qua hoặc dòng không khí bị xáo trộn mạnh, nhưng volutus không phải là dấu hiệu mưa trực tiếp.",
+    "en_name": "Altocumulus volutus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b08-altocumulus-volutus",
+    "khi_nao_thuong_thay": "Hiếm gặp và chỉ xuất hiện thoáng qua khi có sóng khí quyển lan truyền ở tầng giữa, đôi khi sau giông. Vì hiếm nên người quan sát mây thường chỉ gặp một vài lần trong đời.",
+    "latin_full": "Altocumulus volutus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây hình ống dài nằm ngang, cuộn tròn như một cuộn len khổng lồ lăn trên trời, chỉ gồm một dải mây duy nhất kéo dài. Đây là loài hiếm gặp nhất của mây trung tích, được WMO công nhận trong bản Atlas 2017. Khác với các loài khác, volutus không xếp thành mảng mà là một ống mây độc lập, dài và hẹp.",
+    "notes": "Species (loài) của chi Altocumulus theo WMO (bổ sung trong Atlas 2017; các nguồn cũ trước 2017 chỉ liệt kê 4 loài, không có volutus — đã đối chiếu bảng phân loại WMO hiện tại). Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt.",
+    "photo": {
+      "author": "Rollcloud",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_volutus_%2822112021%29.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Altocumulus_volutus_%2822112021%29.jpg",
+      "license": "CC BY 3.0",
+      "local_file": "images/b08-altocumulus-volutus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng cuộn",
+    "en": {
+      "description": "A long horizontal tube-shaped cloud, rolling like a giant roll of wool across the sky, consisting of a single long band of cloud. This is the rarest species of altocumulus, recognised by the WMO in the 2017 Atlas. Unlike other species, volutus does not form in sheets but as a single, independent, long and narrow tube of cloud.",
+      "weather_sign": "It does not cause rain itself; it marks an atmospheric wave (undular bore / solitary wave) propagating in the middle level. The wave may be associated with the edge of a past thunderstorm or a strongly disturbed airflow, but volutus is not a direct sign of rain.",
+      "when_seen": "Rarely seen and only briefly, when an atmospheric wave propagates in the middle level, sometimes after a thunderstorm. Because it is so rare, cloud watchers usually encounter it only a few times in their lives.",
+      "notes": "A species of the genus Altocumulus according to the WMO (added in the 2017 Atlas; older sources before 2017 list only 4 species and do not include volutus — checked against the current WMO classification table). The Vietnamese name is a descriptive translation; there is no standard Vietnamese name.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Tự nó không gây mưa — chỉ có virga. Sóng gợn cho thấy có đứt gió (wind shear) trong lớp mây; khi 'trời vảy cá thu' trải rộng, thường là dấu hiệu luồng khí ẩm và frông đang tới gần, thời tiết có thể thay đổi trong ngày hôm sau.",
+    "en_name": "Altocumulus undulatus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b09-altocumulus-undulatus",
+    "khi_nao_thuong_thay": "Khi có đứt gió tạo sóng trong lớp mây tầng giữa, thường gặp trước frông hoặc trong vùng gió mạnh ở tầng trên; cũng thấy ở rìa các lớp mây trung tích đang lan rộng.",
+    "latin_full": "Altocumulus stratiformis undulatus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây trung tích có đáy gợn sóng lượn như mặt nước, tạo thành những dải sóng song song hoặc các gợn lăn đều đặn. Đây là dạng biến thể theo mẫu (pattern-based variety), thường đi kèm loài stratiformis và lenticularis. Khi lớp mây gợn sóng trải rộng khắp bầu trời, người ta gọi là 'mackerel sky' (trời vảy cá thu).",
+    "notes": "Variety (dạng biến thể), KHÔNG phải species hay chi riêng — theo WMO, undulatus là variety theo mẫu, thường đi kèm loài stratiformis (tên đầy đủ trong ảnh: Altocumulus stratiformis translucidus lacunosus undulatus, tức ảnh còn mang thêm variety translucidus và lacunosus; đặc điểm gợn sóng undulatus vẫn là đặc điểm chính). Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt.",
+    "photo": {
+      "author": "H. Floreen, NOAA's National Weather Service (NWS) Collection",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_undulatus_cloud.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Altocumulus_undulatus_cloud.jpg",
+      "license": "Public domain",
+      "local_file": "images/b09-altocumulus-undulatus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng gợn sóng",
+    "en": {
+      "description": "Altocumulus whose base ripples in waves like the surface of water, forming parallel wave bands or evenly spaced rolling undulations. This is a pattern-based variety, usually accompanying the stratiformis and lenticularis species. When the rippled cloud layer spreads across the whole sky, it is called a 'mackerel sky'.",
+      "weather_sign": "It does not cause rain itself — only virga. The ripples show that there is wind shear within the cloud layer; when a 'mackerel sky' spreads widely, it is often a sign that moist air and a front are approaching, and the weather may change the following day.",
+      "when_seen": "When wind shear creates waves in the middle-level cloud layer, usually ahead of a front or in a region of strong winds aloft; also seen at the edges of spreading layers of altocumulus.",
+      "notes": "A variety, NOT a species or a separate genus — according to the WMO, undulatus is a pattern-based variety, usually accompanying the stratiformis species (the full name in the image: Altocumulus stratiformis translucidus lacunosus undulatus, i.e. the image also carries the translucidus and lacunosus varieties; the undulatus ripple feature remains the main feature). The Vietnamese name is a descriptive translation; there is no standard Vietnamese name.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Thời tiết nhìn chung ổn định, không mưa chạm đất. Nếu lớp mây dày dần và chuyển sang dạng đục (opacus) thì đó là dấu hiệu frông đang tới gần và mưa có thể bắt đầu trong 12–24 giờ.",
+    "en_name": "Altocumulus translucidus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b10-altocumulus-translucidus",
+    "khi_nao_thuong_thay": "Khi lớp mây trung tích còn mỏng, thường gặp lúc mây trung tầng bắt đầu vỡ ra, hoặc ở rìa vùng áp thấp; cũng thấy khi mây vũ tầng mỏng đi sau frông.",
+    "latin_full": "Altocumulus stratiformis translucidus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây trung tích dạng tầng trải nhưng trong mờ: ánh sáng Mặt Trời hoặc Mặt Trăng vẫn xuyên qua được, có thể thấy rõ vị trí của Mặt Trời qua lớp mây. Đây là dạng biến thể theo độ mờ đục (opacity-based variety) của loài stratiformis, mã quan trắc SYNOP CM3. Mây mỏng, sáng, các khối mây vẫn tách biệt.",
+    "notes": "Variety (dạng biến thể theo độ mờ đục), KHÔNG phải species hay chi riêng — theo WMO và Wikipedia, translucidus là variety của loài Altocumulus stratiformis. Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt. Ảnh ghi 'Altocumulus stratiformis translucidus undulatus' — trong mờ đúng variety, có thêm gợn sóng undulatus.",
+    "photo": {
+      "author": "GerritR",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_stratiformis_translucidus_undulatus.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Altocumulus_stratiformis_translucidus_undulatus.jpg",
+      "license": "CC BY-SA 4.0",
+      "local_file": "images/b10-altocumulus-translucidus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng trong mờ",
+    "en": {
+      "description": "Altocumulus in stratiformis form but translucent: light from the Sun or Moon still passes through, and the position of the Sun can be clearly seen through the cloud layer. This is an opacity-based variety of the stratiformis species, SYNOP observation code CM3. The cloud is thin and bright, and the cloud masses remain separate.",
+      "weather_sign": "The weather is generally stable, with no rain reaching the ground. If the layer gradually thickens and turns opaque (opacus), that is a sign that a front is approaching and rain may begin within 12–24 hours.",
+      "when_seen": "When the layer of altocumulus is still thin, often when altostratus begins to break up, or at the edge of a low-pressure system; also seen when nimbostratus thins out after a front.",
+      "notes": "A variety (opacity-based), NOT a species or a separate genus — according to the WMO and Wikipedia, translucidus is a variety of the species Altocumulus stratiformis. The Vietnamese name is a descriptive translation; there is no standard Vietnamese name. The image is captioned 'Altocumulus stratiformis translucidus undulatus' — translucent as befits the variety, with additional undulatus ripples.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Thời tiết nhìn chung ổn định, chỉ có virga, không mưa chạm đất. Một tấm mây perlucidus gồm các khối dính nhau một phần đôi khi xuất hiện trước frông nóng đang yếu đi, khi lớp mây trung tầng bắt đầu vỡ vụn thành từng mảng mây trung tích.",
+    "en_name": "Altocumulus perlucidus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b11-altocumulus-perlucidus",
+    "khi_nao_thuong_thay": "Khi lớp mây trung tầng (altostratus) bắt đầu tan vỡ, hoặc khi mây trung tích dạng tầng trải dày lên nhưng chưa kín hẳn; thường gặp ở rìa sau của hệ thống frông đang suy yếu.",
+    "latin_full": "Altocumulus stratiformis perlucidus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây trung tích dạng tầng trải mà phần lớn mây đã đục, nhưng giữa các khối mây có những kẽ hở nhỏ trong suốt để lộ trời xanh hoặc ánh sáng xuyên qua. Đây là dạng biến thể theo độ mờ đục (opacity-based variety) của loài stratiformis, mã quan trắc SYNOP CM3 hoặc CM7 tùy độ mờ chiếm ưu thế. Nhìn từ dưới lên, bầu trời như một tấm thảm mây có những ô cửa sổ nhỏ.",
+    "notes": "Variety (dạng biến thể theo độ mờ đục), KHÔNG phải species hay chi riêng — theo WMO và Wikipedia, perlucidus là variety của loài Altocumulus stratiformis. Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt. Ảnh chụp lúc hoàng hôn (in der Dämmerung), dùng kính lọc phân cực.",
+    "photo": {
+      "author": "GerritR",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_stratiformis_perlucidus_in_der_D%C3%A4mmerung.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Altocumulus_stratiformis_perlucidus_in_der_D%C3%A4mmerung.jpg",
+      "license": "CC BY-SA 4.0",
+      "local_file": "images/b11-altocumulus-perlucidus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng có kẽ hở",
+    "en": {
+      "description": "Altocumulus in stratiformis form in which most of the cloud has become opaque, but between the cloud masses there are small transparent gaps revealing blue sky or letting light through. This is an opacity-based variety of the stratiformis species, SYNOP observation code CM3 or CM7 depending on which opacity dominates. Seen from below, the sky looks like a carpet of cloud with small windows in it.",
+      "weather_sign": "The weather is generally stable, with only virga and no rain reaching the ground. A sheet of perlucidus made up of partly joined masses sometimes appears ahead of a weakening warm front, when a layer of altostratus begins to break into patches of altocumulus.",
+      "when_seen": "When a layer of altostratus begins to break apart, or when stratiformis altocumulus thickens but is not yet fully closed; often found at the rear edge of a weakening frontal system.",
+      "notes": "A variety (opacity-based), NOT a species or a separate genus — according to the WMO and Wikipedia, perlucidus is a variety of the species Altocumulus stratiformis. The Vietnamese name is a descriptive translation; there is no standard Vietnamese name. Photo taken at dusk (in der Dämmerung), using a polarising filter.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  },
+  {
+    "altitude": "2.000–7.000 m (ôn đới)",
+    "altitude_note": "Cùng khoảng độ cao với chi Altocumulus (2.000–7.000 m ở vùng ôn đới, theo Wikipedia EN).",
+    "bao_hieu_thoi_tiet": "Không gây mưa chạm đất, chỉ có virga; nhưng lớp mây đục dày cho thấy hơi ẩm tầng giữa nhiều và frông có thể đang tới gần. Nếu mây tiếp tục dày lên và hạ thấp, hệ thống mây có thể chuyển sang mây trung tầng rồi mây vũ tầng gây mưa.",
+    "en_name": "Altocumulus opacus",
+    "genus_parent": "Altocumulus",
+    "group": "Mây trung",
+    "id": "b12-altocumulus-opacus",
+    "khi_nao_thuong_thay": "Khi lớp mây trung tích dày lên trước frông nóng đang tới, hoặc khi nhiều lớp mây trung tích chồng lên nhau; thường gặp cùng lúc với mây trung tầng hoặc mây vũ tầng ở gần đó.",
+    "latin_full": "Altocumulus stratiformis opacus",
+    "level": "trung",
+    "mo_ta_nhan_dang": "Mây trung tích dạng tầng trải đã đục hoàn toàn: lớp mây dày tới mức che khuất hẳn Mặt Trời hoặc Mặt Trăng, không còn thấy vị trí của chúng qua mây nữa. Đây là dạng biến thể theo độ mờ đục (opacity-based variety) của loài stratiformis, mã quan trắc SYNOP CM7. Mây có màu xám đậm, các khối mây dính chặt nhau thành một tấm liền.",
+    "notes": "Variety (dạng biến thể theo độ mờ đục), KHÔNG phải species hay chi riêng — theo WMO và Wikipedia, opacus là variety của loài Altocumulus stratiformis. Tên tiếng Việt là tên dịch mô tả, chưa có tên chuẩn tiếng Việt.",
+    "photo": {
+      "author": "Rollcloud",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:Altocumulus_stratiformis_opacus.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Altocumulus_stratiformis_opacus.jpg",
+      "license": "CC BY-SA 3.0",
+      "local_file": "images/b12-altocumulus-opacus.jpg"
+    },
+    "photo_status": "co_anh",
+    "sources": [
+      {
+        "label": "Wikipedia EN — Altocumulus cloud",
+        "url": "https://en.wikipedia.org/wiki/Altocumulus_cloud"
+      },
+      {
+        "label": "Wikipedia EN — List of cloud types",
+        "url": "https://en.wikipedia.org/wiki/List_of_cloud_types"
+      },
+      {
+        "label": "WMO International Cloud Atlas — Cloud classification summary",
+        "url": "https://cloudatlas.wmo.int/en/cloud-classification-summary.html"
+      }
+    ],
+    "verification_status": "Đã kiểm chứng — Wikipedia EN + WMO Cloud Classification Summary (truy cập 25/11/2026)",
+    "vi_name": "Mây trung tích dạng đục",
+    "en": {
+      "description": "Altocumulus in stratiformis form that has become completely opaque: the cloud layer is thick enough to fully hide the Sun or the Moon, whose position can no longer be seen through the cloud. This is an opacity-based variety of the stratiformis species, SYNOP observation code CM7. The cloud is dark grey, with the cloud masses tightly joined into one continuous sheet.",
+      "weather_sign": "It does not cause rain to reach the ground, only virga; but the thick, opaque layer shows that there is abundant moisture in the middle level and a front may be approaching. If the cloud continues to thicken and lower, the cloud system may change into altostratus and then nimbostratus bringing rain.",
+      "when_seen": "When the layer of altocumulus thickens ahead of an approaching warm front, or when several layers of altocumulus are stacked on top of each other; often seen together with altostratus or nimbostratus nearby.",
+      "notes": "A variety (opacity-based), NOT a species or a separate genus — according to the WMO and Wikipedia, opacus is a variety of the species Altocumulus stratiformis. The Vietnamese name is a descriptive translation; there is no standard Vietnamese name.",
+      "altitude_note": "Same altitude range as the genus Altocumulus (2,000–7,000 m in temperate regions, according to Wikipedia EN)."
+    },
+    "verification_status_en": "Verified — Wikipedia EN + WMO Cloud Classification Summary (accessed 25/11/2026)"
+  }
+]
