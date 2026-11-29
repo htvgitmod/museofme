@@ -711,11 +711,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Akita-inu_playing_-_Tokyo_area_-_April_2017.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Akita-inu_playing_-_Tokyo_area_-_April_2017.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Nesnad"
+   "platform": "youtube",
+   "video_id": "jUjm5UWMvP8",
+   "watch_url": "https://www.youtube.com/watch?v=jUjm5UWMvP8",
+   "embed_url": "https://www.youtube.com/embed/jUjm5UWMvP8",
+   "title": "Hunderasse: Akita Inu ❤️",
+   "channel": "snack4pet",
+   "duration_sec": null,
+   "verified_how": "Thay video American Akita 9CQLTpJaZu8 (American Akita là giống khác với Akita Nhật chuẩn FCI trong database). Video này nhúng trên trang giống Akita Inu của snack4pet (snack4pet.com/en/blogs/dog-breeds/akita-inu, mục Akita Inu - Video, FCI Group Spitz/Asian Spitz), tiêu đề nêu rõ Akita Inu; oEmbed 200 (coordinator)."
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) số phút vận động/ngày — không có số chuẩn từ nguồn; (3) các mức thân thiện dựa trên mô tả tính cách và cảnh báo của PetMD/Wikipedia, không có thang đo trực tiếp; (4) lưu ý bài Wikipedia về Akita gộp cả hai dòng Akita Nhật và Akita Mỹ (FCI/AKC tách thành 2 giống riêng từ 1999/2020) — số đo trong mẫu là của dòng Akita Mỹ, dòng Nhật nhỏ và nhẹ hơn."
  },
@@ -4416,11 +4419,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Viltspar_skank.ogv/Viltspar_skank.ogv.240p.vp9.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Viltspar_skank.ogv",
-   "license": "Public domain",
-   "tac_gia": "Cali1008"
+   "channel": "Dog World",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Vtk4VeQ_fdA",
+   "platform": "youtube",
+   "title": "Basset Hound - Dog Breed Information",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Basset Hound - Dog Breed Information', author_name 'Dog World' khop giong; mo duoc trang watch YouTube: tieu de va mo ta deu neu ro Basset Hound ('learn everything about the Basset Hound dog breed'). Thoi luong khong doc duoc tu trang watch nen de null.",
+   "video_id": "Vtk4VeQ_fdA",
+   "watch_url": "https://www.youtube.com/watch?v=Vtk4VeQ_fdA"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với người lạ là suy luận từ mô tả tính cách ('thân thiện, hòa đồng'), không có thang đo trực tiếp; (3) khả năng huấn luyện theo thang đo và số phút vận động/ngày. Tuổi thọ có số liệu khác nhau giữa các nguồn (10-12 năm trung vị / 10,3 năm nghiên cứu Pháp 2015 / 12,5 năm nghiên cứu Anh 2024 / 12-13 năm PetMD) — đã ghi rõ mâu thuẫn trong mục sức khỏe."
  },
@@ -6587,11 +6593,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Republic_Day_parade_2015_%28Italy%29_146.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Republic_Day_parade_2015_%28Italy%29_146.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Nicholas Gemini"
+   "channel": "TPStation",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/0AG59PncXxs",
+   "platform": "youtube",
+   "title": "Dogs 101: Bloodhound",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Dogs 101: Bloodhound', author_name 'TPStation' khop giong; trang watch mo truc tiep khong duoc (cong cu luoc tham so ?v=), doi chieu qua trang Dog Breeds 101: Bloodhound cua lovable-dogs.com nhung chinh video nay (embed 0AG59PncXxs) lam video gioi thieu giong cua TPStation va mo ta noi dung ve Bloodhound; YourDogAdvisor cung nhung cung ID nay cho giong Bloodhound. Da loai video 'ALL ABOUT LIVING WITH BLOODHOUNDS' (blIaGmKXIz8, oEmbed 200 nhung dai 1093 giay ~18 phut) va video slideshow 'Bloodhound Dog Breed Pros and Cons' (PxjiCI3ayhU, 169 giay) de chon doan phim Dogs 101 quay that. Thoi luong cua video da chon khong doc duoc tu trang watch nen de null.",
+   "video_id": "0AG59PncXxs",
+   "watch_url": "https://www.youtube.com/watch?v=0AG59PncXxs"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) số phút vận động/ngày — không có số chuẩn từ nguồn; (3) mức thân thiện với người lạ — không nguồn nào nói trực tiếp; (4) mô tả đuôi — bài Wikipedia không ghi trong mục ngoại hình; (5) tuổi thọ: 9,3 năm (nghiên cứu Anh 2024) so với 10–12 năm (PetMD); (6) khẩu phần ăn riêng cho giống ngoài lưu ý chung về bloat."
  },
@@ -9331,11 +9340,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Video0019.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Video0019.webm",
-   "license": "CC BY-SA 3.0",
-   "tac_gia": "Thrudgelmir"
+   "channel": "Dog Solid",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/6HzAo4v4SfE",
+   "platform": "youtube",
+   "title": "Broholmer - Ultimate Guide to Owning the Broholmer Dog (Top Pros and Cons)",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Broholmer - Ultimate Guide to Owning the Broholmer Dog (Top Pros and Cons)', author_name 'Dog Solid' khop giong; mo duoc trang watch YouTube: tieu de va mo ta deu neu ro Broholmer ('Top 5 Pros and Cons of owning the Broholmer'). Thoi luong khong doc duoc tu trang watch nen de null.",
+   "video_id": "6HzAo4v4SfE",
+   "watch_url": "https://www.youtube.com/watch?v=6HzAo4v4SfE"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: mức thân thiện với trẻ em và vật nuôi khác; mức độ sủa; độ dễ huấn luyện; số phút vận động/ngày; chăm sóc lông cụ thể; bệnh thường gặp ngoài DM; toàn bộ mục lưu ý Việt Nam."
  },
@@ -11718,11 +11730,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Caucasion_Shepherd_roll.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Caucasion_Shepherd_roll.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "NinjaRobotPirate"
+   "channel": "Will Atherton Canine Show",
+   "duration_sec": 953,
+   "embed_url": "https://www.youtube.com/embed/qYGMndPyPqs",
+   "platform": "youtube",
+   "title": "CAUCASIAN SHEPHERD 101! Everything You Need To Know About The CAUCASIAN SHEPHERD!",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong (title neu ro 'CAUCASIAN SHEPHERD', author 'Will Atherton Canine Show'); mo trang watch qua browser.open: tieu de va mo ta deu neu ro giong Caucasian Shepherd Dog; duration 953s doc tu lengthSeconds trong HTML trang watch (15:53, vuot muc uu tien <10 phut — chon video nay thay vi ung vien ngan hon k7LDcXSlO2g 7:36 cua kenh faceless Dogmal co loi chinh ta 'Caucashian' trong tieu de, va kWP6Ij1U2Sg 10:02 cua kenh tieng Han co oEmbed title tieng Han).",
+   "video_id": "qYGMndPyPqs",
+   "watch_url": "https://www.youtube.com/watch?v=qYGMndPyPqs"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức độ sủa; (3) số phút vận động/ngày — không có con số chuẩn từ nguồn. Trang AKC đã thử truy cập nhưng chỉ trích được phần điều hướng (trang dùng JavaScript); các thông tin ghi theo chuẩn FCI lấy từ tiêu chuẩn FCI số 328."
  },
@@ -15004,11 +15019,14 @@
    }
   ],
   "video": {
-   "platform": "local",
-   "file": "photos/dalmatian-dog-video.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Hondenwedstrijd-507734.ogv",
-   "license": "CC BY-SA 3.0 nl",
-   "tac_gia": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)"
+   "channel": "Canine Revolution Dog Training",
+   "duration_sec": 297,
+   "embed_url": "https://www.youtube.com/embed/WkniFNF7JT0",
+   "platform": "youtube",
+   "title": "Dalmatian Dog Breed Guide: Everything You Need to Know",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong; mo trang watch qua browser.open: tieu de va mo ta deu neu ro giong Dalmatian (guide ve temperament, training, health, care); duration 297s doc tu lengthSeconds trong HTML trang watch (4:57, <10 phut).",
+   "video_id": "WkniFNF7JT0",
+   "watch_url": "https://www.youtube.com/watch?v=WkniFNF7JT0"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) số phút vận động/ngày — không có số chuẩn từ nguồn; (3) hình dạng đuôi — các nguồn đã tra không mô tả; (4) mức thân thiện với người lạ và với thú nhỏ là suy luận từ mô tả tính cách, không có thang đo trực tiếp; (5) PetMD ghi tuổi thọ 11–13 năm, nghiên cứu Anh 2024 ghi 13,2 năm — hai số khác nhau, giữ cả hai và ghi rõ nguồn."
  },
@@ -20153,11 +20171,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/German_shepherd_eating_apple_%281%29.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:German_shepherd_eating_apple_(1).webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Shadster"
+   "channel": "American Kennel Club",
+   "duration_sec": 723,
+   "embed_url": "https://www.youtube.com/embed/ZfDnvitFGvI",
+   "platform": "youtube",
+   "title": "How the German Shepherd Became America's Most Trusted Dog",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong (author 'American Kennel Club'); mo ta doc tu HTML trang watch da tai qua curl va snippet tim kiem: AKC Meet the Breeds, neu ro 'German Shepherd Dog' (browser.open mo URL watch truc tiep bi loi user_url_changed va outlink_idx mo nham sang Facebook post khong lien quan, nen doi chieu qua HTML trang watch thay vi browser.open); duration 723s doc tu lengthSeconds trong HTML trang watch (12:03, vuot nhe muc uu tien <10 phut — chon AKC vi quay that + kenh uy tin thay vi AixYbE3VnLg 3:00 cua CKC nhieu kha nang la slideshow anh).",
+   "video_id": "ZfDnvitFGvI",
+   "watch_url": "https://www.youtube.com/watch?v=ZfDnvitFGvI"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi giống này ở khí hậu Việt Nam; (2) mức thân thiện với vật nuôi khác là suy luận từ bản năng đuổi bắt (PetMD), chưa có thang đo trực tiếp; (3) tuổi thọ mâu thuẫn giữa các nguồn (PetMD 7-10 năm, nghiên cứu Anh 2024: 11,3 năm, AKC 12-14 năm). Trang AKC đã thử truy cập qua curl và chỉ trích được phần mở đầu + số đo (trang dùng JavaScript, không lấy được nội dung chi tiết); các thông tin ghi 'theo AKC' ở đây chỉ gồm số đo và mô tả mở đầu đó."
  },
@@ -21142,11 +21163,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Golden_retriever_swimming_the_doggy_paddle.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Golden_retriever_swimming_the_doggy_paddle.webm",
-   "license": "CC BY 3.0",
-   "tac_gia": "Golden Woofs"
+   "channel": "Dogumentary TV",
+   "duration_sec": 718,
+   "embed_url": "https://www.youtube.com/embed/5ssz2CI_PQM",
+   "platform": "youtube",
+   "title": "ALL ABOUT GOLDEN RETRIEVERS",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong; mo trang watch qua browser.open: tieu de 'ALL ABOUT GOLDEN RETRIEVERS', mo ta neu ro 'The Golden Retriever is one of the world's most popular dog breeds' va ghi cam on Golden Meadows Retrievers cho phep quay Golden Retrievers that; duration 718s doc tu lengthSeconds trong HTML trang watch (11:58, khop voi muc '11 minutes, 58 seconds' trong ket qua tim kiem; vuot nhe muc uu tien <10 phut).",
+   "video_id": "5ssz2CI_PQM",
+   "watch_url": "https://www.youtube.com/watch?v=5ssz2CI_PQM"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) số phút vận động/ngày — PetMD không đưa số cụ thể; (3) tuổi thọ mâu thuẫn giữa các nguồn (PetMD/AKC 10-12 năm, nghiên cứu Anh 2024: trung vị 13,2 năm, nghiên cứu Ý 2024: 10 năm). Đã xóa một câu về tỉ lệ tiểu đường trong ghi chú sức khỏe vì số liệu đó thuộc bài British Shorthair, không phải nguồn của giống này. Trang AKC đã thử truy cập qua curl và chỉ trích được phần mở đầu + số đo (trang dùng JavaScript, không lấy được nội dung chi tiết)."
  },
@@ -24917,11 +24941,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Pracht_collectie_Ierse_Setters.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Pracht_collectie_Ierse_Setters.webm",
-   "license": "Public domain",
-   "tac_gia": "Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)"
+   "channel": "Continental Kennel Club, Inc.",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/OZtWfE5Gjx4",
+   "platform": "youtube",
+   "title": "Irish Setter | CKC Breed Facts & Profile",
+   "verified_how": "oEmbed 200, title 'Irish Setter | CKC Breed Facts & Profile' va author_name 'Continental Kennel Club, Inc.' khop giong; trang CKC (ckcusa.com) nhung dung video nay va mo ta la breed profile day du ve Irish Setter.",
+   "video_id": "OZtWfE5Gjx4",
+   "watch_url": "https://www.youtube.com/watch?v=OZtWfE5Gjx4"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi Irish Setter ở khí hậu Việt Nam; (2) số phút vận động/ngày — PetMD chỉ ghi cần rất nhiều vận động, kể cả khi trưởng thành, không có số phút chuẩn; (3) mức thân thiện với thú nhỏ — PetMD chỉ nói chung là thân thiện, hòa đồng; (4) tuổi thọ có mâu thuẫn: Wikipedia ghi khoảng 11-12 năm, nghiên cứu Anh 2024 ghi 12,9 năm, bác sĩ thú y trên PetMD nói khoảng 14 năm — giữ số v1 (11-14) và ghi rõ mâu thuẫn ở đây; (5) trang AKC có trong nguồn v1 nhưng chưa trích được nội dung trong đợt này."
  },
@@ -25944,11 +25971,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Explosive_ordnance_disposal_in_Chernihiv_Oblast%2C_30_April_2022.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Explosive_ordnance_disposal_in_Chernihiv_Oblast,_30_April_2022.webm",
-   "license": "CC BY 4.0",
-   "tac_gia": "State Emergency Service of Ukraine"
+   "channel": "Best Documentary",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/0OyeMbK_1Tc",
+   "platform": "youtube",
+   "title": "The Jack Russell Terrier - Pet Dog Documentary English",
+   "verified_how": "oEmbed 200, title 'The Jack Russell Terrier - Pet Dog Documentary English' va author_name 'Best Documentary' khop giong; trang watch mo ta ro rang ve Jack Russell Terrier (nguon goc fox hunting, dac diem long, phan biet voi Parson Russell Terrier).",
+   "video_id": "0OyeMbK_1Tc",
+   "watch_url": "https://www.youtube.com/watch?v=0OyeMbK_1Tc"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với trẻ em và người lạ — không có nguồn trực tiếp, các mức chỉ là mức giữ chỗ; (3) số phút vận động/ngày và tần suất chải lông cụ thể — không có số chuẩn từ nguồn; (4) khẩu phần ăn riêng cho giống. Tuổi thọ mâu thuẫn giữa các nghiên cứu (12 năm 9 tháng / 13,3 năm ở Anh so với 8 năm ở Ý). Lưu ý phân biệt giống: AKC công nhận giống dưới tên Parson Russell Terrier (2001), còn Jack Russell Terrier theo chuẩn FCI là giống riêng, nhỏ hơn. PetMD không có trang riêng cho 'jack-russell-terrier' (trả 404 khi thử truy cập ngày 26/11/2026) nên không dùng được PetMD cho giống này. Video: Video ghi lại chó Jack Russell Terrier nổi tiếng Patron cùng lực lượng cứu hộ Ukraine rà phá bom mìn ở tỉnh Chernihiv (30/04/2022) — không phải video giới thiệu giống thông thường, nhưng cho thấy rõ một chó Jack Russell Terrier đang làm việc."
  },
@@ -34036,11 +34066,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pembroke_Welsh_Corgi_-_Chiba_Japan_-_2025_Feb_3.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi_-_Chiba_Japan_-_2025_Feb_3.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Nesnad"
+   "channel": "American Kennel Club",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/wXZPfOG4TVc",
+   "platform": "youtube",
+   "title": "Pembroke Welsh Corgi - AKC Dog Breed Series",
+   "verified_how": "oEmbed 200, title 'Pembroke Welsh Corgi - AKC Dog Breed Series' va author_name 'American Kennel Club' khop giong; trang Welsh Corgi News liet ke dung video nay duoi muc 'Pembroke Welsh Corgi' voi nhan 'AKC Dog Breed Series'.",
+   "video_id": "wXZPfOG4TVc",
+   "watch_url": "https://www.youtube.com/watch?v=wXZPfOG4TVc"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi giống này ở khí hậu Việt Nam; (2) số phút vận động/ngày — không có số chuẩn từ nguồn nên để trống; (3) tần suất chải lông — bài PetMD tự mâu thuẫn (1–2 lần/tuần ở một chỗ, hằng ngày ở chỗ khác), đã ghi rõ mâu thuẫn. Lưu ý: cân nặng có 2 số khác nhau (Wikipedia: 10–12 kg / dữ liệu v1: 11–14 kg; PetMD ghi khoảng 30 pound ≈ 13,6 kg) — dữ liệu v1 giữ nguyên 11–14 kg."
  },
@@ -35828,11 +35861,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bellender_Zwergspitz.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Bellender_Zwergspitz.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Fiver, der Hellseher"
+   "channel": "AnimalWised",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/jmaI3YWmbN0",
+   "platform": "youtube",
+   "title": "All About the POMERANIAN - Characteristics and Care",
+   "verified_how": "oEmbed 200, title 'All About the POMERANIAN - Characteristics and Care' va author_name 'AnimalWised' khop giong; trang enjoythepets.com nhung dung video nay, ghi nguon AnimalWised, trong bai ve Pomeranian.",
+   "video_id": "jmaI3YWmbN0",
+   "watch_url": "https://www.youtube.com/watch?v=jmaI3YWmbN0"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi giống này ở khí hậu Việt Nam; (2) mức thân thiện với trẻ em, vật khác và người lạ — các nguồn đã tra không nói trực tiếp, các mức ghi trong file là suy luận từ tính cách cảnh giác/bảo vệ lãnh thổ, cần kiểm chứng thêm; (3) số phút vận động/ngày — không có số chuẩn từ nguồn nên để trống; (4) tần suất chải lông cụ thể; (5) hình dáng tai chi tiết — bài Wikipedia không mô tả tai. MÂU THUẪN SỐ LIỆU: chiều cao — AKC ghi 15–18 cm, Wikipedia ghi 20–36 cm (chuẩn FCI cho dòng Spitz Đức lớn hơn), dữ liệu v1 đã ghi mâu thuẫn này và giữ nguyên. PetMD đã thử truy cập nhưng trang trả về nội dung JavaScript, không trích được text; PetMD không có trang cho Poodle ('poodle' 404) và Porcelaine ('porcelaine' 404) khi thử cùng đợt."
  },
@@ -42547,11 +42583,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Shinshushibainu_-_kamagawa_-_2025_7_31.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Shinshushibainu_-_kamagawa_-_2025_7_31.webm",
-   "license": "CC BY 4.0",
-   "tac_gia": "Nesnad"
+   "channel": "でか柴犬よもぎ🐕💨",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/b4iypTJ0cl0",
+   "platform": "youtube",
+   "title": "6:30 AM | Morning Walk with a Shiba Inu in the Light Rain",
+   "verified_how": "oEmbed 200, title '6:30 AM | Morning Walk with a Shiba Inu in the Light Rain' + author_name khớp kênh; trang watch xác nhận tiêu đề và mô tả nêu rõ 'Morning walk with Yomogi, a large 20kg Shiba Inu' — cảnh quay thật buổi dạo sáng, không phải slideshow/tổng hợp.",
+   "video_id": "b4iypTJ0cl0",
+   "watch_url": "https://www.youtube.com/watch?v=b4iypTJ0cl0"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với vật khác — không có đánh giá trực tiếp từ nguồn, phần cảnh báo thú nhỏ là suy luận; (3) tần suất chải lông cụ thể; (4) xếp hạng trí thông minh Coren — không có trong nguồn đã tra; (5) số phút vận động chuẩn/ngày."
  },
@@ -43016,11 +43055,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Howling_Husky_Dog.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Howling_Husky_Dog.webm",
-   "license": "CC0",
-   "tac_gia": "Klaudya Teodora"
+   "channel": "Paws & Whiskers TV",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/UwlffgQJsvo",
+   "platform": "youtube",
+   "title": "The Siberian Husky: A Touch of the Wild in Your Living Space! 🐺🏠",
+   "verified_how": "oEmbed 200, title 'The Siberian Husky: A Touch of the Wild in Your Living Space!' + author_name 'Paws & Whiskers TV' khớp; trang watch xác nhận tiêu đề và toàn bộ mô tả nêu rõ giống Siberian Husky (đặc điểm, tập tính, hú, chăm sóc). Video Q&A live cùng giống (pj0vCsVsaUk) cũng oEmbed 200 nhưng là livestream Q&A dài nên không chọn.",
+   "video_id": "UwlffgQJsvo",
+   "watch_url": "https://www.youtube.com/watch?v=UwlffgQJsvo"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi Husky ở khí hậu Việt Nam; (2) mức thân thiện với người lạ là suy luận từ mô tả tính cách ('thân thiện, hiền lành'), không có thang đo trực tiếp từ nguồn; (3) mức thân thiện với thú nhỏ (thỏ, chim, chuột) — các nguồn đã tra chỉ nói tốt với chó khác, chưa nói rõ với thú nhỏ. Trang AKC đã thử truy cập nhưng chỉ trích được phần điều hướng (trang dùng JavaScript, không lấy được nội dung); các thông tin ghi 'theo chuẩn AKC' trong mẫu này lấy qua trích dẫn AKC trong bài Wikipedia. Các số liệu khác (40 phút vận động/ngày, hàng rào 1,83 m, 2% loạn sản xương hông, 11,9 năm tuổi thọ nghiên cứu Anh) đều có nguồn như đã ghi."
  },
@@ -43305,11 +43347,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/ARABISCHE_IMPORT_-_EEN_DUBBEL_KWARTET_%22SLOEQUIS%22-PGM4011511.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:ARABISCHE_IMPORT_-_EEN_DUBBEL_KWARTET_%22SLOEQUIS%22-PGM4011511.webm",
-   "license": "Public domain",
-   "tac_gia": "Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)"
+   "channel": "Pure Dog Talk",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/P3ENuTTSKWE",
+   "platform": "youtube",
+   "title": "The Sloughi: Inside the \"Telepathic\" World of the AKC's Rarest Sighthound",
+   "verified_how": "oEmbed 200, title 'The Sloughi: Inside the \"Telepathic\" World of the AKC's Rarest Sighthound' + author_name 'Pure Dog Talk' khớp; mô tả kết quả tìm kiếm xác nhận nội dung chuyên về giống Sloughi (nguồn gốc Maghreb, phân biệt với Azawakh/Saluki), phỏng vấn thật của Pure Dog Talk.",
+   "video_id": "P3ENuTTSKWE",
+   "watch_url": "https://www.youtube.com/watch?v=P3ENuTTSKWE"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức sủa — không có nguồn; (3) số phút vận động chuẩn/ngày; (4) tần suất chải lông; (5) xếp hạng trí thông minh Coren; (6) tuổi thọ v1 (10–15 năm) chưa đối chiếu được với nguồn mới."
  },
@@ -45523,11 +45568,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Miss_Oreo_%28O-Dog%29.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Miss_Oreo_(O-Dog).webm",
-   "license": "CC0",
-   "tac_gia": "Fancibaer"
+   "channel": "Izy Staffy Wolfpack",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/TtN80jflzIc",
+   "platform": "youtube",
+   "title": "Nine Dogs, a Muddy Walk & a BIG Surprise in the Woods! 😂 Daily Life with Staffies",
+   "verified_how": "oEmbed 200, title + author_name 'Izy Staffy Wolfpack' khớp; trang watch xác nhận mô tả mở đầu 'live with nine Staffordshire Bull Terriers' — cảnh quay thật đời sống hằng ngày của 9 chó Staffy, chapters tới 13:27 (thời lượng chính xác không đọc được nên để null).",
+   "video_id": "TtN80jflzIc",
+   "watch_url": "https://www.youtube.com/watch?v=TtN80jflzIc"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam trừ ý hạn chế vận động khi trời nóng có nguồn PetMD; (2) mô tả đuôi — các nguồn đã tra không mô tả; (3) mức thân thiện với người lạ là suy luận từ mô tả tính cách; (4) số phút vận động/ngày; (5) xếp hạng trí thông minh theo thang Coren; (6) tuổi thọ mâu thuẫn: nghiên cứu Anh 11,33–12 năm, PetMD 12–14 năm, v1 12–15 năm; (7) văn bản chuẩn FCI không được đọc lại trong batch này."
  },
@@ -49399,11 +49447,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e7/Dog_Drinking_in_Slow_Motion_%28Berger_Blanc_Suisse_called_Bonny%29.ogv/Dog_Drinking_in_Slow_Motion_%28Berger_Blanc_Suisse_called_Bonny%29.ogv.240p.vp9.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Dog_Drinking_in_Slow_Motion_%28Berger_Blanc_Suisse_called_Bonny%29.ogv",
-   "license": "CC BY-SA 3.0",
-   "tac_gia": "Sebastian Hornbostel"
+   "channel": "Yujune Lee",
+   "duration_sec": 205,
+   "embed_url": "https://www.youtube.com/embed/OIj1_QjYteg",
+   "platform": "youtube",
+   "title": "White Swiss Shepherd Elise - 4 years of journey",
+   "verified_how": "oEmbed curl HTTP 200, title 'White Swiss Shepherd Elise - 4 years of journey' + author_name 'Yujune Lee' khop giong; thoi luong 205s doc tu lengthSeconds tren trang watch qua curl.",
+   "video_id": "OIj1_QjYteg",
+   "watch_url": "https://www.youtube.com/watch?v=OIj1_QjYteg"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) tuổi thọ — không có trong bài Wikipedia hay chuẩn FCI đã tra (dữ liệu v1 cũng để 'chưa kiểm chứng'); (3) mức thân thiện với vật khác, mức độ sủa, số phút vận động/ngày, tần suất chải lông cụ thể, xếp hạng Coren; (4) mức thân thiện với trẻ em và người lạ là suy luận từ chuẩn FCI ('năng lực xã hội cao'), không có thang đo trực tiếp; (5) bệnh thường gặp — không có bệnh nào được liệt kê trong nguồn đã tra nên để trống, không bịa. Lưu ý: PetMD không có trang riêng cho giống này (kiểm tra 26/11/2026, trả 404)."
  },
@@ -50278,11 +50329,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Yorkshire_Terrier_Dog_2_2013-09-13.ogv/Yorkshire_Terrier_Dog_2_2013-09-13.ogv.480p.vp9.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_Dog_2_2013-09-13.ogv",
-   "license": "CC BY-SA 3.0",
-   "tac_gia": "FASTILY"
+   "channel": "Esprit Dog",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/JPbrgQHmiZg",
+   "platform": "youtube",
+   "title": "Le Yorkshire Terrier : Race de chien !",
+   "verified_how": "oEmbed curl HTTP 200, title 'Le Yorkshire Terrier : Race de chien !' + author_name 'Esprit Dog' khop giong; mo ta video tren ket qua tim kiem xac nhan day la breed profile cua Yorkshire Terrier (behavior, training, health, coat).",
+   "video_id": "JPbrgQHmiZg",
+   "watch_url": "https://www.youtube.com/watch?v=JPbrgQHmiZg"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mô tả tai chi tiết. ĐÃ KIỂM CHỨNG MỚI: xếp hạng trí thông minh Coren thứ 27 (Wikipedia) — lấp được chỗ trống về huấn luyện trong dữ liệu v1; tuổi thọ có thêm số nghiên cứu Anh 2024 (13,3 năm) và Nhật Bản (14,3 năm) khác khoảng PetMD 11–15 năm — dữ liệu v1 đang dùng 11–15 năm, giữ nguyên."
  },
@@ -50531,11 +50585,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/Qeni_Sharri_IllyrianSheepDog_SharrMountainSheepdog_Sarplaninac.ogv/Qeni_Sharri_IllyrianSheepDog_SharrMountainSheepdog_Sarplaninac.ogv.240p.vp9.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Qeni_Sharri_IllyrianSheepDog_SharrMountainSheepdog_Sarplaninac.ogv",
-   "license": "CC BY-SA 3.0",
-   "tac_gia": "Mdupont"
+   "channel": "Girl With The Dogs",
+   "duration_sec": 293,
+   "embed_url": "https://www.youtube.com/embed/daGx8kVgGBc",
+   "platform": "youtube",
+   "title": "A MASSIVE Dog Breed I've Never Even Heard Of Before | Šarplaninac",
+   "verified_how": "oEmbed curl HTTP 200, title 'A MASSIVE Dog Breed I've Never Even Heard Of Before | Šarplaninac' + author_name 'Girl With The Dogs' khop giong; thoi luong 293s doc tu lengthSeconds tren trang watch qua curl.",
+   "video_id": "daGx8kVgGBc",
+   "watch_url": "https://www.youtube.com/watch?v=daGx8kVgGBc"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) mức thân thiện với trẻ em, mức độ sủa, độ dễ huấn luyện, xếp hạng Coren, số phút vận động/ngày, tần suất chải lông cụ thể, mô tả tai chi tiết; (3) mức thân thiện với vật khác và người lạ là suy luận từ vai trò chó canh giữ, không có thang đo trực tiếp; (4) bệnh thường gặp — không có bệnh nào được liệt kê trong nguồn đã tra nên để trống, không bịa. ĐÃ KIỂM CHỨNG MỚI: tuổi thọ 11–13 năm (Wikipedia) — lấp được chỗ trống 'tuổi thọ chưa kiểm chứng' ở dữ liệu v1, đề xuất cập nhật trường tuoi_tho. Lưu ý: PetMD không có trang riêng cho giống này (kiểm tra 26/11/2026, trả 404)."
  },
@@ -51460,11 +51517,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/%D8%B9%D9%90%D9%82%D9%8E%D8%A7%D9%84%D9%92_-_Aqal.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%90%D9%82%D9%8E%D8%A7%D9%84%D9%92_-_Aqal.webm",
-   "license": "CC BY 4.0",
-   "tac_gia": "Adnan Almohamad"
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/w9txtegTDrU",
+   "platform": "youtube",
+   "title": "Arabian Mau | Cats 101",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dw9txtegTDrU&format=json tra HTTP 200, title 'Arabian Mau | Cats 101' + author_name 'Animal Planet' khop ten giong; video duoc nhieu trang giong meo (Hepper, lovable-cats.com) nhung dung cho Arabian Mau.",
+   "video_id": "w9txtegTDrU",
+   "watch_url": "https://www.youtube.com/watch?v=w9txtegTDrU"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam; (2) cân nặng, chiều cao, tuổi thọ — bài Wikipedia không ghi số liệu (v1 đã ghi đúng); (3) toàn bộ tính cách chi tiết và 3 thang thân thiện + mức độ kêu — nguồn đã tra không mô tả; tính cách 'Nhanh nhẹn, Độc lập, Khỏe mạnh' ở v1 là suy luận từ mô tả mèo sa mạc/thợ săn; (4) huấn luyện, số phút vận động, ăn uống — không có nguồn. Trang PetMD của giống này không trích được nội dung (petmd_text rỗng). Đây là giống có nhiều trường 'chưa kiểm chứng' nhất batch cùng với Aegean và American Wirehair."
  },
@@ -58253,11 +58313,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Munchkin_kitty_Temari_Cat_Cafe_No_Ouchie.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Munchkin_kitty_Temari_Cat_Cafe_No_Ouchie.webm",
-   "license": "CC BY 2.0",
-   "tac_gia": "Liz Mc"
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/8E-3P045bLc",
+   "platform": "youtube",
+   "title": "Munchkin Cats 101 : Breed & Personality",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8E-3P045bLc&format=json tra HTTP 200, title 'Munchkin Cats 101 : Breed & Personality' + author_name 'Kitten Life' khop ten giong; video duoc lovable-cats.com dung lam video chinh cho Munchkin.",
+   "video_id": "8E-3P045bLc",
+   "watch_url": "https://www.youtube.com/watch?v=8E-3P045bLc"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi Munchkin ở khí hậu Việt Nam; (2) hình dáng tai và đuôi — Wikipedia và PetMD không mô tả riêng; (3) số phút vận động/ngày — không có số chuẩn từ nguồn; (4) mức thân thiện với người lạ là suy luận từ mô tả tính cách, không có thang đo trực tiếp; (5) mức thân thiện với từng loại vật cụ thể (chó/mèo/thú nhỏ) — nguồn chỉ nói chung 'hòa đồng với thú cưng khác'; (6) thang đo trí thông minh/dễ huấn luyện — không có số liệu xếp hạng từ nguồn đã tra. ĐÃ KIỂM CHỨNG MỚI: tuổi thọ khoảng 12–15 năm (PetMD) — lấp được chỗ trống 'tuổi thọ chưa kiểm chứng' ở dữ liệu v1."
  },
@@ -59179,11 +59242,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%D0%9E%D0%A7%D0%95%D0%9D%D0%AC_%D0%9D%D0%95%D0%96%D0%9D%D0%9E%D0%95_%D0%92%D0%98%D0%94%D0%95%D0%9E_CUTENESS_OVERLOAD_-shorts_%D0%9E%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%82-_Oriental_Cat.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%A7%D0%95%D0%9D%D0%AC_%D0%9D%D0%95%D0%96%D0%9D%D0%9E%D0%95_%D0%92%D0%98%D0%94%D0%95%D0%9E_CUTENESS_OVERLOAD_-shorts_%D0%9E%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%82-_Oriental_Cat.webm",
-   "license": "CC BY 3.0",
-   "tac_gia": "Ориентальный кот Геша"
+   "channel": "PoC - Pictures of Cats org",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/rHl1PXUMMvQ",
+   "platform": "youtube",
+   "title": "Oriental Shorthair kitten",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DrHl1PXUMMvQ&format=json tra HTTP 200, title 'Oriental Shorthair kitten' + author_name 'PoC - Pictures of Cats org' khop ten giong; video duoc pictures-of-cats.org dung tren trang Oriental Shorthair.",
+   "video_id": "rHl1PXUMMvQ",
+   "watch_url": "https://www.youtube.com/watch?v=rHl1PXUMMvQ"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi giống này ở khí hậu Việt Nam; (2) số phút vận động/ngày — không có số chuẩn từ nguồn nên để trống; (3) mức thân thiện với trẻ em và với người lạ là suy luận từ mô tả tính cách, không có thang đo trực tiếp từ nguồn; (4) chi tiết đuôi 'dài, mảnh, thon dần' — bài Wikipedia không mô tả riêng đuôi, chỉ mô tả thân hình dài mảnh; (5) tuổi thọ 12–15 năm chỉ có từ PetMD, Wikipedia không ghi."
  },
@@ -61992,11 +62058,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm",
-   "license": "CC BY 4.0",
-   "tac_gia": "Nesnad"
+   "channel": "vetstreet.com",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/xPajgOH8P08",
+   "platform": "youtube",
+   "title": "Meet the Tonkinese Cat Breed",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxPajgOH8P08&format=json tra HTTP 200, title 'Meet the Tonkinese Cat Breed' + author_name 'vetstreet.com' khop ten giong; video duoc lovable-cats.com va catworld.site dung lam video chinh cho Tonkinese.",
+   "video_id": "xPajgOH8P08",
+   "watch_url": "https://www.youtube.com/watch?v=xPajgOH8P08"
   },
   "ghi_chu_chua_kiem_chung_v2": "Chưa kiểm chứng: (1) toàn bộ mục luu_y_viet_nam — không có nguồn nào nói riêng về nuôi Tonkinese ở khí hậu Việt Nam; (2) số phút vận động/ngày — không có số chuẩn từ nguồn nên để trống; (3) mức thân thiện với người lạ là suy luận từ mô tả 'hướng về con người, thích bầu bạn', không có thang đo trực tiếp từ nguồn; (4) mức thân thiện với thú nhỏ (thỏ, chim, chuột) — PetMD chỉ ghi hợp với trẻ em và chó; (5) khả năng huấn luyện theo thang đo — không có số liệu xếp hạng từ nguồn đã tra. ĐÃ KIỂM CHỨNG MỚI: cân nặng cái 3,2–4,1 kg, đực 3,6–5,4 kg (7–9 lb / 8–12 lb, PetMD) và tuổi thọ 15–20 năm (PetMD) — lấp được chỗ trống 'cân nặng/tuổi thọ chưa kiểm chứng' ở dữ liệu v1, đề xuất cập nhật breeds.json. Lưu ý: tuổi thọ 15–20 năm là số của PetMD, bài Wikipedia không ghi tuổi thọ."
  },
