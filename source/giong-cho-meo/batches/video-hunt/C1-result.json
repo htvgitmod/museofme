@@ -1,0 +1,662 @@
+[
+ {
+  "id": "meo-abyssinian",
+  "ten_en": "Abyssinian",
+  "video": {
+   "channel": "Mittens and Max",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/1fbVvDP3bCU",
+   "platform": "youtube",
+   "title": "Fascinating Facts About the Abyssinian Cat  | Mittens and Max",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Mittens and Max.",
+   "video_id": "1fbVvDP3bCU",
+   "watch_url": "https://www.youtube.com/watch?v=1fbVvDP3bCU"
+  }
+ },
+ {
+  "id": "meo-aegean",
+  "ten_en": "Aegean",
+  "video": {
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Jwpb82qLfUE",
+   "platform": "youtube",
+   "title": "Aegean | Cats 101",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Animal Planet.",
+   "video_id": "Jwpb82qLfUE",
+   "watch_url": "https://www.youtube.com/watch?v=Jwpb82qLfUE"
+  }
+ },
+ {
+  "id": "meo-american-bobtail",
+  "ten_en": "American Bobtail",
+  "video": {
+   "channel": "Cat Nation",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/g7bt5Ja09kA",
+   "platform": "youtube",
+   "title": "American Bobtail Cat 101 - Learn ALL About Them!",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Cat Nation.",
+   "video_id": "g7bt5Ja09kA",
+   "watch_url": "https://www.youtube.com/watch?v=g7bt5Ja09kA"
+  }
+ },
+ {
+  "id": "meo-american-curl",
+  "ten_en": "American Curl",
+  "video": {
+   "channel": "vin Ke",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/uWh7TdU_DLM",
+   "platform": "youtube",
+   "title": "American Curl Cat: Genetics, History, and Popularity",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh vin Ke.",
+   "video_id": "uWh7TdU_DLM",
+   "watch_url": "https://www.youtube.com/watch?v=uWh7TdU_DLM"
+  }
+ },
+ {
+  "id": "meo-american-shorthair",
+  "ten_en": "American Shorthair",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/XONwo8yrI6c",
+   "platform": "youtube",
+   "title": "American Shorthair Cats 101 : Fun Facts & Myths",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kitten Life.",
+   "video_id": "XONwo8yrI6c",
+   "watch_url": "https://www.youtube.com/watch?v=XONwo8yrI6c"
+  }
+ },
+ {
+  "id": "meo-american-wirehair",
+  "ten_en": "American Wirehair",
+  "video": {
+   "platform": "youtube",
+   "video_id": "sr_QqTDhQmA",
+   "watch_url": "https://www.youtube.com/watch?v=sr_QqTDhQmA",
+   "embed_url": "https://www.youtube.com/embed/sr_QqTDhQmA",
+   "title": "American Wirehair | Cats 101",
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "verified_how": "Tìm lại sau khi hết quota: video Cats 101 của Animal Planet, tiêu đề ghi rõ tên giống, oEmbed 200."
+  }
+ },
+ {
+  "id": "meo-asian",
+  "ten_en": "Asian",
+  "video": {
+   "channel": "Kittens Corner",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/pbgged5qbJA",
+   "platform": "youtube",
+   "title": "🐱 Cats 101 🐱 ASIAN CAT - Top Cat Facts about the ASIAN #KittensCorner",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kittens Corner.",
+   "video_id": "pbgged5qbJA",
+   "watch_url": "https://www.youtube.com/watch?v=pbgged5qbJA"
+  }
+ },
+ {
+  "id": "meo-australian-mist",
+  "ten_en": "Australian Mist",
+  "video": {
+   "platform": "youtube",
+   "video_id": "JLLzCYJ-D20",
+   "watch_url": "https://www.youtube.com/watch?v=JLLzCYJ-D20",
+   "embed_url": "https://www.youtube.com/embed/JLLzCYJ-D20",
+   "title": "Burke's Backyard, Australian Mist Cat Road Test",
+   "channel": "BurkesBackyard",
+   "duration_sec": null,
+   "verified_how": "Tìm lại sau khi hết quota: video Burke's Backyard quay tại trại giống ở Sydney, tiêu đề ghi rõ tên giống, oEmbed 200."
+  }
+ },
+ {
+  "id": "meo-balinese",
+  "ten_en": "Balinese",
+  "video": {
+   "platform": "youtube",
+   "video_id": "FsByVDv7TEs",
+   "watch_url": "https://www.youtube.com/watch?v=FsByVDv7TEs",
+   "embed_url": "https://www.youtube.com/embed/FsByVDv7TEs",
+   "title": "Why Balinese Cats Are So Different From Other Cats",
+   "channel": "Feline Fine",
+   "duration_sec": null,
+   "verified_how": "Tìm lại sau khi hết quota: video Feline Fine chỉ về giống Balinese, tiêu đề ghi rõ tên giống, oEmbed 200."
+  }
+ },
+ {
+  "id": "meo-bengal",
+  "ten_en": "Bengal",
+  "video": {
+   "channel": "The Cat Butler",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/nkNgXNQgLNw",
+   "platform": "youtube",
+   "title": "12 Things to Know Before Getting a Bengal Cat | The Cat Butler",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh The Cat Butler.",
+   "video_id": "nkNgXNQgLNw",
+   "watch_url": "https://www.youtube.com/watch?v=nkNgXNQgLNw"
+  }
+ },
+ {
+  "id": "meo-birman",
+  "ten_en": "Birman",
+  "video": {
+   "channel": "Facts about Cats",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/8T72sMyMHmA",
+   "platform": "youtube",
+   "title": "Birman Cat 101 - This Long-Haired Cat Is Actually Really EASY TO GROOM!",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Facts about Cats.",
+   "video_id": "8T72sMyMHmA",
+   "watch_url": "https://www.youtube.com/watch?v=8T72sMyMHmA"
+  }
+ },
+ {
+  "id": "meo-bohemian-rex",
+  "ten_en": "Bohemian Rex",
+  "video": null,
+  "ghi_chu": "Không tìm được video đơn giống đạt chuẩn. Đã thử 3 truy vấn: 'Bohemian Rex cat youtube', '\"Czech Curly Cat\" youtube video', 'česká kadeřavá kočka youtube video' — chỉ ra bài viết về giống và video parody 'Bohemian Catsody', không có video nào về giống. Embed duy nhất tìm được (aEDwO7Ew9Vo trên trang 'Curly cats' của yaguar-plyus.ru) nằm trong mục Cornish Rex, không phải Bohemian Rex nên đã loại. Giống rất hiếm, chưa được CFA/TICA/FIFe công nhận."
+ },
+ {
+  "id": "meo-bombay",
+  "ten_en": "Bombay",
+  "video": {
+   "channel": "The Purring Journal",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/9Lz5_rNrFNA",
+   "platform": "youtube",
+   "title": "10 Fun Facts About Bombay Cats: The Enchanting Mini Panthers",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh The Purring Journal.",
+   "video_id": "9Lz5_rNrFNA",
+   "watch_url": "https://www.youtube.com/watch?v=9Lz5_rNrFNA"
+  }
+ },
+ {
+  "id": "meo-brazilian-shorthair",
+  "ten_en": "Brazilian Shorthair",
+  "video": {
+   "platform": "youtube",
+   "video_id": "kVpK3eEZhJA",
+   "watch_url": "https://www.youtube.com/watch?v=kVpK3eEZhJA",
+   "embed_url": "https://www.youtube.com/embed/kVpK3eEZhJA",
+   "title": "Brazilian Shorthair Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Ứng viên lấy từ embed trên trang giống, đã xác minh qua oEmbed 200: tiêu đề 'Brazilian Shorthair Cats 101', kênh Kitten Life."
+  }
+ },
+ {
+  "id": "meo-british-shorthair",
+  "ten_en": "British Shorthair",
+  "video": {
+   "channel": "Feline Flix",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/W6mWgXsoPSI",
+   "platform": "youtube",
+   "title": "British Shorthair Cat Playing Alone and Do Some Funny Movements",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Feline Flix.",
+   "video_id": "W6mWgXsoPSI",
+   "watch_url": "https://www.youtube.com/watch?v=W6mWgXsoPSI"
+  }
+ },
+ {
+  "id": "meo-burmese",
+  "ten_en": "Burmese",
+  "video": {
+   "channel": "Poroda_info",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/MKBGuGNaF4c",
+   "platform": "youtube",
+   "title": "Бурма европейская - чрезвычайно мягкое и нежное создание",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Poroda_info. Tiêu đề video bằng tiếng Nga (Бурма = Burmese).",
+   "video_id": "MKBGuGNaF4c",
+   "watch_url": "https://www.youtube.com/watch?v=MKBGuGNaF4c"
+  }
+ },
+ {
+  "id": "meo-burmilla",
+  "ten_en": "Burmilla",
+  "video": {
+   "channel": "PlaneteAnimal",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/HsLmBewDti4",
+   "platform": "youtube",
+   "title": "5 CARACTÉRISTIQUES des chats BURMILLA 🏵️",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh PlaneteAnimal. Video này là YouTube Shorts.",
+   "video_id": "HsLmBewDti4",
+   "watch_url": "https://www.youtube.com/watch?v=HsLmBewDti4"
+  }
+ },
+ {
+  "id": "meo-california-spangled",
+  "ten_en": "California Spangled",
+  "video": {
+   "platform": "youtube",
+   "video_id": "IvVojUSQOQA",
+   "watch_url": "https://www.youtube.com/watch?v=IvVojUSQOQA",
+   "embed_url": "https://www.youtube.com/embed/IvVojUSQOQA",
+   "title": "California Spangled Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Ứng viên lấy từ embed trên trang giống, đã xác minh qua oEmbed 200: tiêu đề 'California Spangled Cats 101', kênh Kitten Life."
+  }
+ },
+ {
+  "id": "meo-caracat",
+  "ten_en": "Caracat",
+  "video": {
+   "channel": "Cats Love",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/RLeMquVcGRE",
+   "platform": "youtube",
+   "title": "Caracat! -Cat Breed Profiles-",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Cats Love.",
+   "video_id": "RLeMquVcGRE",
+   "watch_url": "https://www.youtube.com/watch?v=RLeMquVcGRE"
+  }
+ },
+ {
+  "id": "meo-cashmere",
+  "ten_en": "Cashmere",
+  "video": {
+   "channel": "Cats Love",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/pxqJchDlEqs",
+   "platform": "youtube",
+   "title": "Cashmere -Cat Breed Profile-",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Cats Love.",
+   "video_id": "pxqJchDlEqs",
+   "watch_url": "https://www.youtube.com/watch?v=pxqJchDlEqs"
+  }
+ },
+ {
+  "id": "meo-chantilly-tiffany",
+  "ten_en": "Chantilly-Tiffany",
+  "video": {
+   "channel": "vin Ke",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Z7Yj25bn-GI",
+   "platform": "youtube",
+   "title": "Why the Chantilly-Tiffany Cat Is the Ultimate Feline Find",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh vin Ke.",
+   "video_id": "Z7Yj25bn-GI",
+   "watch_url": "https://www.youtube.com/watch?v=Z7Yj25bn-GI"
+  }
+ },
+ {
+  "id": "meo-chartreux",
+  "ten_en": "Chartreux",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/nfdp6cSaYaM",
+   "platform": "youtube",
+   "title": "The Chartreux Cat 101 : Breed & Personality",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kitten Life.",
+   "video_id": "nfdp6cSaYaM",
+   "watch_url": "https://www.youtube.com/watch?v=nfdp6cSaYaM"
+  }
+ },
+ {
+  "id": "meo-chausie",
+  "ten_en": "Chausie",
+  "video": {
+   "channel": "CatFancast",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/_y4JvGHM_XM",
+   "platform": "youtube",
+   "title": "12 Interesting Chausie Cat Facts",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh CatFancast.",
+   "video_id": "_y4JvGHM_XM",
+   "watch_url": "https://www.youtube.com/watch?v=_y4JvGHM_XM"
+  }
+ },
+ {
+  "id": "meo-colorpoint-shorthair",
+  "ten_en": "Colorpoint Shorthair",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/DfeAhNHCaUM",
+   "platform": "youtube",
+   "title": "Colorpoint Shorthair Cats 101 : Fun Facts & Myths",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kitten Life.",
+   "video_id": "DfeAhNHCaUM",
+   "watch_url": "https://www.youtube.com/watch?v=DfeAhNHCaUM"
+  }
+ },
+ {
+  "id": "meo-cornish-rex",
+  "ten_en": "Cornish Rex",
+  "video": {
+   "channel": "Rexkwizit",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/FwJ5gQDLoHs",
+   "platform": "youtube",
+   "title": "Cats 101: Cornish Rex",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Rexkwizit.",
+   "video_id": "FwJ5gQDLoHs",
+   "watch_url": "https://www.youtube.com/watch?v=FwJ5gQDLoHs"
+  }
+ },
+ {
+  "id": "meo-cymric",
+  "ten_en": "Cymric",
+  "video": {
+   "channel": "NHV Natural Pet Products",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/16IaSIJhxXs",
+   "platform": "youtube",
+   "title": "5 Things you didn't know about the Cymric",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh NHV Natural Pet Products.",
+   "video_id": "16IaSIJhxXs",
+   "watch_url": "https://www.youtube.com/watch?v=16IaSIJhxXs"
+  }
+ },
+ {
+  "id": "meo-cyprus",
+  "ten_en": "Cyprus",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/rwSWNf3fJ8s",
+   "platform": "youtube",
+   "title": "Cyprus  Cats 101 : Fun Facts & Myths",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kitten Life.",
+   "video_id": "rwSWNf3fJ8s",
+   "watch_url": "https://www.youtube.com/watch?v=rwSWNf3fJ8s"
+  }
+ },
+ {
+  "id": "meo-devon-rex",
+  "ten_en": "Devon Rex",
+  "video": {
+   "channel": "Animal Movie & show clips",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/AjtypPICTqg",
+   "platform": "youtube",
+   "title": "Cats 101￼ Devon Rex ENG",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Animal Movie & show clips.",
+   "video_id": "AjtypPICTqg",
+   "watch_url": "https://www.youtube.com/watch?v=AjtypPICTqg"
+  }
+ },
+ {
+  "id": "meo-donskoy",
+  "ten_en": "Donskoy",
+  "video": {
+   "channel": "Frank in Philippines ",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/gQxl9meqbxY",
+   "platform": "youtube",
+   "title": "Cats 101 Animal Planet - Donskoy ** High Quality **",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Frank in Philippines .",
+   "video_id": "gQxl9meqbxY",
+   "watch_url": "https://www.youtube.com/watch?v=gQxl9meqbxY"
+  }
+ },
+ {
+  "id": "meo-dragon-li",
+  "ten_en": "Dragon Li",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/ZLPMQ2NF2Lw",
+   "platform": "youtube",
+   "title": "Dragon Li Cats 101 : Fun Facts & Myths",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kitten Life.",
+   "video_id": "ZLPMQ2NF2Lw",
+   "watch_url": "https://www.youtube.com/watch?v=ZLPMQ2NF2Lw"
+  }
+ },
+ {
+  "id": "meo-egyptian-mau",
+  "ten_en": "Egyptian Mau",
+  "video": {
+   "channel": "Quick Facts",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/VX7OwOcxPj4",
+   "platform": "youtube",
+   "title": "Meet The Egyptian Mau: The Cat Of Ancient Egypt! 😺",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Quick Facts.",
+   "video_id": "VX7OwOcxPj4",
+   "watch_url": "https://www.youtube.com/watch?v=VX7OwOcxPj4"
+  }
+ },
+ {
+  "id": "meo-european-shorthair",
+  "ten_en": "European Shorthair",
+  "video": {
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/57AVEm83nFU",
+   "platform": "youtube",
+   "title": "European Shorthair | Cats 101",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Animal Planet.",
+   "video_id": "57AVEm83nFU",
+   "watch_url": "https://www.youtube.com/watch?v=57AVEm83nFU"
+  }
+ },
+ {
+  "id": "meo-exotic-longhair",
+  "ten_en": "Exotic Longhair",
+  "video": null,
+  "ghi_chu": "Không tìm được video đạt chuẩn. Ứng viên YouTube duy nhất là video của trại tescats (dSv2C8nod3Y) gắn dưới mục 'Lea's #1 Female Persian/Exotic Longhair' — tiêu đề/mô tả thật của video chưa xác minh được vì browser.open bị chặn (lỗi guardrail entry-link rồi 429); các kết quả khác chỉ là Facebook/Instagram reels, không phải YouTube. Cần kiểm tra lại oEmbed của dSv2C8nod3Y hoặc tìm bằng truy vấn khác khi công cụ mở lại."
+ },
+ {
+  "id": "meo-exotic-shorthair",
+  "ten_en": "Exotic Shorthair",
+  "video": {
+   "channel": "Animal Facts (Fun Animal Videos) ",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/poB3xrgKebc",
+   "platform": "youtube",
+   "title": "Exotic Shorthair Cats 101 - 10 Fun Facts",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Animal Facts (Fun Animal Videos) .",
+   "video_id": "poB3xrgKebc",
+   "watch_url": "https://www.youtube.com/watch?v=poB3xrgKebc"
+  }
+ },
+ {
+  "id": "meo-foreign-white",
+  "ten_en": "Foreign White",
+  "video": {
+   "platform": "youtube",
+   "video_id": "q5qHPh4pLqA",
+   "watch_url": "https://www.youtube.com/watch?v=q5qHPh4pLqA",
+   "embed_url": "https://www.youtube.com/embed/q5qHPh4pLqA",
+   "title": "Как выглядят породы кошек(ФОРИН ВАЙТ",
+   "channel": "Породы собак и кошек",
+   "duration_sec": null,
+   "verified_how": "Ứng viên duy nhất q5qHPh4pLqA, oEmbed 200: tiêu đề tiếng Nga ghi 'ФОРИН ВАЙТ' (phiên âm Foreign White), nhúng trên trang mô tả giống Foreign White."
+  }
+ },
+ {
+  "id": "meo-german-rex",
+  "ten_en": "German Rex",
+  "video": {
+   "platform": "youtube",
+   "video_id": "Sq5R29gi7B8",
+   "watch_url": "https://www.youtube.com/watch?v=Sq5R29gi7B8",
+   "embed_url": "https://www.youtube.com/embed/Sq5R29gi7B8",
+   "title": "German Rex Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Tìm lại sau khi hết quota: video Cats 101 của Kitten Life, tiêu đề ghi rõ tên giống, oEmbed 200."
+  }
+ },
+ {
+  "id": "meo-havana-brown",
+  "ten_en": "Havana Brown",
+  "video": {
+   "platform": "youtube",
+   "video_id": "PQGcmdh15iE",
+   "watch_url": "https://www.youtube.com/watch?v=PQGcmdh15iE",
+   "embed_url": "https://www.youtube.com/embed/PQGcmdh15iE",
+   "title": "Havana Brown Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Tìm lại sau khi hết quota: video Cats 101 của Kitten Life, tiêu đề ghi rõ tên giống, oEmbed 200."
+  }
+ },
+ {
+  "id": "meo-highlander",
+  "ten_en": "Highlander",
+  "video": {
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/H2kXWO02gAA",
+   "platform": "youtube",
+   "title": "Highlander | Cats 101",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Animal Planet.",
+   "video_id": "H2kXWO02gAA",
+   "watch_url": "https://www.youtube.com/watch?v=H2kXWO02gAA"
+  }
+ },
+ {
+  "id": "meo-himalayan",
+  "ten_en": "Himalayan",
+  "video": {
+   "platform": "youtube",
+   "video_id": "EHa1q4f9TNo",
+   "watch_url": "https://www.youtube.com/watch?v=EHa1q4f9TNo",
+   "embed_url": "https://www.youtube.com/embed/EHa1q4f9TNo",
+   "title": "🐱 Cats 101 🐱 HIMALAYAN CAT - Top Cat Facts about the HIMALAYAN",
+   "channel": "Kittens Corner",
+   "duration_sec": null,
+   "verified_how": "Tìm lại sau khi hết quota: video Cats 101 của Kittens Corner, tiêu đề ghi rõ tên giống, oEmbed 200."
+  }
+ },
+ {
+  "id": "meo-isle-of-man-longhair",
+  "ten_en": "Isle of Man Longhair",
+  "video": null,
+  "ghi_chu": "Chưa tìm được do browser.search chạm quota theo phút: truy vấn 'Isle of Man Longhair cat youtube Cymric' trong đợt tìm kiếm thứ 2 bị lỗi quota và không được lặp lại truy vấn theo hướng dẫn. Cần tìm lại khi hết giới hạn tìm kiếm (gợi ý lần sau thử thêm từ khóa 'Cymric cat' vì đây là tên gọi khác của giống này)."
+ },
+ {
+  "id": "meo-isle-of-man-shorthair",
+  "ten_en": "Isle of Man Shorthair",
+  "video": null,
+  "ghi_chu": "Không tìm được video YouTube riêng về giống này. Đã thử 3 truy vấn ('Isle of Man Shorthair cat youtube', '\"Isle of Man Shorthair\" cat video', 'tailed Manx cat youtube video'): chỉ ra video chung về Manx (4g5UJW0t4uc, tdomScjFrYs, 9JP1pCKbxwI...) mà tiêu đề/mô tả không nêu tên 'Isle of Man Shorthair' nên không đạt quy tắc. Giống này thực chất là Manx có đuôi đầy đủ, chỉ được NZCF công nhận, quá hiếm nên gần như không có video riêng."
+ },
+ {
+  "id": "meo-japanese-bobtail",
+  "ten_en": "Japanese Bobtail",
+  "video": {
+   "platform": "youtube",
+   "video_id": "C57-fI4AMVA",
+   "watch_url": "https://www.youtube.com/watch?v=C57-fI4AMVA",
+   "embed_url": "https://www.youtube.com/embed/C57-fI4AMVA",
+   "title": "Japanese Bobtail Cat 101 : Breed & Personality",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Ứng viên đầu _nojwb9Ul1E trả oEmbed 401 cả 3 lần thử (nhiều khả năng tắt nhúng) nên thay bằng video Cats 101 của Kitten Life, tiêu đề ghi rõ tên giống, oEmbed 200."
+  }
+ },
+ {
+  "id": "meo-javanese",
+  "ten_en": "Javanese",
+  "video": {
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/py-np3C15YE",
+   "platform": "youtube",
+   "title": "Javanese | Cats 101",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Animal Planet.",
+   "video_id": "py-np3C15YE",
+   "watch_url": "https://www.youtube.com/watch?v=py-np3C15YE"
+  }
+ },
+ {
+  "id": "meo-jianzhou",
+  "ten_en": "Jianzhou",
+  "video": null,
+  "ghi_chu": "Không tìm được video YouTube đạt quy tắc. Ứng viên duy nhất là 4LB4PCggKHc (kênh Animal Care Haven, nhúng trong bài PetMaximalist 'A Stray Cat Swam to Me'): không xác minh được tiêu đề/mô tả video có nêu tên 'Jianzhou' hay không — tên giống chỉ do tác giả bài blog suy luận ('I learned he was a Jianzhou cat'), trang embed mở không có nội dung trích xuất được, tìm theo video ID không ra. Các kết quả khác nhắc Jianzhou đều là Instagram/Facebook reel, không phải YouTube. Đã thử 4 truy vấn (Jianzhou/Jianzou/Sichuan Jianzhou + youtube)."
+ },
+ {
+  "id": "meo-kanaani",
+  "ten_en": "Kanaani",
+  "video": {
+   "channel": "Kanaani Salita Line – Rare Cats from the Holy Land",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/xDH85gj99OI",
+   "platform": "youtube",
+   "title": "Kanaani — The Most Jewish Cat Breed in the World",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kanaani Salita Line – Rare Cats from the Holy Land.",
+   "video_id": "xDH85gj99OI",
+   "watch_url": "https://www.youtube.com/watch?v=xDH85gj99OI"
+  }
+ },
+ {
+  "id": "meo-khao-manee",
+  "ten_en": "Khao Manee",
+  "video": {
+   "channel": "EatWagLove",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/7uO1YN0wiTE",
+   "platform": "youtube",
+   "title": "Khao Manee Cat: Thailand’s Rare Diamond-Eyed Royal Cat",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh EatWagLove.",
+   "video_id": "7uO1YN0wiTE",
+   "watch_url": "https://www.youtube.com/watch?v=7uO1YN0wiTE"
+  }
+ },
+ {
+  "id": "meo-korat",
+  "ten_en": "Korat",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/krmn8ApIaxc",
+   "platform": "youtube",
+   "title": "Korat Cats 101 : Fun Facts & Myths",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kitten Life.",
+   "video_id": "krmn8ApIaxc",
+   "watch_url": "https://www.youtube.com/watch?v=krmn8ApIaxc"
+  }
+ },
+ {
+  "id": "meo-korn-ja",
+  "ten_en": "Korn Ja",
+  "video": {
+   "platform": "youtube",
+   "video_id": "8s3jz1Jw92Y",
+   "watch_url": "https://www.youtube.com/watch?v=8s3jz1Jw92Y",
+   "embed_url": "https://www.youtube.com/embed/8s3jz1Jw92Y",
+   "title": "Korn Ja cat",
+   "channel": "Niki Jonson",
+   "duration_sec": null,
+   "verified_how": "Ứng viên duy nhất 8s3jz1Jw92Y, oEmbed 200: tiêu đề 'Korn Ja cat', nhúng trong bài Hepper về giống Korn Ja."
+  }
+ },
+ {
+  "id": "meo-kurilian-bobtail",
+  "ten_en": "Kurilian Bobtail",
+  "video": {
+   "channel": "Frank in Philippines ",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/w8PF3XdYkGw",
+   "platform": "youtube",
+   "title": "Cats 101 Animal Planet - Kurilian Bobtail ** High Quality **",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Frank in Philippines .",
+   "video_id": "w8PF3XdYkGw",
+   "watch_url": "https://www.youtube.com/watch?v=w8PF3XdYkGw"
+  }
+ },
+ {
+  "id": "meo-laperm",
+  "ten_en": "LaPerm",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/wUi2RZT1X5w",
+   "platform": "youtube",
+   "title": "The LaPerm Cat 101 : Breed & Personality",
+   "verified_how": "oEmbed 200: tiêu đề ghi rõ tên giống, kênh Kitten Life.",
+   "video_id": "wUi2RZT1X5w",
+   "watch_url": "https://www.youtube.com/watch?v=wUi2RZT1X5w"
+  }
+ }
+]

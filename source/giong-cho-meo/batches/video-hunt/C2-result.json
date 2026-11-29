@@ -1,0 +1,554 @@
+[
+ {
+  "id": "meo-lykoi",
+  "ten_en": "Lykoi",
+  "video": {
+   "channel": "Brittney Gobble",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/tsUlXKfEfkY",
+   "platform": "youtube",
+   "title": "Honi The Lykoi Cat aka Wolf Cat or Werecat",
+   "verified_how": "Tiêu đề ghi rõ tên giống Lykoi; nhiều trang giống mèo dùng video này làm video giới thiệu giống; oEmbed 200. Không lấy được duration (yt-dlp bị chặn, để null).",
+   "video_id": "tsUlXKfEfkY",
+   "watch_url": "https://www.youtube.com/watch?v=tsUlXKfEfkY"
+  }
+ },
+ {
+  "id": "meo-maine-coon",
+  "ten_en": "Maine Coon",
+  "video": {
+   "channel": "Steve Cooper",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/mpLY9js9R1w",
+   "platform": "youtube",
+   "title": "18 Hidden Facts About Maine Coon Cats That Only 1% of Owners Know",
+   "verified_how": "Tiêu đề ghi rõ tên giống Maine Coon, video chỉ về 1 giống; oEmbed 200. Duration để null (không lấy được).",
+   "video_id": "mpLY9js9R1w",
+   "watch_url": "https://www.youtube.com/watch?v=mpLY9js9R1w"
+  }
+ },
+ {
+  "id": "meo-manx",
+  "ten_en": "Manx",
+  "video": {
+   "channel": "Feline Fine",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/XSTYZvcjkxo",
+   "platform": "youtube",
+   "title": "10 Things You MUST Know Before Getting a Manx Cat",
+   "verified_how": "Tiêu đề ghi rõ tên giống Manx, video chỉ về 1 giống; oEmbed 200. Duration để null (không lấy được).",
+   "video_id": "XSTYZvcjkxo",
+   "watch_url": "https://www.youtube.com/watch?v=XSTYZvcjkxo"
+  }
+ },
+ {
+  "id": "meo-mekong-bobtail",
+  "ten_en": "Mekong Bobtail",
+  "video": {
+   "channel": "Vikanga",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/VaBNc7Z_Jys",
+   "platform": "youtube",
+   "title": "Mekong Bobtail kitten Benjamin",
+   "verified_how": "Tiêu đề ghi rõ tên giống Mekong Bobtail, video quay thật 1 mèo con của giống; Catster dùng làm video giống; oEmbed 200. Duration để null (không lấy được).",
+   "video_id": "VaBNc7Z_Jys",
+   "watch_url": "https://www.youtube.com/watch?v=VaBNc7Z_Jys"
+  }
+ },
+ {
+  "ghi_chu": "Không tìm được video đơn giống: giống đã tuyệt chủng từ 1908, không còn mèo thật để quay. Các kết quả tìm được chỉ là video tổng hợp nhiều giống ('14 RAREST Cat Breeds In The World!' - World List, 6btQUn_NAcI) hoặc video chung về mèo không lông ('Understanding Hairless Cats', wGAK0EVdubo, oEmbed 404). Đã thử truy vấn 'Mexican Hairless cat breed youtube'.",
+  "id": "meo-mexican-hairless",
+  "ten_en": "Mexican Hairless",
+  "video": null
+ },
+ {
+  "id": "meo-minskin",
+  "ten_en": "Minskin",
+  "video": {
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/mnXCnihppVo",
+   "platform": "youtube",
+   "title": "Minskin | Cats 101",
+   "verified_how": "Tiêu đề ghi rõ tên giống Minskin, chuyên mục Cats 101 của Animal Planet chỉ về 1 giống; nhiều trang giống dùng video này; oEmbed 200. Duration để null (không lấy được).",
+   "video_id": "mnXCnihppVo",
+   "watch_url": "https://www.youtube.com/watch?v=mnXCnihppVo"
+  }
+ },
+ {
+  "id": "meo-minuet",
+  "ten_en": "Minuet",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/mY1K-D_8xNU",
+   "platform": "youtube",
+   "title": "The Napoleon Cat 101 : Breed & Personality",
+   "verified_how": "Tiêu đề ghi 'Napoleon Cat' (tên cũ của giống Minuet, đổi tên năm 2015), video chỉ về 1 giống, tiếng Anh; oEmbed 200. Duration để null (không lấy được).",
+   "video_id": "mY1K-D_8xNU",
+   "watch_url": "https://www.youtube.com/watch?v=mY1K-D_8xNU"
+  }
+ },
+ {
+  "id": "meo-nebelung",
+  "ten_en": "Nebelung",
+  "video": {
+   "channel": "All Cats",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Mnf6kh383XY",
+   "platform": "youtube",
+   "title": "Nebelung Cat Breed 101-The Ultimate Breed Guide",
+   "verified_how": "Tiêu đề ghi rõ tên giống Nebelung, video chỉ về 1 giống; oEmbed 200. Video OTcXt_bkB0I trên các trang giống bị oEmbed Forbidden nên không dùng. Duration để null (không lấy được).",
+   "video_id": "Mnf6kh383XY",
+   "watch_url": "https://www.youtube.com/watch?v=Mnf6kh383XY"
+  }
+ },
+ {
+  "id": "meo-neva-masquerade",
+  "ten_en": "Neva Masquerade",
+  "video": {
+   "platform": "youtube",
+   "video_id": "aT5esMQmvb0",
+   "watch_url": "https://www.youtube.com/watch?v=aT5esMQmvb0",
+   "embed_url": "https://www.youtube.com/embed/aT5esMQmvb0",
+   "title": "Neva Masquerade Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Neva Masquerade, video chỉ về 1 giống (series Cats 101); oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-ocicat",
+  "ten_en": "Ocicat",
+  "video": {
+   "platform": "youtube",
+   "video_id": "XCgPN9zGGXg",
+   "watch_url": "https://www.youtube.com/watch?v=XCgPN9zGGXg",
+   "embed_url": "https://www.youtube.com/embed/XCgPN9zGGXg",
+   "title": "Honey's newborn Ocicat kittens",
+   "channel": "Zayenah Ocicats Australia",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Ocicat, quay thật mèo con Ocicat của trại giống; trang TheCatIsInTheBox dùng làm video giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-ojos-azules",
+  "ten_en": "Ojos Azules",
+  "video": {
+   "platform": "youtube",
+   "video_id": "yqCMV0qy7VU",
+   "watch_url": "https://www.youtube.com/watch?v=yqCMV0qy7VU",
+   "embed_url": "https://www.youtube.com/embed/yqCMV0qy7VU",
+   "title": "Ojos Azules Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Ojos Azules, video chỉ về 1 giống (series Cats 101); oEmbed 200. Lưu ý giống cực hiếm, gần như không còn sinh sản, video là dạng giới thiệu giống. Duration để null."
+  }
+ },
+ {
+  "id": "meo-oriental-bicolour",
+  "ten_en": "Oriental Bicolour",
+  "video": {
+   "platform": "youtube",
+   "video_id": "nL1SoOsyRr8",
+   "watch_url": "https://www.youtube.com/watch?v=nL1SoOsyRr8",
+   "embed_url": "https://www.youtube.com/embed/nL1SoOsyRr8",
+   "title": "Oriental Bicolor | Cats 101",
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Oriental Bicolor, chuyên mục Cats 101 của Animal Planet chỉ về 1 giống; Catster dùng làm video giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-oriental-longhair",
+  "ten_en": "Oriental Longhair",
+  "video": {
+   "platform": "youtube",
+   "video_id": "m9bBrXsA36k",
+   "watch_url": "https://www.youtube.com/watch?v=m9bBrXsA36k",
+   "embed_url": "https://www.youtube.com/embed/m9bBrXsA36k",
+   "title": "Cats 101 ORIENTAL LONGHAIR CAT - Top Cat Facts about the ORIENTAL LONGHAIR",
+   "channel": "Kittens Corner",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Oriental Longhair, video chỉ về 1 giống (series Cats 101); oEmbed 200. Đã đổi từ video 'kitten playing after spay' sang video giới thiệu giống này. Duration để null."
+  }
+ },
+ {
+  "id": "meo-persian",
+  "ten_en": "Persian",
+  "video": {
+   "platform": "youtube",
+   "video_id": "zuKMtbYNVcM",
+   "watch_url": "https://www.youtube.com/watch?v=zuKMtbYNVcM",
+   "embed_url": "https://www.youtube.com/embed/zuKMtbYNVcM",
+   "title": "Funny and Cute Persian cat",
+   "channel": "Zoi Pana",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Persian, video tổng hợp các clip quay thật chỉ của giống Persian (không lẫn giống khác); oEmbed 200. Chưa tìm được video hồ sơ giống (breed profile) tốt hơn; có thể thay sau. Duration để null."
+  }
+ },
+ {
+  "id": "meo-peterbald",
+  "ten_en": "Peterbald",
+  "video": {
+   "platform": "youtube",
+   "video_id": "BLM_PaOkTxA",
+   "watch_url": "https://www.youtube.com/watch?v=BLM_PaOkTxA",
+   "embed_url": "https://www.youtube.com/embed/BLM_PaOkTxA",
+   "title": "PETERBALD CATS 2021",
+   "channel": "Klever Kitten",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Peterbald, video chỉ về 1 giống; trang TheCatIsInTheBox dùng làm video giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-pixie-bob",
+  "ten_en": "Pixie-bob",
+  "video": {
+   "platform": "youtube",
+   "video_id": "wXC2RHG1Bvw",
+   "watch_url": "https://www.youtube.com/watch?v=wXC2RHG1Bvw",
+   "embed_url": "https://www.youtube.com/embed/wXC2RHG1Bvw",
+   "title": "The Magnificent Pixiebob Cats Discover Their Enchanting Traits",
+   "channel": "All Cats",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Pixiebob, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-ragamuffin",
+  "ten_en": "Ragamuffin",
+  "video": {
+   "platform": "youtube",
+   "video_id": "DcNyQ5JK2qk",
+   "watch_url": "https://www.youtube.com/watch?v=DcNyQ5JK2qk",
+   "embed_url": "https://www.youtube.com/embed/DcNyQ5JK2qk",
+   "title": "Ragamuffin Cat Breed - Ragdoll's Giant cousin",
+   "channel": "ABC of the animal Kingdom",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Ragamuffin, video chỉ về 1 giống; oEmbed 200. Video Cats 101 m-YhajU8u9Y bị oEmbed fail nên không dùng. Duration để null."
+  }
+ },
+ {
+  "id": "meo-ragdoll",
+  "ten_en": "Ragdoll",
+  "video": {
+   "platform": "youtube",
+   "video_id": "9vOgfwKQckY",
+   "watch_url": "https://www.youtube.com/watch?v=9vOgfwKQckY",
+   "embed_url": "https://www.youtube.com/embed/9vOgfwKQckY",
+   "title": "Ragdoll Cat 101 - Learn EVERYTHING About Them!",
+   "channel": "Facts about Cats",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Ragdoll, video chỉ về 1 giống; oEmbed 200. Lưu ý: video LdOQ6qtoQ4I trên các trang giống thực chất là video mèo Xiêm, không dùng. Duration để null."
+  }
+ },
+ {
+  "id": "meo-russian-blue",
+  "ten_en": "Russian Blue",
+  "video": {
+   "platform": "youtube",
+   "video_id": "03fwfD36xl0",
+   "watch_url": "https://www.youtube.com/watch?v=03fwfD36xl0",
+   "embed_url": "https://www.youtube.com/embed/03fwfD36xl0",
+   "title": "Russian Blue Cat 101 - Learn ALL About Them!",
+   "channel": "Cat Nation",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Russian Blue, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-russian-white-black-and-tabby",
+  "ten_en": "Russian White, Black, and Tabby",
+  "video": {
+   "platform": "youtube",
+   "video_id": "lLmIukWDdiY",
+   "watch_url": "https://www.youtube.com/watch?v=lLmIukWDdiY",
+   "embed_url": "https://www.youtube.com/embed/lLmIukWDdiY",
+   "title": "Cats 101 RUSSIAN WHITE, RUSSIAN BLACK, - Top Cat Facts about the RU",
+   "channel": "Kittens Corner",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ Russian White và Russian Black (nhóm giống Russian White/Black/Tabby), video chỉ về nhóm giống này; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-savannah",
+  "ten_en": "Savannah",
+  "video": {
+   "platform": "youtube",
+   "video_id": "5zqXwoGKM-Y",
+   "watch_url": "https://www.youtube.com/watch?v=5zqXwoGKM-Y",
+   "embed_url": "https://www.youtube.com/embed/5zqXwoGKM-Y",
+   "title": "SAVANNAH CAT 101: Must Watch Before Getting One | Cat Breeds 101",
+   "channel": "Facts about Cats",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Savannah, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-selkirk-rex",
+  "ten_en": "Selkirk Rex",
+  "video": {
+   "platform": "youtube",
+   "video_id": "z17e1AQcWZA",
+   "watch_url": "https://www.youtube.com/watch?v=z17e1AQcWZA",
+   "embed_url": "https://www.youtube.com/embed/z17e1AQcWZA",
+   "title": "The Selkirk Rex Cat :An In-Depth Guide to This Gorgeous Cat Breed",
+   "channel": "All Cats",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Selkirk Rex, video chỉ về 1 giống, dài 10 phút theo trang DialAVet; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-serengeti",
+  "ten_en": "Serengeti",
+  "video": {
+   "platform": "youtube",
+   "video_id": "_9qqGkaei9U",
+   "watch_url": "https://www.youtube.com/watch?v=_9qqGkaei9U",
+   "embed_url": "https://www.youtube.com/embed/_9qqGkaei9U",
+   "title": "Cats 101 SERENGETI CAT - Top Cat Facts about the SERENGETI",
+   "channel": "Kittens Corner",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Serengeti, video chỉ về 1 giống (series Cats 101); oEmbed 200. Video Cats 101 IQrqQvn-fZM bị oEmbed fail nên không dùng. Duration để null."
+  }
+ },
+ {
+  "id": "meo-siamese",
+  "ten_en": "Siamese",
+  "video": {
+   "platform": "youtube",
+   "video_id": "Gu0H-Af3-Fo",
+   "watch_url": "https://www.youtube.com/watch?v=Gu0H-Af3-Fo",
+   "embed_url": "https://www.youtube.com/embed/Gu0H-Af3-Fo",
+   "title": "Siamese Cat 101 - Learn ALL About Them!",
+   "channel": "Cat Nation",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Siamese, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-siberian",
+  "ten_en": "Siberian",
+  "video": {
+   "platform": "youtube",
+   "video_id": "0KU_AEmMjT8",
+   "watch_url": "https://www.youtube.com/watch?v=0KU_AEmMjT8",
+   "embed_url": "https://www.youtube.com/embed/0KU_AEmMjT8",
+   "title": "Siberian Cat 101 - Learn ALL About Them!",
+   "channel": "Cat Nation",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Siberian, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-singapura",
+  "ten_en": "Singapura",
+  "video": {
+   "platform": "youtube",
+   "video_id": "LvTUk0-dFXE",
+   "watch_url": "https://www.youtube.com/watch?v=LvTUk0-dFXE",
+   "embed_url": "https://www.youtube.com/embed/LvTUk0-dFXE",
+   "title": "The Tiny Singapura Is The Smallest Of All Cat Breeds | Cats 101",
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Singapura, chuyên mục Cats 101 của Animal Planet chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-snowshoe",
+  "ten_en": "Snowshoe",
+  "video": {
+   "platform": "youtube",
+   "video_id": "CJudjzyUNgE",
+   "watch_url": "https://www.youtube.com/watch?v=CJudjzyUNgE",
+   "embed_url": "https://www.youtube.com/embed/CJudjzyUNgE",
+   "title": "Neat Cat Facts ~ Snowshoe Cats",
+   "channel": "The Cattery Cat Shelter",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Snowshoe, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-sokoke",
+  "ten_en": "Sokoke",
+  "video": {
+   "platform": "youtube",
+   "video_id": "nZUPY3Za3HY",
+   "watch_url": "https://www.youtube.com/watch?v=nZUPY3Za3HY",
+   "embed_url": "https://www.youtube.com/embed/nZUPY3Za3HY",
+   "title": "Sokoke | Cats 101",
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Sokoke, chuyên mục Cats 101 của Animal Planet chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-somali",
+  "ten_en": "Somali",
+  "video": {
+   "platform": "youtube",
+   "video_id": "jb5PH9p6cxs",
+   "watch_url": "https://www.youtube.com/watch?v=jb5PH9p6cxs",
+   "embed_url": "https://www.youtube.com/embed/jb5PH9p6cxs",
+   "title": "Somali Cat: The Fox-Looking Cat That Isn't Actually From Somalia",
+   "channel": "EatWagLove",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Somali, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-sphynx",
+  "ten_en": "Sphynx",
+  "video": {
+   "platform": "youtube",
+   "video_id": "o_GCxjP1OYk",
+   "watch_url": "https://www.youtube.com/watch?v=o_GCxjP1OYk",
+   "embed_url": "https://www.youtube.com/embed/o_GCxjP1OYk",
+   "title": "Sphynx Cat 101 - Must Watch BEFORE Getting One!",
+   "channel": "Facts about Cats",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Sphynx, video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-suphalak",
+  "ten_en": "Suphalak",
+  "video": {
+   "platform": "youtube",
+   "video_id": "vZaTDg2fxgQ",
+   "watch_url": "https://www.youtube.com/watch?v=vZaTDg2fxgQ",
+   "embed_url": "https://www.youtube.com/embed/vZaTDg2fxgQ",
+   "title": "Suphalak Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Suphalak, video chỉ về 1 giống (series Cats 101); nhiều trang giống dùng video này; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-thai",
+  "ten_en": "Thai",
+  "video": {
+   "platform": "youtube",
+   "video_id": "8y9UoqP1Sv4",
+   "watch_url": "https://www.youtube.com/watch?v=8y9UoqP1Sv4",
+   "embed_url": "https://www.youtube.com/embed/8y9UoqP1Sv4",
+   "title": "The Thai Cat or (traditional Siamese)",
+   "channel": "Cat Breeds",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ 'The Thai Cat' (tên giống Thai, tức Xiêm cổ điển/Wichienmaat), video chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-tiffanie",
+  "ten_en": "Tiffanie",
+  "video": {
+   "platform": "youtube",
+   "video_id": "l9v9lw9mZ5Y",
+   "watch_url": "https://www.youtube.com/watch?v=l9v9lw9mZ5Y",
+   "embed_url": "https://www.youtube.com/embed/l9v9lw9mZ5Y",
+   "title": "Asian Semi-Longhair Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Video mang tên chính thức của giống (Tiffanie = Asian Semi-Longhair), chỉ về 1 giống, được trang Catster/Hepper dùng cho bài giống này; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-toybob",
+  "ten_en": "Toybob",
+  "video": {
+   "platform": "youtube",
+   "video_id": "SnlHFvlhMRQ",
+   "watch_url": "https://www.youtube.com/watch?v=SnlHFvlhMRQ",
+   "embed_url": "https://www.youtube.com/embed/SnlHFvlhMRQ",
+   "title": "Toybob = Small Package, Big Personality 📦🐾",
+   "channel": "Steven Meserve",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Toybob, quay thật mèo Toybob tại cat show (LCWW), video chỉ về 1 giống, trang thecatisinthebox dùng cho bài giống này; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-toyger",
+  "ten_en": "Toyger",
+  "video": {
+   "platform": "youtube",
+   "video_id": "w6mN-HFHNa8",
+   "watch_url": "https://www.youtube.com/watch?v=w6mN-HFHNa8",
+   "embed_url": "https://www.youtube.com/embed/w6mN-HFHNa8",
+   "title": "Toyger Cat 101 : Breed & Personality",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Toyger, video chỉ về 1 giống, trang lovable-cats dùng cho bài giống này; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-traditional-persian",
+  "ten_en": "Traditional Persian",
+  "video": {
+   "platform": "youtube",
+   "video_id": "iKGYj9FqJ2g",
+   "watch_url": "https://www.youtube.com/watch?v=iKGYj9FqJ2g",
+   "embed_url": "https://www.youtube.com/embed/iKGYj9FqJ2g",
+   "title": "Doll Face Persian, Chinchilla Silver",
+   "channel": "Nekojita",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi 'Doll Face Persian' — tên gọi thông dụng của Traditional Persian (mặt dài truyền thống, khác mặt bẹt show); quay thật mèo Doll Face; trang thecatisinthebox dùng cho mục Traditional/Doll Face; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-turkish-angora",
+  "ten_en": "Turkish Angora",
+  "video": {
+   "platform": "youtube",
+   "video_id": "xrvM-eymMNI",
+   "watch_url": "https://www.youtube.com/watch?v=xrvM-eymMNI",
+   "embed_url": "https://www.youtube.com/embed/xrvM-eymMNI",
+   "title": "Cats 101  Turkish Angora   Video   Animal Planet",
+   "channel": "Turkish Angora",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Turkish Angora, chuyên mục Cats 101 của Animal Planet chỉ về 1 giống; oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-turkish-van",
+  "ten_en": "Turkish Van",
+  "video": {
+   "platform": "youtube",
+   "video_id": "Zu8Q0y-LUnY",
+   "watch_url": "https://www.youtube.com/watch?v=Zu8Q0y-LUnY",
+   "embed_url": "https://www.youtube.com/embed/Zu8Q0y-LUnY",
+   "title": "Turkish Van Cat and Kittens | History of the Turkish Van Cat Breed",
+   "channel": "Rony Animal World",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Turkish Van, video chỉ về 1 giống (lịch sử + đặc điểm giống); oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-ukrainian-levkoy",
+  "ten_en": "Ukrainian Levkoy",
+  "video": {
+   "platform": "youtube",
+   "video_id": "_YVEVsc0V88",
+   "watch_url": "https://www.youtube.com/watch?v=_YVEVsc0V88",
+   "embed_url": "https://www.youtube.com/embed/_YVEVsc0V88",
+   "title": "Ukrainian Levkoy Cats 101 : Fun Facts & Myths",
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống Ukrainian Levkoy, video chỉ về 1 giống (series Cats 101); oEmbed 200. Duration để null."
+  }
+ },
+ {
+  "id": "meo-york-chocolate",
+  "ten_en": "York Chocolate",
+  "video": {
+   "platform": "youtube",
+   "video_id": "R3bvpNAeNVA",
+   "watch_url": "https://www.youtube.com/watch?v=R3bvpNAeNVA",
+   "embed_url": "https://www.youtube.com/embed/R3bvpNAeNVA",
+   "title": "York Chocolate Cat: The Beautiful Brown Breed That May Have Vanished",
+   "channel": "EatWagLove",
+   "duration_sec": null,
+   "verified_how": "Tiêu đề ghi rõ tên giống York Chocolate, video chỉ về 1 giống (lịch sử giống, ghi rõ giống gần như tuyệt chủng); oEmbed 200. Duration để null."
+  }
+ }
+]
