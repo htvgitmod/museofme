@@ -76,6 +76,7 @@ header .sub{font-size:19px;color:var(--muted);margin:8px auto 0;max-width:760px;
 .thumb.active{border-color:var(--terra)}
 .video{margin:0;background:#1F1710}
 .video video{width:100%;display:block;max-height:320px}
+.video iframe{width:100%;display:block;aspect-ratio:16/9;border:0}
 .video .vcredit{font-size:12px;color:#D8C9B4;padding:6px 10px}
 details.v2{border-top:1px dashed var(--line);padding-top:9px}
 details.v2 summary{cursor:pointer;color:var(--terra-d);font-weight:700;font-size:15px;list-style:none}
@@ -188,6 +189,16 @@ function v2details(b){
     +unver2
     +'</details>';
 }
+function videoHtml(b, allPhotos){
+  const v=b.video; if(!v) return "";
+  const poster=esc(allPhotos.length?allPhotos[0].file:"");
+  if(v.platform==="youtube"){
+    return '<div class="video"><iframe loading="lazy" src="https://www.youtube.com/embed/'+esc(v.video_id)+'" title="'+esc(v.title||("Video "+b.ten_en))+'" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><div class="vcredit">Video: <a href="'+esc(v.watch_url)+'" target="_blank" rel="noopener" style="color:#E8D9BE">YouTube — '+esc(v.channel||"")+'</a>'+(v.title?' · '+esc(v.title):'')+'</div></div>';
+  }
+  const src = v.platform==="commons" ? v.embed_url : v.file;
+  const fname = v.platform==="commons" ? decodeURIComponent(v.commons_url.split("/File:").pop()) : v.file.split("/").pop();
+  return '<div class="video"><video controls preload="metadata" poster="'+poster+'"><source src="'+esc(src)+'" type="video/webm"></video><div class="vcredit">Video: <a href="'+esc(v.commons_url)+'" target="_blank" rel="noopener" style="color:#E8D9BE">'+esc(fname)+'</a> · '+esc(v.license)+(v.tac_gia?" · "+esc(v.tac_gia.replace(/<[^>]*>/g,"")):"")+'</div></div>';
+}
 function card(b){
   const extras = (b.anh_phu||[]);
   const allPhotos = (b.anh?[b.anh]:[]).concat(extras);
@@ -198,8 +209,7 @@ function card(b){
     ? '<div class="thumbs">'
       + allPhotos.map((p,i)=>'<img class="thumb'+(i===0?' active':'')+'" src="'+esc(p.file)+'" data-full="'+esc(p.file)+'" alt="" loading="lazy">').join("")
       + '</div>' : "";
-  const video = b.video
-    ? '<div class="video"><video controls preload="metadata" poster="'+esc(allPhotos.length?allPhotos[0].file:"")+'"><source src="'+esc(b.video.file)+'" type="video/webm"></video><div class="vcredit">Video: <a href="'+esc(b.video.commons_url)+'" target="_blank" rel="noopener" style="color:#E8D9BE">'+esc(b.video.file.split("/").pop())+'</a> · '+esc(b.video.license)+(b.video.tac_gia?" · "+esc(b.video.tac_gia.replace(/<[^>]*>/g,"")):"")+'</div></div>' : "";
+  const video = videoHtml(b, allPhotos);
   const fci = (b.loai==="cho"&&b.fci_group)?'<span class="badge-fci">FCI nhóm '+b.fci_group+'</span>':'';
   const unver = b.trang_thai!=="da-kiem-chung"
     ? '<span class="tag warn" title="'+esc(b.ghi_chu_chua_kiem_chung||"Một số số liệu chưa kiểm chứng")+'">Một số số liệu chưa kiểm chứng</span>' : "";
