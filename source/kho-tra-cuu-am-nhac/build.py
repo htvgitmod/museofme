@@ -161,6 +161,19 @@ a{color:var(--accent)}
 .audio-box .a-track{font-size:14.5px;font-weight:700}
 .audio-box .a-track span{font-weight:400;color:#CFC3AF}
 .audio-box audio{width:100%;margin-top:10px;height:38px;outline:none}
+.inst-img{margin-top:14px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.inst-img img{display:block;width:100%;height:230px;object-fit:cover;background:#EFE8DB}
+.inst-img figcaption{font-size:12px;color:var(--muted);padding:8px 12px;background:#FBF7F0}
+.inst-img figcaption a{color:var(--muted)}
+.inst-thumbs{display:flex;gap:8px;margin-top:8px}
+.inst-thumbs img{width:84px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.tech-list{margin:6px 0 0 18px;font-size:14px}
+.tech-list li{margin-bottom:3px}
+.en-box{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:#FBF7F0}
+.en-box summary{cursor:pointer;padding:12px 14px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-dark)}
+.en-box .en-body{padding:0 14px 14px;font-size:14px}
+.en-box .en-body p{margin-bottom:8px}
+.src-line{margin-top:14px;font-size:12px;color:var(--faint)}
 .audio-box .a-note{font-size:12px;color:#A99C88;margin-top:8px}
 .no-audio{margin-top:16px;font-size:13px;color:var(--faint);border-top:1px dashed var(--line);padding-top:12px}
 /* ---------- EMPTY / FOOTER / FAB ---------- */
@@ -417,14 +430,35 @@ function genreCard(g){
 }
 function instCard(it){
   const moods=(it.mood||[]).map(m=>'<span class="mood">'+esc(m)+'</span>').join('');
+  const main=(it.images||[]).find(im=>im.is_main)||(it.images||[])[0];
+  const extra=(it.images||[]).filter(im=>im!==main);
+  const img=main?'<figure class="inst-img"><img loading="lazy" src="'+esc(main.url)+'" alt="'+esc(it.name_vi)+'"><figcaption>'+esc(main.caption_vi||it.name_vi)+' &middot; Ảnh: '+esc(main.credit||'')+' ('+esc(main.license||'')+')</figcaption></figure>'
+    +extra.map(im=>'<div class="inst-thumbs"><img loading="lazy" src="'+esc(im.url)+'" alt="'+esc(im.caption_vi||it.name_vi)+'"></div>').join(''):'';
+  const tech=(it.techniques_vi||[]).length?'<div class="note-box"><b>Kỹ thuật chơi</b><ul class="tech-list">'+(it.techniques_vi||[]).map(t=>'<li><b>'+esc(t.name)+':</b> '+esc(t.description)+'</li>').join('')+'</ul></div>':'';
+  const players=(it.famous_players_vi||[]).length?'<p class="meta-line"><b>Nghệ sĩ tiêu biểu:</b> '+(it.famous_players_vi||[]).map(p=>esc(p.name)+' ('+esc(p.note)+')').join(' &middot; ')+'</p>':'';
+  const rep=(it.repertoire_vi||[]).length?'<p class="meta-line"><b>Tác phẩm tiêu biểu:</b> '+(it.repertoire_vi||[]).map(r=>esc(r.title)+' — '+esc(r.composer)).join(' &middot; ')+'</p>':'';
+  const range=it.range_vi?'<p class="meta-line"><b>Âm vực:</b> '+esc(it.range_vi)+'</p>':'';
+  const how=it.how_it_works_vi?'<div class="note-box"><b>Tạo âm như thế nào</b>'+esc(it.how_it_works_vi)+'</div>':'';
+  const variants=it.variants_vi?'<p class="meta-line"><b>Biến thể:</b> '+esc(it.variants_vi)+'</p>':'';
+  const diff=(it.difficulty_vi||it.learning_note_vi)?'<p class="meta-line"><b>Độ khó:</b> '+esc(it.difficulty_vi||'')+(it.learning_note_vi?' — '+esc(it.learning_note_vi):'')+'</p>':'';
+  const en=it.en?'<details class="en-box"><summary>English &middot; Tiếng Anh</summary><div class="en-body"><p><b>'+esc(it.en.name)+'</b> ('+esc(it.en.family)+') — '+esc(it.en.description)+'</p><p><b>How it sounds:</b> '+esc(it.en.sound)+'</p><p><b>How it works:</b> '+esc(it.en.how_it_works)+'</p><p><b>Range:</b> '+esc(it.en.range)+'</p><p><b>Use when:</b> '+esc(it.en.use_when)+'</p></div></details>':'';
+  const src=(it.source_urls||[]).length?'<p class="src-line">Nguồn: '+(it.source_urls||[]).map(u=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">Wikipedia / nguồn</a>').join(' &middot; ')+'</p>':'';
   return '<article class="card" data-id="'+esc(it.id)+'">'
     +'<div class="card-top"><span class="badge fam">'+esc(it.family)+'</span><span class="badge level '+esc(it.level)+'">'+esc(levelLabel(it.level))+'</span><span class="badge id">'+esc(it.id)+'</span></div>'
     +'<h3>'+esc(it.name_vi)+'<span class="en">'+esc(it.name_en)+'</span></h3>'
-    +'<p class="desc">'+esc(it.sound)+'</p>'
+    +img
+    +'<p class="desc">'+esc(it.description_vi||it.sound)+'</p>'
+    +'<div class="note-box"><b>Âm sắc</b>'+esc(it.sound)+'</div>'
+    +how
+    +range
     +'<div class="pos-box"><b>Vị trí trong dàn nhạc</b>'+esc(it.orchestra_position)+'</div>'
+    +tech
+    +players+rep
     +'<p class="meta-line"><b>Bản nhạc ví dụ:</b> '+esc(it.example_piece)+'</p>'
+    +variants+diff
     +'<div class="meta-row">'+moods+'</div>'
-    +'<div class="usewhen"><b>Dùng khi nào</b>'+esc(it.use_when)+'</div></article>';
+    +'<div class="usewhen"><b>Dùng khi nào</b>'+esc(it.use_when)+'</div>'
+    +en+src+'</article>';
 }
 function theoryCard(t){
   const conf=t.confused_with?'<div class="confused"><b>Dễ nhầm với…</b>'+esc(t.confused_with)+'</div>':'';
@@ -460,7 +494,7 @@ function renderInstruments(){
   const list=INSTRUMENTS.filter(it=>{
     if(s.family&&it.family!==s.family)return false;
     if(s.level&&it.level!==s.level)return false;
-    if(!matchesQuery(s.q,haystack(it.name_vi,it.name_en,it.family,it.sound,it.example_piece,it.orchestra_position,(it.mood||[]).join(' '),it.use_when)))return false;
+    if(!matchesQuery(s.q,haystack(it.name_vi,it.name_en,it.family,it.sound,it.description_vi,it.how_it_works_vi,it.example_piece,it.orchestra_position,(it.mood||[]).join(' '),it.use_when,(it.techniques_vi||[]).map(t=>t.name).join(' '),(it.famous_players_vi||[]).map(p=>p.name).join(' '),(it.en&&it.en.name)||'',(it.en&&it.en.description)||'')))return false;
     return true;
   });
   $('#grid-instruments').innerHTML=list.map(instCard).join('');
