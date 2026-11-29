@@ -1,0 +1,107 @@
+[
+ {
+  "ghi_chu": "Canh quay that (hanh trinh 4 nam cua mot chu White Swiss Shepherd), <10 phut. Da loai: CyAugGCQE0k 'THE WHITE SWISS SHEPHERD' (oEmbed 200 nhung dai 1438s ~24 phut); WTJc9HeOTkc 'Top 5 Facts About Owning White Swiss Shepherd Dog' (oEmbed 200 nhung dang slideshow/facts, khong lay duoc thoi luong).",
+  "id": "cho-white-swiss-shepherd-dog",
+  "ten_en": "White Swiss Shepherd Dog",
+  "video": {
+   "channel": "Yujune Lee",
+   "duration_sec": 205,
+   "embed_url": "https://www.youtube.com/embed/OIj1_QjYteg",
+   "platform": "youtube",
+   "title": "White Swiss Shepherd Elise - 4 years of journey",
+   "verified_how": "oEmbed curl HTTP 200, title 'White Swiss Shepherd Elise - 4 years of journey' + author_name 'Yujune Lee' khop giong; thoi luong 205s doc tu lengthSeconds tren trang watch qua curl.",
+   "video_id": "OIj1_QjYteg",
+   "watch_url": "https://www.youtube.com/watch?v=OIj1_QjYteg"
+  }
+ },
+ {
+  "ghi_chu": "Video breed profile, canh quay that, co timestamp den 09:36 nen ~10 phut; noi tieng Phap (tieu de/mo ta neu ro ten giong day du). duration_sec de null vi trang watch tra ve qua curl khong doc duoc lengthSeconds (trang rong/consent), khong bia so. Da loai: p1zqgHNATQA (quang cao the ID thu cung, khong phai video giong), ACnP8bsq5LQ (noi ve Havanese, khong phai Yorkie), j8acKYlpXqI (tieu de 'Boys Will Be Boys | Too Cute!' khong neu ten giong).",
+  "id": "cho-yorkshire-terrier",
+  "ten_en": "Yorkshire Terrier",
+  "video": {
+   "channel": "Esprit Dog",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/JPbrgQHmiZg",
+   "platform": "youtube",
+   "title": "Le Yorkshire Terrier : Race de chien !",
+   "verified_how": "oEmbed curl HTTP 200, title 'Le Yorkshire Terrier : Race de chien !' + author_name 'Esprit Dog' khop giong; mo ta video tren ket qua tim kiem xac nhan day la breed profile cua Yorkshire Terrier (behavior, training, health, coat).",
+   "video_id": "JPbrgQHmiZg",
+   "watch_url": "https://www.youtube.com/watch?v=JPbrgQHmiZg"
+  }
+ },
+ {
+  "ghi_chu": "Canh quay that (groomer gap chu Sarplaninac 5 tuoi Romeo lan dau), 293s <10 phut. Da loai: ThreKpInRkM (canh that, 79s, nhung kenh nho hon va tieu de kieu clickbait ve bao ve); R3V2xYuVzjM 'Sarplaninac - Top 10 Facts' (dang slideshow/facts); VkV84fBTgKE (podcast dai, >10 phut).",
+  "id": "cho-sarplaninac",
+  "ten_en": "Šarplaninac",
+  "video": {
+   "channel": "Girl With The Dogs",
+   "duration_sec": 293,
+   "embed_url": "https://www.youtube.com/embed/daGx8kVgGBc",
+   "platform": "youtube",
+   "title": "A MASSIVE Dog Breed I've Never Even Heard Of Before | Šarplaninac",
+   "verified_how": "oEmbed curl HTTP 200, title 'A MASSIVE Dog Breed I've Never Even Heard Of Before | Šarplaninac' + author_name 'Girl With The Dogs' khop giong; thoi luong 293s doc tu lengthSeconds tren trang watch qua curl.",
+   "video_id": "daGx8kVgGBc",
+   "watch_url": "https://www.youtube.com/watch?v=daGx8kVgGBc"
+  }
+ },
+ {
+  "ghi_chu": "Video Cats 101 cua Animal Planet, canh quay that ve giong. duration_sec de null vi khong doc duoc thoi luong that tu trang watch (browser.open URL watch bi loi, HTML curl ve khong chua lengthSeconds).",
+  "id": "meo-arabian-mau",
+  "ten_en": "Arabian Mau",
+  "video": {
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/w9txtegTDrU",
+   "platform": "youtube",
+   "title": "Arabian Mau | Cats 101",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dw9txtegTDrU&format=json tra HTTP 200, title 'Arabian Mau | Cats 101' + author_name 'Animal Planet' khop ten giong; video duoc nhieu trang giong meo (Hepper, lovable-cats.com) nhung dung cho Arabian Mau.",
+   "video_id": "w9txtegTDrU",
+   "watch_url": "https://www.youtube.com/watch?v=w9txtegTDrU"
+  }
+ },
+ {
+  "ghi_chu": "Video gioi thieu giong Munchkin (breed & personality), khong phai tong hop nhieu giong. duration_sec de null vi khong doc duoc thoi luong that tu trang watch.",
+  "id": "meo-munchkin",
+  "ten_en": "Munchkin",
+  "video": {
+   "channel": "Kitten Life",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/8E-3P045bLc",
+   "platform": "youtube",
+   "title": "Munchkin Cats 101 : Breed & Personality",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8E-3P045bLc&format=json tra HTTP 200, title 'Munchkin Cats 101 : Breed & Personality' + author_name 'Kitten Life' khop ten giong; video duoc lovable-cats.com dung lam video chinh cho Munchkin.",
+   "video_id": "8E-3P045bLc",
+   "watch_url": "https://www.youtube.com/watch?v=8E-3P045bLc"
+  }
+ },
+ {
+  "ghi_chu": "Ung vien dau sI8NaFpVH_M ('Oriental Shorthair - Complete Breed Overview') bi loai vi oEmbed tra HTTP 404. Ung vien _QM6uE2Wsic tieu de tieng Nga, khong dung. Video chon la clip meo con Oriental Shorthair that (khong phai slideshow tong hop). duration_sec de null vi khong doc duoc thoi luong that tu trang watch.",
+  "id": "meo-oriental-shorthair",
+  "ten_en": "Oriental Shorthair",
+  "video": {
+   "channel": "PoC - Pictures of Cats org",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/rHl1PXUMMvQ",
+   "platform": "youtube",
+   "title": "Oriental Shorthair kitten",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DrHl1PXUMMvQ&format=json tra HTTP 200, title 'Oriental Shorthair kitten' + author_name 'PoC - Pictures of Cats org' khop ten giong; video duoc pictures-of-cats.org dung tren trang Oriental Shorthair.",
+   "video_id": "rHl1PXUMMvQ",
+   "watch_url": "https://www.youtube.com/watch?v=rHl1PXUMMvQ"
+  }
+ },
+ {
+  "ghi_chu": "Video gioi thieu giong cua Vetstreet, canh quay that. duration_sec de null vi khong doc duoc thoi luong that tu trang watch.",
+  "id": "meo-tonkinese",
+  "ten_en": "Tonkinese",
+  "video": {
+   "channel": "vetstreet.com",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/xPajgOH8P08",
+   "platform": "youtube",
+   "title": "Meet the Tonkinese Cat Breed",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DxPajgOH8P08&format=json tra HTTP 200, title 'Meet the Tonkinese Cat Breed' + author_name 'vetstreet.com' khop ten giong; video duoc lovable-cats.com va catworld.site dung lam video chinh cho Tonkinese.",
+   "video_id": "xPajgOH8P08",
+   "watch_url": "https://www.youtube.com/watch?v=xPajgOH8P08"
+  }
+ }
+]

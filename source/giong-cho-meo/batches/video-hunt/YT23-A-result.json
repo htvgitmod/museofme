@@ -1,0 +1,118 @@
+[
+ {
+  "id": "cho-akita",
+  "ten_en": "Akita",
+  "video": {
+   "platform": "youtube",
+   "video_id": "jUjm5UWMvP8",
+   "watch_url": "https://www.youtube.com/watch?v=jUjm5UWMvP8",
+   "embed_url": "https://www.youtube.com/embed/jUjm5UWMvP8",
+   "title": "Hunderasse: Akita Inu ❤️",
+   "channel": "snack4pet",
+   "duration_sec": null,
+   "verified_how": "Thay video American Akita 9CQLTpJaZu8 (American Akita là giống khác với Akita Nhật chuẩn FCI trong database). Video này nhúng trên trang giống Akita Inu của snack4pet (snack4pet.com/en/blogs/dog-breeds/akita-inu, mục Akita Inu - Video, FCI Group Spitz/Asian Spitz), tiêu đề nêu rõ Akita Inu; oEmbed 200 (coordinator)."
+  }
+ },
+ {
+  "id": "cho-basset-hound",
+  "ten_en": "Basset Hound",
+  "video": {
+   "channel": "Dog World",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Vtk4VeQ_fdA",
+   "platform": "youtube",
+   "title": "Basset Hound - Dog Breed Information",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Basset Hound - Dog Breed Information', author_name 'Dog World' khop giong; mo duoc trang watch YouTube: tieu de va mo ta deu neu ro Basset Hound ('learn everything about the Basset Hound dog breed'). Thoi luong khong doc duoc tu trang watch nen de null.",
+   "video_id": "Vtk4VeQ_fdA",
+   "watch_url": "https://www.youtube.com/watch?v=Vtk4VeQ_fdA"
+  }
+ },
+ {
+  "id": "cho-bloodhound",
+  "ten_en": "Bloodhound",
+  "video": {
+   "channel": "TPStation",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/0AG59PncXxs",
+   "platform": "youtube",
+   "title": "Dogs 101: Bloodhound",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Dogs 101: Bloodhound', author_name 'TPStation' khop giong; trang watch mo truc tiep khong duoc (cong cu luoc tham so ?v=), doi chieu qua trang Dog Breeds 101: Bloodhound cua lovable-dogs.com nhung chinh video nay (embed 0AG59PncXxs) lam video gioi thieu giong cua TPStation va mo ta noi dung ve Bloodhound; YourDogAdvisor cung nhung cung ID nay cho giong Bloodhound. Da loai video 'ALL ABOUT LIVING WITH BLOODHOUNDS' (blIaGmKXIz8, oEmbed 200 nhung dai 1093 giay ~18 phut) va video slideshow 'Bloodhound Dog Breed Pros and Cons' (PxjiCI3ayhU, 169 giay) de chon doan phim Dogs 101 quay that. Thoi luong cua video da chon khong doc duoc tu trang watch nen de null.",
+   "video_id": "0AG59PncXxs",
+   "watch_url": "https://www.youtube.com/watch?v=0AG59PncXxs"
+  }
+ },
+ {
+  "id": "cho-broholmer",
+  "ten_en": "Broholmer",
+  "video": {
+   "channel": "Dog Solid",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/6HzAo4v4SfE",
+   "platform": "youtube",
+   "title": "Broholmer - Ultimate Guide to Owning the Broholmer Dog (Top Pros and Cons)",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Broholmer - Ultimate Guide to Owning the Broholmer Dog (Top Pros and Cons)', author_name 'Dog Solid' khop giong; mo duoc trang watch YouTube: tieu de va mo ta deu neu ro Broholmer ('Top 5 Pros and Cons of owning the Broholmer'). Thoi luong khong doc duoc tu trang watch nen de null.",
+   "video_id": "6HzAo4v4SfE",
+   "watch_url": "https://www.youtube.com/watch?v=6HzAo4v4SfE"
+  }
+ },
+ {
+  "ghi_chu": null,
+  "id": "cho-caucasian-shepherd-dog",
+  "ten_en": "Caucasian Shepherd Dog",
+  "video": {
+   "channel": "Will Atherton Canine Show",
+   "duration_sec": 953,
+   "embed_url": "https://www.youtube.com/embed/qYGMndPyPqs",
+   "platform": "youtube",
+   "title": "CAUCASIAN SHEPHERD 101! Everything You Need To Know About The CAUCASIAN SHEPHERD!",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong (title neu ro 'CAUCASIAN SHEPHERD', author 'Will Atherton Canine Show'); mo trang watch qua browser.open: tieu de va mo ta deu neu ro giong Caucasian Shepherd Dog; duration 953s doc tu lengthSeconds trong HTML trang watch (15:53, vuot muc uu tien <10 phut — chon video nay thay vi ung vien ngan hon k7LDcXSlO2g 7:36 cua kenh faceless Dogmal co loi chinh ta 'Caucashian' trong tieu de, va kWP6Ij1U2Sg 10:02 cua kenh tieng Han co oEmbed title tieng Han).",
+   "video_id": "qYGMndPyPqs",
+   "watch_url": "https://www.youtube.com/watch?v=qYGMndPyPqs"
+  }
+ },
+ {
+  "ghi_chu": null,
+  "id": "cho-dalmatian-dog",
+  "ten_en": "Dalmatian dog",
+  "video": {
+   "channel": "Canine Revolution Dog Training",
+   "duration_sec": 297,
+   "embed_url": "https://www.youtube.com/embed/WkniFNF7JT0",
+   "platform": "youtube",
+   "title": "Dalmatian Dog Breed Guide: Everything You Need to Know",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong; mo trang watch qua browser.open: tieu de va mo ta deu neu ro giong Dalmatian (guide ve temperament, training, health, care); duration 297s doc tu lengthSeconds trong HTML trang watch (4:57, <10 phut).",
+   "video_id": "WkniFNF7JT0",
+   "watch_url": "https://www.youtube.com/watch?v=WkniFNF7JT0"
+  }
+ },
+ {
+  "ghi_chu": null,
+  "id": "cho-german-shepherd",
+  "ten_en": "German Shepherd",
+  "video": {
+   "channel": "American Kennel Club",
+   "duration_sec": 723,
+   "embed_url": "https://www.youtube.com/embed/ZfDnvitFGvI",
+   "platform": "youtube",
+   "title": "How the German Shepherd Became America's Most Trusted Dog",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong (author 'American Kennel Club'); mo ta doc tu HTML trang watch da tai qua curl va snippet tim kiem: AKC Meet the Breeds, neu ro 'German Shepherd Dog' (browser.open mo URL watch truc tiep bi loi user_url_changed va outlink_idx mo nham sang Facebook post khong lien quan, nen doi chieu qua HTML trang watch thay vi browser.open); duration 723s doc tu lengthSeconds trong HTML trang watch (12:03, vuot nhe muc uu tien <10 phut — chon AKC vi quay that + kenh uy tin thay vi AixYbE3VnLg 3:00 cua CKC nhieu kha nang la slideshow anh).",
+   "video_id": "ZfDnvitFGvI",
+   "watch_url": "https://www.youtube.com/watch?v=ZfDnvitFGvI"
+  }
+ },
+ {
+  "ghi_chu": null,
+  "id": "cho-golden-retriever",
+  "ten_en": "Golden Retriever",
+  "video": {
+   "channel": "Dogumentary TV",
+   "duration_sec": 718,
+   "embed_url": "https://www.youtube.com/embed/5ssz2CI_PQM",
+   "platform": "youtube",
+   "title": "ALL ABOUT GOLDEN RETRIEVERS",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong; mo trang watch qua browser.open: tieu de 'ALL ABOUT GOLDEN RETRIEVERS', mo ta neu ro 'The Golden Retriever is one of the world's most popular dog breeds' va ghi cam on Golden Meadows Retrievers cho phep quay Golden Retrievers that; duration 718s doc tu lengthSeconds trong HTML trang watch (11:58, khop voi muc '11 minutes, 58 seconds' trong ket qua tim kiem; vuot nhe muc uu tien <10 phut).",
+   "video_id": "5ssz2CI_PQM",
+   "watch_url": "https://www.youtube.com/watch?v=5ssz2CI_PQM"
+  }
+ }
+]
