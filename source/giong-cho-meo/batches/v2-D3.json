@@ -2245,11 +2245,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/German_shepherd_eating_apple_%281%29.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:German_shepherd_eating_apple_(1).webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Shadster"
+   "channel": "American Kennel Club",
+   "duration_sec": 723,
+   "embed_url": "https://www.youtube.com/embed/ZfDnvitFGvI",
+   "platform": "youtube",
+   "title": "How the German Shepherd Became America's Most Trusted Dog",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong (author 'American Kennel Club'); mo ta doc tu HTML trang watch da tai qua curl va snippet tim kiem: AKC Meet the Breeds, neu ro 'German Shepherd Dog' (browser.open mo URL watch truc tiep bi loi user_url_changed va outlink_idx mo nham sang Facebook post khong lien quan, nen doi chieu qua HTML trang watch thay vi browser.open); duration 723s doc tu lengthSeconds trong HTML trang watch (12:03, vuot nhe muc uu tien <10 phut — chon AKC vi quay that + kenh uy tin thay vi AixYbE3VnLg 3:00 cua CKC nhieu kha nang la slideshow anh).",
+   "video_id": "ZfDnvitFGvI",
+   "watch_url": "https://www.youtube.com/watch?v=ZfDnvitFGvI"
   }
  },
  {
@@ -3032,11 +3035,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Golden_retriever_swimming_the_doggy_paddle.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Golden_retriever_swimming_the_doggy_paddle.webm",
-   "license": "CC BY 3.0",
-   "tac_gia": "Golden Woofs"
+   "channel": "Dogumentary TV",
+   "duration_sec": 718,
+   "embed_url": "https://www.youtube.com/embed/5ssz2CI_PQM",
+   "platform": "youtube",
+   "title": "ALL ABOUT GOLDEN RETRIEVERS",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong; mo trang watch qua browser.open: tieu de 'ALL ABOUT GOLDEN RETRIEVERS', mo ta neu ro 'The Golden Retriever is one of the world's most popular dog breeds' va ghi cam on Golden Meadows Retrievers cho phep quay Golden Retrievers that; duration 718s doc tu lengthSeconds trong HTML trang watch (11:58, khop voi muc '11 minutes, 58 seconds' trong ket qua tim kiem; vuot nhe muc uu tien <10 phut).",
+   "video_id": "5ssz2CI_PQM",
+   "watch_url": "https://www.youtube.com/watch?v=5ssz2CI_PQM"
   }
  },
  {
@@ -5890,11 +5896,14 @@
    "phut_toi_thieu": null
   },
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Pracht_collectie_Ierse_Setters.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Pracht_collectie_Ierse_Setters.webm",
-   "license": "Public domain",
-   "tac_gia": "Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)"
+   "channel": "Continental Kennel Club, Inc.",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/OZtWfE5Gjx4",
+   "platform": "youtube",
+   "title": "Irish Setter | CKC Breed Facts & Profile",
+   "verified_how": "oEmbed 200, title 'Irish Setter | CKC Breed Facts & Profile' va author_name 'Continental Kennel Club, Inc.' khop giong; trang CKC (ckcusa.com) nhung dung video nay va mo ta la breed profile day du ve Irish Setter.",
+   "video_id": "OZtWfE5Gjx4",
+   "watch_url": "https://www.youtube.com/watch?v=OZtWfE5Gjx4"
   }
  },
  {

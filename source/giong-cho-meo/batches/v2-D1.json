@@ -577,11 +577,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Akita-inu_playing_-_Tokyo_area_-_April_2017.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Akita-inu_playing_-_Tokyo_area_-_April_2017.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Nesnad"
+   "platform": "youtube",
+   "video_id": "jUjm5UWMvP8",
+   "watch_url": "https://www.youtube.com/watch?v=jUjm5UWMvP8",
+   "embed_url": "https://www.youtube.com/embed/jUjm5UWMvP8",
+   "title": "Hunderasse: Akita Inu ❤️",
+   "channel": "snack4pet",
+   "duration_sec": null,
+   "verified_how": "Thay video American Akita 9CQLTpJaZu8 (American Akita là giống khác với Akita Nhật chuẩn FCI trong database). Video này nhúng trên trang giống Akita Inu của snack4pet (snack4pet.com/en/blogs/dog-breeds/akita-inu, mục Akita Inu - Video, FCI Group Spitz/Asian Spitz), tiêu đề nêu rõ Akita Inu; oEmbed 200 (coordinator)."
   }
  },
  {
@@ -3423,11 +3426,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Viltspar_skank.ogv/Viltspar_skank.ogv.240p.vp9.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Viltspar_skank.ogv",
-   "license": "Public domain",
-   "tac_gia": "Cali1008"
+   "channel": "Dog World",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/Vtk4VeQ_fdA",
+   "platform": "youtube",
+   "title": "Basset Hound - Dog Breed Information",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Basset Hound - Dog Breed Information', author_name 'Dog World' khop giong; mo duoc trang watch YouTube: tieu de va mo ta deu neu ro Basset Hound ('learn everything about the Basset Hound dog breed'). Thoi luong khong doc duoc tu trang watch nen de null.",
+   "video_id": "Vtk4VeQ_fdA",
+   "watch_url": "https://www.youtube.com/watch?v=Vtk4VeQ_fdA"
   }
  },
  {
@@ -5160,11 +5166,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Republic_Day_parade_2015_%28Italy%29_146.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Republic_Day_parade_2015_%28Italy%29_146.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Nicholas Gemini"
+   "channel": "TPStation",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/0AG59PncXxs",
+   "platform": "youtube",
+   "title": "Dogs 101: Bloodhound",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Dogs 101: Bloodhound', author_name 'TPStation' khop giong; trang watch mo truc tiep khong duoc (cong cu luoc tham so ?v=), doi chieu qua trang Dog Breeds 101: Bloodhound cua lovable-dogs.com nhung chinh video nay (embed 0AG59PncXxs) lam video gioi thieu giong cua TPStation va mo ta noi dung ve Bloodhound; YourDogAdvisor cung nhung cung ID nay cho giong Bloodhound. Da loai video 'ALL ABOUT LIVING WITH BLOODHOUNDS' (blIaGmKXIz8, oEmbed 200 nhung dai 1093 giay ~18 phut) va video slideshow 'Bloodhound Dog Breed Pros and Cons' (PxjiCI3ayhU, 169 giay) de chon doan phim Dogs 101 quay that. Thoi luong cua video da chon khong doc duoc tu trang watch nen de null.",
+   "video_id": "0AG59PncXxs",
+   "watch_url": "https://www.youtube.com/watch?v=0AG59PncXxs"
   }
  },
  {

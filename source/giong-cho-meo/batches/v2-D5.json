@@ -1329,11 +1329,14 @@
    "phut_toi_thieu": null
   },
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bellender_Zwergspitz.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Bellender_Zwergspitz.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Fiver, der Hellseher"
+   "channel": "AnimalWised",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/jmaI3YWmbN0",
+   "platform": "youtube",
+   "title": "All About the POMERANIAN - Characteristics and Care",
+   "verified_how": "oEmbed 200, title 'All About the POMERANIAN - Characteristics and Care' va author_name 'AnimalWised' khop giong; trang enjoythepets.com nhung dung video nay, ghi nguon AnimalWised, trong bai ve Pomeranian.",
+   "video_id": "jmaI3YWmbN0",
+   "watch_url": "https://www.youtube.com/watch?v=jmaI3YWmbN0"
   }
  },
  {

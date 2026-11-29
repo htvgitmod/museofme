@@ -363,11 +363,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Explosive_ordnance_disposal_in_Chernihiv_Oblast%2C_30_April_2022.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Explosive_ordnance_disposal_in_Chernihiv_Oblast,_30_April_2022.webm",
-   "license": "CC BY 4.0",
-   "tac_gia": "State Emergency Service of Ukraine"
+   "channel": "Best Documentary",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/0OyeMbK_1Tc",
+   "platform": "youtube",
+   "title": "The Jack Russell Terrier - Pet Dog Documentary English",
+   "verified_how": "oEmbed 200, title 'The Jack Russell Terrier - Pet Dog Documentary English' va author_name 'Best Documentary' khop giong; trang watch mo ta ro rang ve Jack Russell Terrier (nguon goc fox hunting, dac diem long, phan biet voi Parson Russell Terrier).",
+   "video_id": "0OyeMbK_1Tc",
+   "watch_url": "https://www.youtube.com/watch?v=0OyeMbK_1Tc"
   }
  },
  {
@@ -6845,11 +6848,14 @@
    "phut_toi_thieu": null
   },
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pembroke_Welsh_Corgi_-_Chiba_Japan_-_2025_Feb_3.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi_-_Chiba_Japan_-_2025_Feb_3.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "Nesnad"
+   "channel": "American Kennel Club",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/wXZPfOG4TVc",
+   "platform": "youtube",
+   "title": "Pembroke Welsh Corgi - AKC Dog Breed Series",
+   "verified_how": "oEmbed 200, title 'Pembroke Welsh Corgi - AKC Dog Breed Series' va author_name 'American Kennel Club' khop giong; trang Welsh Corgi News liet ke dung video nay duoi muc 'Pembroke Welsh Corgi' voi nhan 'AKC Dog Breed Series'.",
+   "video_id": "wXZPfOG4TVc",
+   "watch_url": "https://www.youtube.com/watch?v=wXZPfOG4TVc"
   }
  }
 ]

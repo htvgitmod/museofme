@@ -666,11 +666,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/%D8%B9%D9%90%D9%82%D9%8E%D8%A7%D9%84%D9%92_-_Aqal.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%90%D9%82%D9%8E%D8%A7%D9%84%D9%92_-_Aqal.webm",
-   "license": "CC BY 4.0",
-   "tac_gia": "Adnan Almohamad"
+   "channel": "Animal Planet",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/w9txtegTDrU",
+   "platform": "youtube",
+   "title": "Arabian Mau | Cats 101",
+   "verified_how": "oEmbed curl https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dw9txtegTDrU&format=json tra HTTP 200, title 'Arabian Mau | Cats 101' + author_name 'Animal Planet' khop ten giong; video duoc nhieu trang giong meo (Hepper, lovable-cats.com) nhung dung cho Arabian Mau.",
+   "video_id": "w9txtegTDrU",
+   "watch_url": "https://www.youtube.com/watch?v=w9txtegTDrU"
   },
   "nguon_goc": {
    "lich_su": "Là giống mèo đất (landrace) bản địa của bán đảo Ả Rập hơn 1.000 năm, có tổ tiên xa từ mèo rừng châu Phi thời kỳ đầu. Là mèo sa mạc, giống thích nghi tốt với môi trường nóng và khô cằn của khu vực. Được WCF phê duyệt tại Đại hội thường niên ngày 2–3/8/2008 ở Đức và đủ điều kiện tham gia triển lãm quốc tế từ 1/1/2009; cũng được Liên đoàn Mèo Emirates (EFF) công nhận.",

@@ -785,11 +785,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Video0019.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Video0019.webm",
-   "license": "CC BY-SA 3.0",
-   "tac_gia": "Thrudgelmir"
+   "channel": "Dog Solid",
+   "duration_sec": null,
+   "embed_url": "https://www.youtube.com/embed/6HzAo4v4SfE",
+   "platform": "youtube",
+   "title": "Broholmer - Ultimate Guide to Owning the Broholmer Dog (Top Pros and Cons)",
+   "verified_how": "curl oEmbed tra HTTP 200, title 'Broholmer - Ultimate Guide to Owning the Broholmer Dog (Top Pros and Cons)', author_name 'Dog Solid' khop giong; mo duoc trang watch YouTube: tieu de va mo ta deu neu ro Broholmer ('Top 5 Pros and Cons of owning the Broholmer'). Thoi luong khong doc duoc tu trang watch nen de null.",
+   "video_id": "6HzAo4v4SfE",
+   "watch_url": "https://www.youtube.com/watch?v=6HzAo4v4SfE"
   },
   "nguon_goc": {
    "xuat_xu": "Đan Mạch (còn gọi là Danish Mastiff)",
@@ -2582,11 +2585,14 @@
    }
   ],
   "video": {
-   "platform": "commons",
-   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Caucasion_Shepherd_roll.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Caucasion_Shepherd_roll.webm",
-   "license": "CC BY-SA 4.0",
-   "tac_gia": "NinjaRobotPirate"
+   "channel": "Will Atherton Canine Show",
+   "duration_sec": 953,
+   "embed_url": "https://www.youtube.com/embed/qYGMndPyPqs",
+   "platform": "youtube",
+   "title": "CAUCASIAN SHEPHERD 101! Everything You Need To Know About The CAUCASIAN SHEPHERD!",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong (title neu ro 'CAUCASIAN SHEPHERD', author 'Will Atherton Canine Show'); mo trang watch qua browser.open: tieu de va mo ta deu neu ro giong Caucasian Shepherd Dog; duration 953s doc tu lengthSeconds trong HTML trang watch (15:53, vuot muc uu tien <10 phut — chon video nay thay vi ung vien ngan hon k7LDcXSlO2g 7:36 cua kenh faceless Dogmal co loi chinh ta 'Caucashian' trong tieu de, va kWP6Ij1U2Sg 10:02 cua kenh tieng Han co oEmbed title tieng Han).",
+   "video_id": "qYGMndPyPqs",
+   "watch_url": "https://www.youtube.com/watch?v=qYGMndPyPqs"
   },
   "nguon_goc": {
    "xuat_xu": "Dãy núi Kavkaz — Georgia, Armenia, Azerbaijan và Dagestan",
@@ -5084,11 +5090,14 @@
    }
   ],
   "video": {
-   "platform": "local",
-   "file": "photos/dalmatian-dog-video.webm",
-   "commons_url": "https://commons.wikimedia.org/wiki/File:Hondenwedstrijd-507734.ogv",
-   "license": "CC BY-SA 3.0 nl",
-   "tac_gia": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)"
+   "channel": "Canine Revolution Dog Training",
+   "duration_sec": 297,
+   "embed_url": "https://www.youtube.com/embed/WkniFNF7JT0",
+   "platform": "youtube",
+   "title": "Dalmatian Dog Breed Guide: Everything You Need to Know",
+   "verified_how": "oEmbed curl tra 200, title + author_name khop giong; mo trang watch qua browser.open: tieu de va mo ta deu neu ro giong Dalmatian (guide ve temperament, training, health, care); duration 297s doc tu lengthSeconds trong HTML trang watch (4:57, <10 phut).",
+   "video_id": "WkniFNF7JT0",
+   "watch_url": "https://www.youtube.com/watch?v=WkniFNF7JT0"
   },
   "nguon_goc": {
    "xuat_xu": "Croatia, vùng lịch sử Dalmatia (FCI công nhận Croatia là nước xuất xứ).",
