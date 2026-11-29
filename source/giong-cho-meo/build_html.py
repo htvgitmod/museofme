@@ -132,7 +132,7 @@ footer a{color:var(--terra-d)}
 <div class="empty" id="empty" hidden>Không tìm thấy giống nào khớp bộ lọc. Thử bỏ bớt một điều kiện nhé.</div>
 </div>
 <footer>
-<p><b>Nguồn dữ liệu:</b> Wikipedia tiếng Anh (mỗi giống có link trong thẻ), chuẩn giống FCI, AKC, CFA/TICA, PetMD/VCA. Ảnh thật và video từ Wikimedia Commons (public domain / CC), giấy phép và tác giả ghi trong từng thẻ — bấm vào tên file ảnh để xem trang gốc. Ảnh nào chưa tìm được đúng giống thì thẻ ghi rõ “chưa có ảnh”, không gắn ảnh sai. 5 giống hiện chưa có ảnh nào: Bohemian Rex, Cashmere, Exotic Longhair, Korn Ja, York Chocolate.</p>
+<p><b>Nguồn dữ liệu:</b> Wikipedia tiếng Anh (mỗi giống có link trong thẻ), chuẩn giống FCI, AKC, CFA/TICA, PetMD/VCA. Ảnh thật và video từ Wikimedia Commons (public domain / CC), giấy phép và tác giả ghi trong từng thẻ — bấm vào tên file ảnh để xem trang gốc. Video YouTube nhúng từ kênh gốc trên YouTube (kiểm tra nhúng được qua oEmbed, tên kênh ghi trong từng thẻ), không tải về. Ảnh nào chưa tìm được đúng giống thì thẻ ghi rõ “chưa có ảnh”, không gắn ảnh sai. 5 giống hiện chưa có ảnh nào: Bohemian Rex, Cashmere, Exotic Longhair, Korn Ja, York Chocolate. 19 giống chưa tìm được video YouTube đạt chuẩn (ghi rõ trong dữ liệu batch).</p>
 <p><b>Lưu ý:</b> rụng lông / vận động / hợp chung cư là phân loại dựa trên mô tả lông, năng lượng và mục đích sử dụng của giống trong nguồn — không phải số đo tuyệt đối. Cân nặng, chiều cao, tuổi thọ chỉ ghi khi có số liệu công bố; không có thì ghi “chưa kiểm chứng”. Trước khi đón một bé về nhà, hãy kiểm tra lại với trại giống / bác sĩ thú y.</p>
 </footer>
 <script>
