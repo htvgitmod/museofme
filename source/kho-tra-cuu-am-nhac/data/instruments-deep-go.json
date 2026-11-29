@@ -1,0 +1,2386 @@
+[
+ {
+  "description_vi": "Sáo flute, hay sáo ngang phương Tây (western concert flute), là nhạc cụ hơi thuộc họ Gỗ, thổi ngang miệng thay vì thổi dọc. Sáo ngang đã xuất hiện ở châu Âu từ thời Trung cổ, đến thế kỷ 17–18 trở thành cây sáo traverso bằng gỗ của thời Baroque, rồi được Theobald Boehm cải tiến hệ thống phím và ống trụ vào giữa thế kỷ 19, tạo nên cây sáo hiện đại ngày nay. Cây sáo gồm ba đoạn tháo rời — đầu sáo có lỗ thổi, thân sáo và chân sáo — thường làm bằng bạc, vàng hoặc gỗ, dài khoảng 67 cm.",
+  "difficulty_vi": "Trung bình. Thử thách lớn nhất lúc mới học là thổi ra tiếng ổn định qua lỗ thổi — ước lượng chung cần vài tuần đến vài tháng tập đều mới ra tiếng sạch và đều, chưa tính các kỹ thuật nâng cao.",
+  "en": {
+   "description": "The flute, or Western concert flute, is a woodwind instrument played sideways, with the player blowing across an embouchure hole instead of into the end of the tube. Transverse flutes appeared in Europe in the Middle Ages, became the wooden Baroque traverso in the 17th–18th centuries, and were redesigned by Theobald Boehm in the mid-19th century with a new key system and cylindrical bore, creating the modern instrument. It comes in three detachable sections — head joint with the embouchure hole, body and foot joint — usually made of silver, gold or wood, about 67 cm long.",
+   "difficulty": "Intermediate. The hardest part at first is producing a stable tone across the embouchure hole — a rough general estimate is a few weeks to a few months of regular practice before the tone is clean and steady, not counting advanced techniques.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "James Galway",
+     "note": "Nghệ sĩ sáo người Bắc Ireland, nổi tiếng toàn cầu với biệt danh “người đàn ông với cây sáo vàng”."
+    },
+    {
+     "name": "Jean-Pierre Rampal",
+     "note": "Nghệ sĩ sáo người Pháp, người đưa sáo flute trở lại vị trí solo trung tâm trong thế kỷ 20."
+    },
+    {
+     "name": "Emmanuel Pahud",
+     "note": "Sáo chính của Dàn nhạc giao hưởng Berlin, một trong những nghệ sĩ sáo đương đại được thu âm nhiều nhất."
+    }
+   ],
+   "how_it_works": "The player blows a stream of air across the embouchure hole in the head joint; the air stream splits at the edge of the hole and makes the air column inside the tube vibrate. Pressing keys opens and closes holes to change the effective length of the tube and therefore the pitch. It uses no reed, so the tone depends entirely on the shape and speed of the air stream.",
+   "learning_note": "Start by practising producing a steady sound on the head joint alone before assembling the whole instrument. Short daily sessions work better than occasional long ones, and a teacher helps a lot in the first months because embouchure mistakes are hard to spot alone.",
+   "mood": [
+    "ethereal",
+    "clear and pure",
+    "dreamy"
+   ],
+   "name": "Flute",
+   "orchestra_position": "In the middle rows of the orchestra, at the centre-left in front of the oboes, next to the piccolos. The principal flute often plays the highest melodic lines of the woodwind section.",
+   "range": "C4 (middle C) to C7, and up to D7 in more modern repertoire.",
+   "repertoire": [
+    {
+     "composer": "Claude Debussy",
+     "title": "Syrinx"
+    },
+    {
+     "composer": "Wolfgang Amadeus Mozart",
+     "title": "Flute Concerto No. 1 in G major, K. 313"
+    },
+    {
+     "composer": "Francis Poulenc",
+     "title": "Sonata for Flute and Piano"
+    },
+    {
+     "composer": "Johann Sebastian Bach",
+     "title": "Suite No. 2 in B minor, BWV 1067 (Badinerie)"
+    },
+    {
+     "composer": "Cécile Chaminade",
+     "title": "Flute Concertino in D major, Op. 107"
+    }
+   ],
+   "sound": "The sound is clear, light and floating, high yet soft, like birdsong or a cool breeze. It can sing long lyrical lines or run fast and sparkling, and in its low register it turns warm and breathy.",
+   "techniques": [
+    {
+     "description": "Rapid alternation of two notes with the tongue, used for fast passages.",
+     "name": "Double and triple tonguing"
+    },
+    {
+     "description": "A fast, controlled wobble of the tone that adds warmth and expression.",
+     "name": "Vibrato"
+    },
+    {
+     "description": "Rolling the tongue while blowing to create a trembling, fluttering effect.",
+     "name": "Flutter-tonguing"
+    },
+    {
+     "description": "Playing high overtones of a low fingering for soft, airy colours.",
+     "name": "Harmonics"
+    }
+   ],
+   "use_when": "Use it for scenes of nature, mornings, gentle videos, or whenever a high, clear and floating melody is needed. It also works well for dreamy or romantic moments, and for sparkling fast passages in joyful music.",
+   "variants": "Piccolo, alto flute, bass flute and contrabass flute are members of the same family; the standard C flute is the most common. Flutes also come in wood or metal, and with open or closed holes."
+  },
+  "example_piece": "Syrinx, Claude Debussy",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "James Galway",
+    "note": "Nghệ sĩ sáo người Bắc Ireland, nổi tiếng toàn cầu với biệt danh “người đàn ông với cây sáo vàng”."
+   },
+   {
+    "name": "Jean-Pierre Rampal",
+    "note": "Nghệ sĩ sáo người Pháp, người đưa sáo flute trở lại vị trí solo trung tâm trong thế kỷ 20."
+   },
+   {
+    "name": "Emmanuel Pahud",
+    "note": "Sáo chính của Dàn nhạc giao hưởng Berlin, một trong những nghệ sĩ sáo đương đại được thu âm nhiều nhất."
+   }
+  ],
+  "how_it_works_vi": "Người chơi thổi luồng hơi ngang qua lỗ thổi (embouchure) trên đầu sáo; luồng hơi tách ra ở mép lỗ và làm cột hơi trong ống dao động tạo ra âm thanh. Bấm các phím để đóng mở lỗ trên thân sáo, thay đổi độ dài hiệu dụng của ống và từ đó đổi cao độ. Sáo không dùng dăm (reed) nên âm sắc phụ thuộc hoàn toàn vào hình dạng và tốc độ luồng hơi.",
+  "id": "I014",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200.",
+  "images": [
+   {
+    "caption_vi": "Nghệ sĩ đang biểu diễn sáo flute ngang",
+    "credit": "Lukasz Kobus, European Commission",
+    "is_main": true,
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_musician_playing_transverse_flute_2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/A_musician_playing_transverse_flute_2.jpg"
+   },
+   {
+    "caption_vi": "Sáo ngang của nhà chế tác Alfred G. Badger, bộ sưu tập Bảo tàng Met",
+    "credit": "Alfred G. Badger (nhà chế tác)",
+    "is_main": false,
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Transverse_Flute_MET_249699.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Transverse_Flute_MET_249699.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên bắt đầu bằng cách tập thổi ra tiếng ổn định chỉ với riêng đầu sáo trước khi ráp cả cây. Tập ngắn mỗi ngày hiệu quả hơn tập dồn một buổi dài, và có thầy hướng dẫn vài tháng đầu rất quan trọng vì lỗi khẩu hình khó tự phát hiện.",
+  "level": "co_ban",
+  "mood": [
+   "bay bổng",
+   "trong trẻo",
+   "thơ mộng"
+  ],
+  "name_en": "flute",
+  "name_vi": "Sáo flute",
+  "orchestra_position": "Hàng giữa, trung tâm, phía trái, ngồi trước nhóm oboe và cạnh piccolo trong dàn giao hưởng. Sáo chính thường đảm nhận những giai điệu cao nhất của bộ kèn gỗ.",
+  "range_vi": "Từ C4 (đô giữa) đến C7, trong nhạc hiện đại có thể lên tới D7 (đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "Claude Debussy",
+    "title": "Syrinx"
+   },
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "title": "Flute Concerto No. 1 in G major, K. 313"
+   },
+   {
+    "composer": "Francis Poulenc",
+    "title": "Sonata for Flute and Piano"
+   },
+   {
+    "composer": "Johann Sebastian Bach",
+    "title": "Suite No. 2 in B minor, BWV 1067 (Badinerie)"
+   },
+   {
+    "composer": "Cécile Chaminade",
+    "title": "Flute Concertino in D major, Op. 107"
+   }
+  ],
+  "sound": "Âm trong, nhẹ và bay, cao vút mà vẫn mềm, như tiếng chim hót hoặc làn gió mát. Sáo có thể ngân dài những giai điệu trữ tình hoặc chạy nhanh lấp lánh, còn ở quãng trầm tiếng sáo trở nên ấm và đầy hơi thở.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Western_concert_flute",
+   "https://en.wikipedia.org/wiki/Piccolo"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Lưỡi đánh nhanh hai hoặc ba nhịp trên một nốt để chơi các đoạn chạy nhanh.",
+    "name": "Double/triple tonguing (lưỡi kép, lưỡi ba)"
+   },
+   {
+    "description": "Rung nhẹ âm thanh có kiểm soát để tạo độ ấm và biểu cảm.",
+    "name": "Vibrato"
+   },
+   {
+    "description": "Rung lưỡi trong lúc thổi tạo hiệu ứng rung rền, chập chờn.",
+    "name": "Flutter-tonguing"
+   },
+   {
+    "description": "Chơi các hài âm cao của một thế bấm trầm để tạo màu âm nhẹ, bay.",
+    "name": "Harmonics (hài âm)"
+   }
+  ],
+  "use_when": "Dùng cho cảnh thiên nhiên, buổi sáng, video nhẹ nhàng, hoặc khi cần giai điệu cao, trong và bay bổng. Sáo cũng rất hợp cho khoảnh khắc mơ màng, lãng mạn, và cho những đoạn chạy nhanh lấp lánh trong nhạc vui.",
+  "variants_vi": "Piccolo, sáo alto, sáo bass và sáo contrabass cùng họ sáo ngang; sáo flute giọng C là phổ biến nhất. Sáo còn có loại bằng gỗ hoặc kim loại, lỗ bấm kín hoặc hở."
+ },
+ {
+  "description_vi": "Clarinet là nhạc cụ hơi dăm đơn thuộc họ Gỗ, có ống hình trụ gần như thẳng và loa kèn xòe ở cuối. Nhạc cụ này được cho là do thợ làm nhạc cụ người Đức Johann Christoph Denner phát minh vào khoảng đầu thế kỷ 18, phát triển từ cây chalumeau, rồi dần hoàn thiện thêm phím và khóa quãng trong thế kỷ 19. Clarinet giọng B♭ là loại phổ biến nhất; thân đàn gồm ống thổi (mouthpiece) gắn dăm tre, ống nối, hai đoạn thân và loa, thường làm bằng gỗ grenadilla.",
+  "difficulty_vi": "Cơ bản đến trung bình. Người mới có thể ra tiếng khá nhanh, nhưng để kiểm soát âm sắc đều ở cả ba quãng (chalumeau, clarion, altissimo) và thổi đúng cao độ thì cần tập lâu dài — ước lượng chung vài tháng đến một năm tập đều mới chơi ổn các bài đơn giản.",
+  "en": {
+   "description": "The clarinet is a single-reed woodwind instrument with a nearly cylindrical bore and a flared bell. It is generally credited to the German instrument maker Johann Christoph Denner, who developed it around the early 18th century from the chalumeau, with further keys and a register key added during the 19th century. The B♭ clarinet is the most common type; it consists of a mouthpiece fitted with a cane reed, a barrel, two body joints and a bell, usually made of grenadilla wood.",
+   "difficulty": "Beginner to intermediate. Beginners can produce a sound fairly quickly, but controlling an even tone across all three registers (chalumeau, clarion, altissimo) and playing in tune takes long practice — a rough general estimate is several months to a year of regular practice before simple pieces sound steady.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Benny Goodman",
+     "note": "Nghệ sĩ clarinet jazz người Mỹ, được gọi là “Vua nhạc swing”."
+    },
+    {
+     "name": "Sabine Meyer",
+     "note": "Nghệ sĩ clarinet cổ điển người Đức, một trong những soloist clarinet nổi tiếng nhất thế giới."
+    },
+    {
+     "name": "Martin Fröst",
+     "note": "Nghệ sĩ clarinet người Thụy Điển nổi tiếng với lối biểu diễn đầy kịch tính và các dự án đa phương tiện."
+    }
+   ],
+   "how_it_works": "The player blows into the mouthpiece, making the single cane reed vibrate against it and setting the air column inside the tube in motion. Covering holes and pressing keys changes the effective length of the tube to change the pitch. A register key makes the instrument jump a twelfth higher, giving the clarinet its unusually wide range.",
+   "learning_note": "Start with a good reed and mouthpiece set-up, since a bad reed makes learning far harder than it needs to be. Practise long tones daily to build an even sound, and learn to keep the embouchure relaxed rather than biting the reed.",
+   "mood": [
+    "smooth",
+    "emotional",
+    "versatile"
+   ],
+   "name": "Clarinet",
+   "orchestra_position": "In the middle rows of the orchestra, at the centre beside the oboes and bassoons. In jazz and wind bands the clarinet often plays a leading melodic role.",
+   "range": "Lowest written note E3 (sounding D3 on the B♭ clarinet), spanning more than three octaves up into the altissimo register; the exact highest note was not verified.",
+   "repertoire": [
+    {
+     "composer": "Wolfgang Amadeus Mozart",
+     "title": "Clarinet Concerto in A major, K. 622"
+    },
+    {
+     "composer": "Carl Maria von Weber",
+     "title": "Clarinet Concerto No. 1 in F minor, Op. 73"
+    },
+    {
+     "composer": "George Gershwin",
+     "title": "Rhapsody in Blue"
+    },
+    {
+     "composer": "Johannes Brahms",
+     "title": "Clarinet Sonata No. 2 in E-flat major, Op. 120 No. 2"
+    },
+    {
+     "composer": "Aaron Copland",
+     "title": "Clarinet Concerto"
+    }
+   ],
+   "sound": "The sound is warm, smooth and flexible, from a husky low register to a bright high one. It can sound deeply emotional or playful and light, and it blends easily with both strings and other winds.",
+   "techniques": [
+    {
+     "description": "The famous long slide up through the registers, heard at the opening of Rhapsody in Blue.",
+     "name": "Glissando"
+    },
+    {
+     "description": "Light, fast tonguing for crisp, articulated passages.",
+     "name": "Staccato and tonguing"
+    },
+    {
+     "description": "Keeping the air flowing while breathing in through the nose, for very long phrases.",
+     "name": "Circular breathing"
+    },
+    {
+     "description": "A gentle pitch wobble used mainly in jazz for an expressive, vocal sound.",
+     "name": "Vibrato (jazz)"
+    }
+   ],
+   "use_when": "Use it for light jazz, emotional videos, or whenever a smooth, warm and easy-to-listen-to melody is needed. Its wide range also suits both tender solos and lively, playful passages.",
+   "variants": "E♭ clarinet, A clarinet, basset horn, bass clarinet and contrabass clarinet; the B♭ soprano clarinet is the most common."
+  },
+  "example_piece": "Clarinet Concerto in A major, Wolfgang Amadeus Mozart",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Benny Goodman",
+    "note": "Nghệ sĩ clarinet jazz người Mỹ, được gọi là “Vua nhạc swing”."
+   },
+   {
+    "name": "Sabine Meyer",
+    "note": "Nghệ sĩ clarinet cổ điển người Đức, một trong những soloist clarinet nổi tiếng nhất thế giới."
+   },
+   {
+    "name": "Martin Fröst",
+    "note": "Nghệ sĩ clarinet người Thụy Điển nổi tiếng với lối biểu diễn đầy kịch tính và các dự án đa phương tiện."
+   }
+  ],
+  "how_it_works_vi": "Người chơi thổi vào ống thổi, làm dăm tre đơn rung lên và khiến cột hơi trong ống dao động. Bịt các lỗ và bấm phím để thay đổi độ dài hiệu dụng của ống, từ đó đổi cao độ. Khóa quãng (register key) giúp clarinet nhảy lên cao một quãng 12 (quãng tám cộng quãng năm), tạo nên âm vực rộng bất thường của nhạc cụ này.",
+  "id": "I015",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200.",
+  "images": [
+   {
+    "caption_vi": "Clarinet giọng B♭ chụp trên nền trắng",
+    "credit": "Horst J. Meuter",
+    "is_main": true,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Instrument_-_clarinet_01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Instrument_-_clarinet_01.jpg"
+   },
+   {
+    "caption_vi": "Clarinet trong bộ sưu tập Bảo tàng Auckland",
+    "credit": "Auckland Museum Collections",
+    "is_main": false,
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clarinet_(51371523307).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Clarinet_%2851371523307%29.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên bắt đầu với dăm và ống thổi tốt, vì dăm kém khiến việc học khó hơn rất nhiều. Tập thổi nốt dài mỗi ngày để xây dựng âm sắc đều, và giữ khẩu hình thả lỏng thay vì cắn chặt dăm.",
+  "level": "co_ban",
+  "mood": [
+   "mượt mà",
+   "tình cảm",
+   "linh hoạt"
+  ],
+  "name_en": "clarinet",
+  "name_vi": "Clarinet",
+  "orchestra_position": "Hàng giữa, trung tâm, ngồi cạnh oboe và bassoon trong dàn giao hưởng. Trong nhạc jazz và dàn nhạc gió, clarinet thường giữ vai trò giai điệu chính.",
+  "range_vi": "Nốt viết thấp nhất E3 (nghe thành D3 với clarinet B♭), âm vực trải rộng hơn ba quãng tám lên tới quãng altissimo; nốt cao nhất cụ thể chưa kiểm chứng.",
+  "repertoire_vi": [
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "title": "Clarinet Concerto in A major, K. 622"
+   },
+   {
+    "composer": "Carl Maria von Weber",
+    "title": "Clarinet Concerto No. 1 in F minor, Op. 73"
+   },
+   {
+    "composer": "George Gershwin",
+    "title": "Rhapsody in Blue"
+   },
+   {
+    "composer": "Johannes Brahms",
+    "title": "Clarinet Sonata No. 2 in E-flat major, Op. 120 No. 2"
+   },
+   {
+    "composer": "Aaron Copland",
+    "title": "Clarinet Concerto"
+   }
+  ],
+  "sound": "Âm ấm, mượt và linh hoạt, từ trầm khàn đến cao sáng, có thể chơi rất tình cảm hoặc rất vui nhộn. Tiếng clarinet hòa quyện tốt với cả dàn dây lẫn các nhạc cụ hơi khác.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Clarinet",
+   "https://en.wikipedia.org/wiki/Bass_clarinet"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Trượt dài qua các quãng, nổi tiếng ở đoạn mở đầu Rhapsody in Blue của Gershwin.",
+    "name": "Glissando"
+   },
+   {
+    "description": "Đánh lưỡi nhẹ và nhanh để chơi các đoạn ngắt nốt rõ ràng, sắc nét.",
+    "name": "Staccato và kỹ thuật lưỡi"
+   },
+   {
+    "description": "Hít vào bằng mũi trong lúc vẫn thổi ra, để chơi những câu nhạc rất dài không ngắt quãng.",
+    "name": "Circular breathing (thở vòng)"
+   },
+   {
+    "description": "Rung nhẹ cao độ, dùng chủ yếu trong jazz để tạo âm sắc như giọng hát.",
+    "name": "Vibrato (jazz)"
+   }
+  ],
+  "use_when": "Dùng cho nhạc jazz nhẹ, video tình cảm, hoặc khi cần giai điệu mượt, ấm và dễ nghe. Nhờ âm vực rộng, clarinet hợp cả solo dịu dàng lẫn đoạn nhạc vui tươi, hóm hỉnh.",
+  "variants_vi": "Clarinet E♭, clarinet giọng A, basset horn, clarinet bass và clarinet contrabass; clarinet soprano giọng B♭ là phổ biến nhất."
+ },
+ {
+  "description_vi": "Oboe là nhạc cụ hơi dăm kép thuộc họ Gỗ, có ống hình nón và loa xòe, dài khoảng 65 cm, thường làm bằng gỗ grenadilla. Oboe phát triển từ cây shawm thời Phục hưng, thành hình dạng hiện đại vào thế kỷ 17 và hoàn thiện hệ thống phím trong thế kỷ 19. Đây là nhạc cụ đặc biệt trong dàn nhạc: cả dàn giao hưởng lên dây theo nốt La (A) do oboe đầu tiên thổi, vì tiếng oboe ổn định và xuyên thấu, dễ nghe thấy.",
+  "difficulty_vi": "Trung bình đến khó. Làm dăm và kiểm soát hơi thở là hai thử thách lớn nhất — ước lượng chung cần một năm trở lên tập đều mới chơi ổn định, và người chơi oboe thường phải tự học cách làm dăm của riêng mình.",
+  "en": {
+   "description": "The oboe is a double-reed woodwind instrument with a conical bore and flared bell, about 65 cm long, usually made of grenadilla wood. It developed from the Renaissance shawm, took its modern shape in the 17th century, and gained its modern key system in the 19th century. It holds a special role in the orchestra: the whole orchestra tunes to the A played by the first oboe, because the oboe's pitch is stable and its penetrating sound is easy to hear.",
+   "difficulty": "Intermediate to advanced. Making reeds and controlling the breath are the two biggest challenges — a rough general estimate is a year or more of regular practice before playing becomes steady, and oboists usually have to learn to make their own reeds.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Heinz Holliger",
+     "note": "Nghệ sĩ oboe người Thụy Sĩ, vừa là soloist hàng đầu vừa là nhà soạn nhạc đương đại."
+    },
+    {
+     "name": "Albrecht Mayer",
+     "note": "Oboe chính của Dàn nhạc giao hưởng Berlin, nổi tiếng với âm sắc ấm và lối chơi trữ tình."
+    },
+    {
+     "name": "François Leleux",
+     "note": "Nghệ sĩ oboe người Pháp, soloist quốc tế và cựu oboe chính của nhiều dàn nhạc lớn."
+    }
+   ],
+   "how_it_works": "The player blows into a double reed made of two thin pieces of cane bound together; the reeds vibrate against each other and set the air column in the conical bore in motion. Keys and finger holes change the effective length of the tube. The oboe needs high air pressure but only a small amount of air, so breath control is demanding.",
+   "learning_note": "Expect slow progress at first: reed-making and embouchure take months to settle. Practise long tones and scales daily, and buy reeds from a teacher or a specialist at the start instead of struggling with poor ones.",
+   "mood": [
+    "wistful",
+    "piercing",
+    "classical"
+   ],
+   "name": "Oboe",
+   "orchestra_position": "In the middle rows, at the centre of the orchestra between the flutes and clarinets. The first oboe gives the tuning A for the whole orchestra.",
+   "range": "B♭3 to G6 (soprano range, verified from Wikipedia).",
+   "repertoire": [
+    {
+     "composer": "Ennio Morricone",
+     "title": "Gabriel's Oboe"
+    },
+    {
+     "composer": "Wolfgang Amadeus Mozart",
+     "title": "Oboe Concerto in C major, K. 314"
+    },
+    {
+     "composer": "Alessandro Marcello",
+     "title": "Oboe Concerto in D minor"
+    },
+    {
+     "composer": "Johann Sebastian Bach",
+     "title": "Concerto for Oboe and Violin in C minor, BWV 1060"
+    },
+    {
+     "composer": "Pyotr Ilyich Tchaikovsky",
+     "title": "Swan Lake (oboe solo)"
+    }
+   ],
+   "sound": "The sound is slightly nasal, clear and penetrating, full of feeling — wistful, sad and very distinctive, hard to mistake for any other instrument. In its low register it turns warm and reedy; high up it becomes bright and piercing.",
+   "techniques": [
+    {
+     "description": "A controlled wobble produced with the diaphragm, central to the oboe's singing tone.",
+     "name": "Vibrato"
+    },
+    {
+     "description": "Fast double-tonguing for brilliant, articulated fast passages.",
+     "name": "Double-tonguing"
+    },
+    {
+     "description": "Breathing in through the nose while still playing, for long unbroken phrases.",
+     "name": "Circular breathing"
+    },
+    {
+     "description": "Playing several notes at once, used in contemporary music.",
+     "name": "Multiphonics"
+    }
+   ],
+   "use_when": "Use it for gently sad, nostalgic or film-music scenes, or whenever a distinctive, aching solo voice is needed. The oboe suits pastoral scenes, memories and quiet heartbreak better than almost any other wind instrument.",
+   "variants": "Oboe d'amore (alto oboe in A), English horn (cor anglais, alto oboe in F) and bass oboe; the standard soprano oboe in C is the most common."
+  },
+  "example_piece": "Gabriel's Oboe, Ennio Morricone",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Heinz Holliger",
+    "note": "Nghệ sĩ oboe người Thụy Sĩ, vừa là soloist hàng đầu vừa là nhà soạn nhạc đương đại."
+   },
+   {
+    "name": "Albrecht Mayer",
+    "note": "Oboe chính của Dàn nhạc giao hưởng Berlin, nổi tiếng với âm sắc ấm và lối chơi trữ tình."
+   },
+   {
+    "name": "François Leleux",
+    "note": "Nghệ sĩ oboe người Pháp, soloist quốc tế và cựu oboe chính của nhiều dàn nhạc lớn."
+   }
+  ],
+  "how_it_works_vi": "Người chơi thổi vào dăm kép — hai lá tre mỏng buộc với nhau; hai lá dăm rung vào nhau và làm cột hơi trong ống hình nón dao động. Các phím và lỗ bấm thay đổi độ dài hiệu dụng của ống để đổi cao độ. Oboe cần áp lực hơi cao nhưng lượng hơi ít, nên kiểm soát hơi thở là kỹ năng khó nhất của nhạc cụ này.",
+  "id": "I016",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200.",
+  "images": [
+   {
+    "caption_vi": "Oboe hiện đại",
+    "credit": "Hustvedt (Wikimedia Commons)",
+    "is_main": true,
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oboe_modern.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Oboe_modern.jpg"
+   },
+   {
+    "caption_vi": "Oboe mẫu 155 của hãng Mönnig, do nghệ sĩ Albrecht Mayer sử dụng",
+    "credit": "Gebrüder Mönnig, Markneukirchen",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%B6nnig,_Oboe_Modell_155_Albrecht_Mayer.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/M%C3%B6nnig%2C_Oboe_Modell_155_Albrecht_Mayer.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên chuẩn bị tinh thần tiến bộ chậm lúc đầu: làm dăm và khẩu hình cần vài tháng mới ổn định. Tập nốt dài và thang âm mỗi ngày, và lúc mới học nên mua dăm từ thầy hoặc thợ chuyên làm dăm thay vì vật lộn với dăm kém.",
+  "level": "trung_cap",
+  "mood": [
+   "man mác",
+   "xuyên thấu",
+   "cổ điển"
+  ],
+  "name_en": "oboe",
+  "name_vi": "Oboe",
+  "orchestra_position": "Hàng giữa, trung tâm dàn nhạc, ngồi giữa flute và clarinet, là nhạc cụ lên dây chuẩn cho cả dàn. Oboe đầu tiên thổi nốt La để toàn bộ dàn nhạc lên dây theo.",
+  "range_vi": "Từ B♭3 đến G6 (âm vực soprano, đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "Ennio Morricone",
+    "title": "Gabriel's Oboe"
+   },
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "title": "Oboe Concerto in C major, K. 314"
+   },
+   {
+    "composer": "Alessandro Marcello",
+    "title": "Oboe Concerto in D minor"
+   },
+   {
+    "composer": "Johann Sebastian Bach",
+    "title": "Concerto for Oboe and Violin in C minor, BWV 1060"
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "title": "Swan Lake (oboe solo)"
+   }
+  ],
+  "sound": "Âm hơi nasal, trong và xuyên, giàu cảm xúc, nghe buồn man mác và rất đặc trưng, khó lẫn với nhạc cụ khác. Ở quãng trầm tiếng oboe ấm và đầy chất tre, lên cao thì sáng và xuyên thấu.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Oboe",
+   "https://en.wikipedia.org/wiki/Cor_anglais"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Rung nhẹ tạo bằng cơ hoành, là linh hồn của tiếng oboe hát.",
+    "name": "Vibrato"
+   },
+   {
+    "description": "Đánh lưỡi kép nhanh để chơi các đoạn nhanh sắc nét, rực rỡ.",
+    "name": "Double-tonguing (lưỡi kép)"
+   },
+   {
+    "description": "Hít vào bằng mũi trong lúc vẫn thổi, để chơi câu nhạc dài không ngắt.",
+    "name": "Circular breathing (thở vòng)"
+   },
+   {
+    "description": "Chơi nhiều nốt cùng lúc, dùng trong nhạc đương đại.",
+    "name": "Multiphonics (đa âm)"
+   }
+  ],
+  "use_when": "Dùng cho cảnh buồn nhẹ, hoài niệm, nhạc phim, hoặc khi cần một giọng solo da diết, khác biệt. Oboe hợp với cảnh đồng quê, ký ức và nỗi buồn lặng lẽ hơn hầu hết nhạc cụ hơi khác.",
+  "variants_vi": "Oboe d'amore (oboe alto giọng A), English horn (cor anglais, oboe alto giọng F) và bass oboe; oboe soprano giọng C là phổ biến nhất."
+ },
+ {
+  "description_vi": "Bassoon là nhạc cụ hơi dăm kép thuộc họ Gỗ, chơi ở quãng tenor và bass, gồm sáu đoạn ghép lại, thường làm bằng gỗ phong. Ống của bassoon dài khoảng 2,6 mét nhưng được gấp khúc lại nên đàn chỉ cao chừng 1,35 mét. Bassoon phát triển từ cây dulcian (hay curtal) thế kỷ 16, thành hình hiện đại vào thế kỷ 19 với hai hệ thống chính: hệ Heckel của Đức và hệ Buffet của Pháp, khác nhau ở thế bấm và âm sắc. Đây là nhạc cụ không chuyển giọng, nhạc viết bằng khóa bass, khóa tenor và đôi khi khóa treble.",
+  "difficulty_vi": "Trung bình đến khó. Thế bấm phức tạp, dăm lớn khó kiểm soát và đàn nặng, cồng kềnh — ước lượng chung cần một năm trở lên tập đều mới chơi ổn định, và người chơi thường ngồi với dây đeo ghế để đỡ đàn.",
+  "en": {
+   "description": "The bassoon is a double-reed woodwind instrument playing in the tenor and bass ranges, made of six joints, usually of maple wood. Its tube is about 2.6 metres long but folded back on itself, so the instrument stands only about 1.35 metres tall. It developed from the 16th-century dulcian (or curtal) and took its modern form in the 19th century, with two main systems: the German Heckel system and the French Buffet system, which differ in fingering and tone colour. It is a non-transposing instrument, written in the bass, tenor and sometimes treble clefs.",
+   "difficulty": "Intermediate to advanced. The fingering is complex, the large reed is hard to control and the instrument is heavy and bulky — a rough general estimate is a year or more of regular practice before playing becomes steady, and players usually sit with a seat strap to support it.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Klaus Thunemann",
+     "note": "Nghệ sĩ bassoon người Đức, được xem là một trong những bassoonist có ảnh hưởng nhất thế kỷ 20."
+    },
+    {
+     "name": "Sergio Azzolini",
+     "note": "Nghệ sĩ bassoon người Ý nổi tiếng với các bản thu nhạc Baroque và lối chơi đầy biểu cảm."
+    },
+    {
+     "name": "Dag Jensen",
+     "note": "Bassoon chính của Dàn nhạc giao hưởng Berlin, thầy dạy của nhiều thế hệ bassoonist."
+    }
+   ],
+   "how_it_works": "Sound is produced by rolling both lips over the double reed and blowing with direct air pressure, making the reed vibrate. The air travels through a curved metal tube called the bocal (or crook) into the long folded wooden body. Fingering is complex compared with other winds, and the instrument is usually played sitting down with a seat strap, or standing with a harness.",
+   "learning_note": "A good reed and a comfortable seat strap matter more than an expensive instrument at the start. Practise scales slowly to learn the complex fingering, and work on breath support, since the bassoon needs a large, steady air column.",
+   "mood": [
+    "humorous",
+    "warm and deep",
+    "storytelling"
+   ],
+   "name": "Bassoon",
+   "orchestra_position": "In the middle rows, on the right side of the orchestra beside the clarinets and near the brass. The bassoon often doubles the cellos and provides the bass line of the woodwind section.",
+   "range": "B♭1 to about G5, spanning more than three octaves (verified from Wikipedia).",
+   "repertoire": [
+    {
+     "composer": "Wolfgang Amadeus Mozart",
+     "title": "Bassoon Concerto in B-flat major, K. 191"
+    },
+    {
+     "composer": "Paul Dukas",
+     "title": "The Sorcerer's Apprentice (opening bassoon solo)"
+    },
+    {
+     "composer": "Igor Stravinsky",
+     "title": "The Rite of Spring (opening bassoon solo)"
+    },
+    {
+     "composer": "Sergei Prokofiev",
+     "title": "Peter and the Wolf (the Grandfather)"
+    },
+    {
+     "composer": "Antonio Vivaldi",
+     "title": "Bassoon Concerto in E minor, RV 484"
+    }
+   ],
+   "sound": "The sound is deep, warm and slightly husky, and can be funny and clumsy or thoughtful and brooding depending on the passage. In its high register the bassoon turns surprisingly lyrical and song-like.",
+   "techniques": [
+    {
+     "description": "Quick flicks of extra keys to help very high notes speak cleanly.",
+     "name": "Flicking"
+    },
+    {
+     "description": "Short, crisp notes produced with precise tonguing, used for comic effects.",
+     "name": "Staccato"
+    },
+    {
+     "description": "Breathing in through the nose while still playing, for long phrases.",
+     "name": "Circular breathing"
+    },
+    {
+     "description": "Playing several notes at once, used in contemporary music.",
+     "name": "Multiphonics"
+    }
+   ],
+   "use_when": "Use it for storytelling videos, cartoons, comic characters, or whenever a warm, deep voice that can still be funny is needed. It also suits thoughtful, narrative passages and fairy-tale moods.",
+   "variants": "Contrabassoon (an octave lower), tenoroon (a small bassoon for children), and the two main systems — German Heckel and French Buffet."
+  },
+  "example_piece": "The Sorcerer's Apprentice, Paul Dukas (đoạn mở đầu bassoon)",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Klaus Thunemann",
+    "note": "Nghệ sĩ bassoon người Đức, được xem là một trong những bassoonist có ảnh hưởng nhất thế kỷ 20."
+   },
+   {
+    "name": "Sergio Azzolini",
+    "note": "Nghệ sĩ bassoon người Ý nổi tiếng với các bản thu nhạc Baroque và lối chơi đầy biểu cảm."
+   },
+   {
+    "name": "Dag Jensen",
+    "note": "Bassoon chính của Dàn nhạc giao hưởng Berlin, thầy dạy của nhiều thế hệ bassoonist."
+   }
+  ],
+  "how_it_works_vi": "Âm thanh tạo ra khi người chơi cuộn cả hai môi qua dăm kép và thổi với áp lực hơi trực tiếp, làm dăm rung lên. Hơi đi qua ống kim loại cong gọi là bocal rồi vào thân gỗ dài gấp khúc. Thế bấm của bassoon khá phức tạp so với các nhạc cụ hơi khác, đàn thường được chơi khi ngồi với dây đeo ghế, hoặc khi đứng thì dùng dây đeo vai.",
+  "id": "I017",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200.",
+  "images": [
+   {
+    "caption_vi": "Bassoon chụp trên nền trắng",
+    "credit": "mark.drummer (Wikimedia Commons)",
+    "is_main": true,
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bassoon_001.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bassoon_001.jpg"
+   },
+   {
+    "caption_vi": "Bassoon của nhà chế tác Giosue Esposito, bộ sưu tập Bảo tàng Met",
+    "credit": "Giosue Esposito (nhà chế tác)",
+    "is_main": false,
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bassoon_MET_DP218094.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Bassoon_MET_DP218094.jpg"
+   }
+  ],
+  "learning_note_vi": "Lúc mới học, một cây dăm tốt và dây đeo ghế thoải mái quan trọng hơn một cây đàn đắt tiền. Tập thang âm chậm để thuộc thế bấm phức tạp, và rèn hơi thở vì bassoon cần cột hơi lớn và ổn định.",
+  "level": "trung_cap",
+  "mood": [
+   "hài hước",
+   "trầm ấm",
+   "kể chuyện"
+  ],
+  "name_en": "bassoon",
+  "name_vi": "Bassoon",
+  "orchestra_position": "Hàng giữa, bên phải dàn nhạc, ngồi cạnh clarinet và gần nhóm kèn đồng. Bassoon thường chơi cùng nhóm cello và giữ bè trầm cho bộ kèn gỗ.",
+  "range_vi": "Từ B♭1 đến khoảng G5, trải rộng hơn ba quãng tám (đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "Wolfgang Amadeus Mozart",
+    "title": "Bassoon Concerto in B-flat major, K. 191"
+   },
+   {
+    "composer": "Paul Dukas",
+    "title": "The Sorcerer's Apprentice (đoạn mở đầu bassoon)"
+   },
+   {
+    "composer": "Igor Stravinsky",
+    "title": "The Rite of Spring (đoạn mở đầu bassoon)"
+   },
+   {
+    "composer": "Sergei Prokofiev",
+    "title": "Peter and the Wolf (ông nội)"
+   },
+   {
+    "composer": "Antonio Vivaldi",
+    "title": "Bassoon Concerto in E minor, RV 484"
+   }
+  ],
+  "sound": "Âm trầm, ấm và hơi khàn, có thể hài hước, vụng về hoặc trầm tư, sâu lắng tùy đoạn nhạc. Ở quãng cao, bassoon lại trở nên trữ tình và hát được một cách đáng ngạc nhiên.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Bassoon",
+   "https://en.wikipedia.org/wiki/Contrabassoon"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Gạt nhanh các phím phụ để những nốt rất cao kêu rõ và sạch.",
+    "name": "Flicking"
+   },
+   {
+    "description": "Đánh lưỡi ngắn, sắc để tạo hiệu ứng hài hước.",
+    "name": "Staccato"
+   },
+   {
+    "description": "Hít vào bằng mũi trong lúc vẫn thổi, để chơi câu nhạc dài không ngắt.",
+    "name": "Circular breathing (thở vòng)"
+   },
+   {
+    "description": "Chơi nhiều nốt cùng lúc, dùng trong nhạc đương đại.",
+    "name": "Multiphonics (đa âm)"
+   }
+  ],
+  "use_when": "Dùng cho video kể chuyện, hoạt hình, nhân vật hài hước, hoặc khi cần giọng trầm, ấm mà vẫn vui. Bassoon cũng hợp với những đoạn trầm tư, kể chuyện và không khí cổ tích.",
+  "variants_vi": "Contrabassoon (thấp hơn một quãng tám), tenoroon (bassoon nhỏ cho trẻ em), và hai hệ thống chính — Heckel của Đức và Buffet của Pháp."
+ },
+ {
+  "description_vi": "Saxophone là nhạc cụ hơi dăm đơn thuộc họ Gỗ, dù thân đàn làm bằng đồng thau — vì cách tạo âm bằng dăm đơn chứ không phải chất liệu thân quyết định họ của nó. Saxophone do Adolphe Sax phát minh vào thập niên 1840 (được cấp bằng sáng chế năm 1846), có ống hình nón loe dần và hệ thống phím phức tạp. Họ saxophone gồm nhiều cỡ từ sopranino đến contrabass, trong đó alto giọng E♭ và tenor giọng B♭ là phổ biến nhất. Saxophone không nằm trong biên chế chuẩn của dàn giao hưởng nhưng là giọng chính của jazz, big band và dàn nhạc gió.",
+  "difficulty_vi": "Cơ bản đến trung bình. Người mới ra tiếng khá dễ và thế bấm giống nhau ở mọi loại saxophone nên đổi cỡ đàn cũng thuận tiện — ước lượng chung vài tháng tập đều có thể chơi được các giai điệu đơn giản, nhưng để kiểm soát âm sắc và hơi thở tốt cần tập lâu dài.",
+  "en": {
+   "description": "The saxophone is a single-reed woodwind instrument, even though its body is made of brass — it belongs to the woodwind family because of how its sound is produced, not the material of its body. It was invented by Adolphe Sax in the 1840s (patented in 1846), with a conical bore that widens towards the bell and a complex key system. The saxophone family ranges from sopranino to contrabass; the alto in E♭ and the tenor in B♭ are the most common. It is not part of the standard symphony orchestra, but it is the leading voice of jazz, big bands and wind ensembles.",
+   "difficulty": "Beginner to intermediate. Beginners can produce a sound fairly easily, and the fingering is the same on every size of saxophone, so switching sizes is straightforward — a rough general estimate is a few months of regular practice before simple melodies sound steady, though good tone and breath control take much longer.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Charlie Parker",
+     "note": "Nghệ sĩ saxophone alto người Mỹ, cha đẻ của bebop, một trong những nhạc sĩ jazz có ảnh hưởng nhất mọi thời."
+    },
+    {
+     "name": "John Coltrane",
+     "note": "Nghệ sĩ saxophone tenor và soprano người Mỹ, biểu tượng của jazz hiện đại với album Giant Steps và A Love Supreme."
+    },
+    {
+     "name": "Stan Getz",
+     "note": "Nghệ sĩ saxophone tenor người Mỹ, nổi tiếng với âm sắc mượt mà và bản hit The Girl from Ipanema."
+    }
+   ],
+   "how_it_works": "The player blows into the mouthpiece, making the single cane reed vibrate and setting the air column inside the conical brass body in motion. Pressing keys opens and closes holes covered by leather pads, changing the effective length of the tube and therefore the pitch. Almost all saxophones are transposing instruments.",
+   "learning_note": "Start on the alto, the most common beginner size, with a medium-strength reed. Practise long tones daily to build a warm, controlled sound, and keep the embouchure firm but relaxed — biting too hard is the most common beginner mistake.",
+   "mood": [
+    "sensual",
+    "smooth",
+    "jazzy"
+   ],
+   "name": "Saxophone",
+   "orchestra_position": "Not part of the standard symphony orchestra; used in jazz bands, big bands, wind ensembles and pop music. When it appears in orchestral works it usually sits with the woodwinds.",
+   "range": "Depends on the type: the standard written range of a modern saxophone is roughly from low B♭ to high F♯ (written), about two and a half octaves; the actual sounding pitch is lower depending on the key (alto in E♭, tenor in B♭ — tenor sounds A♭2 to E5, verified). Exact limits for other sizes were not fully verified.",
+   "repertoire": [
+    {
+     "composer": "Dave Brubeck",
+     "title": "Take Five (alto saxophone solo by Paul Desmond)"
+    },
+    {
+     "composer": "George Gershwin",
+     "title": "Rhapsody in Blue"
+    },
+    {
+     "composer": "Alexander Glazunov",
+     "title": "Concerto for Alto Saxophone in E-flat major, Op. 109"
+    },
+    {
+     "composer": "Paule Maurice",
+     "title": "Tableaux de Provence"
+    },
+    {
+     "composer": "Gerry Rafferty",
+     "title": "Baker Street"
+    }
+   ],
+   "sound": "The sound is warm, smooth and deeply expressive, from the bright alto to the husky tenor — it sounds both elegant and sensual, and it is the voice of jazz. It can whisper softly or cut through a whole big band.",
+   "techniques": [
+    {
+     "description": "A soft, breathy way of playing the low register, typical of ballads.",
+     "name": "Subtone"
+    },
+    {
+     "description": "Humming or growling while playing to create a rough, dirty edge.",
+     "name": "Growl"
+    },
+    {
+     "description": "Playing harmonics above the normal range for very high notes.",
+     "name": "Altissimo"
+    },
+    {
+     "description": "A sharp, percussive tongue attack that makes a popping sound, used in funk and contemporary playing.",
+     "name": "Slap tonguing"
+    }
+   ],
+   "use_when": "Use it for night scenes, cafés, fashion or romance, or whenever an elegant, sensual jazz feeling is needed. The saxophone also works for smooth pop solos and emotional ballads.",
+   "variants": "Sopranino, soprano, alto, tenor, baritone, bass and contrabass saxophones; alto and tenor are the most commonly played."
+  },
+  "example_piece": "Take Five, Dave Brubeck (saxophone alto của Paul Desmond)",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Charlie Parker",
+    "note": "Nghệ sĩ saxophone alto người Mỹ, cha đẻ của bebop, một trong những nhạc sĩ jazz có ảnh hưởng nhất mọi thời."
+   },
+   {
+    "name": "John Coltrane",
+    "note": "Nghệ sĩ saxophone tenor và soprano người Mỹ, biểu tượng của jazz hiện đại với album Giant Steps và A Love Supreme."
+   },
+   {
+    "name": "Stan Getz",
+    "note": "Nghệ sĩ saxophone tenor người Mỹ, nổi tiếng với âm sắc mượt mà và bản hit The Girl from Ipanema."
+   }
+  ],
+  "how_it_works_vi": "Người chơi thổi vào ống thổi, làm dăm tre đơn rung lên và khiến cột hơi trong thân đồng hình nón dao động. Bấm phím để đóng mở các lỗ có đệm da, thay đổi độ dài hiệu dụng của ống và từ đó đổi cao độ. Hầu hết saxophone đều là nhạc cụ chuyển giọng (transposing).",
+  "id": "I018",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là saxophone alto — loại phổ biến nhất đại diện cho mục saxophone chung.",
+  "images": [
+   {
+    "caption_vi": "Saxophone alto Yamaha YAS-25",
+    "credit": "TR001 (Wikimedia Commons)",
+    "is_main": true,
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yamaha_YAS-25_Alto_Saxophone_20080502.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Yamaha_YAS-25_Alto_Saxophone_20080502.jpg"
+   },
+   {
+    "caption_vi": "Bốn loại saxophone của hãng Amati trên nền trắng",
+    "credit": "Amati Kraslice",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:4_Saxophone_Amati_white_background.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/4_Saxophone_Amati_white_background.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên bắt đầu với saxophone alto — cỡ phổ biến nhất cho người mới — và dăm độ cứng trung bình. Tập thổi nốt dài mỗi ngày để xây dựng âm sắc ấm và ổn định, giữ khẩu hình chắc nhưng thả lỏng vì cắn dăm quá chặt là lỗi phổ biến nhất của người mới.",
+  "level": "co_ban",
+  "mood": [
+   "gợi cảm",
+   "mượt mà",
+   "jazz"
+  ],
+  "name_en": "saxophone",
+  "name_vi": "Saxophone",
+  "orchestra_position": "Không thuộc biên chế chuẩn của dàn giao hưởng, dùng trong ban nhạc jazz, big band, dàn nhạc gió và nhạc pop. Khi xuất hiện trong tác phẩm giao hưởng, saxophone thường ngồi cùng bộ kèn gỗ.",
+  "range_vi": "Tùy loại: âm vực viết chuẩn của saxophone hiện đại khoảng từ B♭ thấp tới F♯ cao (nốt viết), chừng hai quãng tám rưỡi; âm thực nghe thấp hơn tùy tông (alto E♭, tenor B♭ — tenor thực nghe A♭2–E5 đã kiểm chứng). Giới hạn chi tiết từng loại khác chưa kiểm chứng đầy đủ.",
+  "repertoire_vi": [
+   {
+    "composer": "Dave Brubeck",
+    "title": "Take Five (saxophone alto của Paul Desmond)"
+   },
+   {
+    "composer": "George Gershwin",
+    "title": "Rhapsody in Blue"
+   },
+   {
+    "composer": "Alexander Glazunov",
+    "title": "Concerto for Alto Saxophone in E-flat major, Op. 109"
+   },
+   {
+    "composer": "Paule Maurice",
+    "title": "Tableaux de Provence"
+   },
+   {
+    "composer": "Gerry Rafferty",
+    "title": "Baker Street"
+   }
+  ],
+  "sound": "Âm ấm, mượt và rất tình, từ alto sáng đến tenor khàn, nghe vừa sang vừa gợi cảm, là giọng của nhạc jazz. Saxophone có thể thủ thỉ rất nhỏ hoặc xuyên qua cả một big band.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Saxophone",
+   "https://en.wikipedia.org/wiki/Tenor_saxophone"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Cách thổi trầm, nhẹ đầy hơi ở quãng thấp, đặc trưng của nhạc ballad.",
+    "name": "Subtone"
+   },
+   {
+    "description": "Vừa thổi vừa gầm nhẹ trong cổ họng để tạo âm sắc khàn, gai góc.",
+    "name": "Growl"
+   },
+   {
+    "description": "Chơi các hài âm trên quãng thường để lên những nốt rất cao.",
+    "name": "Altissimo"
+   },
+   {
+    "description": "Đánh lưỡi mạnh tạo tiếng bật sắc, dùng trong funk và nhạc đương đại.",
+    "name": "Slap tonguing"
+   }
+  ],
+  "use_when": "Dùng cho video đêm, quán cà phê, thời trang, hoặc khi cần cảm giác sang, gợi cảm kiểu jazz. Saxophone cũng hợp với solo pop mượt mà và ballad đầy cảm xúc.",
+  "variants_vi": "Sopranino, soprano, alto, tenor, baritone, bass và contrabass; alto và tenor là hai loại được chơi nhiều nhất."
+ },
+ {
+  "description_vi": "Sáo recorder là họ nhạc cụ hơi thuộc nhóm sáo ống thổi (duct flute), nổi bật nhất trong truyền thống cổ điển phương Tây. Recorder phân biệt với các sáo ống khác nhờ lỗ cái cho ngón cái tay trên và bảy lỗ cho các ngón còn lại. Recorder thịnh hành trong nhạc thời Trung cổ, Phục hưng và Baroque, rồi suy tàn vào cuối thế kỷ 18 khi sáo ngang lên ngôi, và được hồi sinh trong thế kỷ 20 nhờ phong trào nhạc cổ, gắn với tên tuổi Arnold Dolmetsch. Các cỡ thường dùng nay là soprano, alto, tenor và bass, thường làm bằng gỗ hoặc nhựa.",
+  "difficulty_vi": "Cơ bản — dễ nhất trong họ sáo để ra tiếng. Người mới có thể chơi được giai điệu đơn giản sau vài buổi tập — ước lượng chung vài tuần tập đều là chơi được các bài thiếu nhi và dân ca đơn giản; chơi hay ở trình độ cao vẫn đòi hỏi kỹ thuật hơi thở và ngón tay tinh tế.",
+  "en": {
+   "description": "The recorder is a family of woodwind instruments in the duct-flute family, the most prominent duct flute in the Western classical tradition. It is distinguished from other duct flutes by a thumb-hole for the upper hand and seven holes for the other fingers. Recorders flourished in medieval, Renaissance and Baroque music, declined in the late 18th century as the transverse flute took over, and were revived in the 20th century through the early-music movement associated with Arnold Dolmetsch. The sizes most used today are soprano, alto, tenor and bass, usually made of wood or plastic.",
+   "difficulty": "Beginner — the easiest flute to get a sound from. New players can play a simple melody after a few practice sessions — a rough general estimate is a few weeks of regular practice before children's songs and simple folk tunes sound steady; playing well at a high level still demands refined breath and finger technique.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Frans Brüggen",
+     "note": "Nghệ sĩ recorder người Hà Lan, người tiên phong đưa recorder trở lại sân khấu hòa nhạc trong thế kỷ 20."
+    },
+    {
+     "name": "Michala Petri",
+     "note": "Nghệ sĩ recorder người Đan Mạch, soloist quốc tế với hơn 100 album thu âm."
+    },
+    {
+     "name": "Dan Laurin",
+     "note": "Nghệ sĩ recorder người Thụy Điển nổi tiếng với các bản thu Vivaldi và nhạc đương đại."
+    }
+   ],
+   "how_it_works": "The player blows into the beak-shaped mouthpiece; the air stream is channelled through a narrow duct and strikes a sharp edge called the labium, which makes the air column inside the tube vibrate. Covering the seven finger holes and the thumb-hole changes the effective length of the tube and therefore the pitch. Unlike the transverse flute, the recorder needs no special embouchure to produce a sound.",
+   "learning_note": "Blow gently — most beginners blow too hard and the recorder squeaks. Practise covering the holes fully with relaxed fingers, and start with a soprano or alto recorder, which are the most common sizes.",
+   "mood": [
+    "bright and pure",
+    "simple",
+    "childlike"
+   ],
+   "name": "Recorder",
+   "orchestra_position": "Not part of the modern symphony orchestra; used in Baroque music, early-music ensembles, children's music and folk music.",
+   "range": "Depends on the size: soprano lowest note C5, alto F4, tenor C4, bass F3 (verified from Wikipedia); each size covers about two octaves or more.",
+   "repertoire": [
+    {
+     "composer": "Johann Sebastian Bach",
+     "title": "Brandenburg Concerto No. 4 in G major, BWV 1049"
+    },
+    {
+     "composer": "Antonio Vivaldi",
+     "title": "Recorder Concerto in C major, RV 443"
+    },
+    {
+     "composer": "George Frideric Handel",
+     "title": "Recorder Sonata in C major, HWV 365"
+    },
+    {
+     "composer": "Jacob van Eyck",
+     "title": "Der Fluyten Lust-hof"
+    },
+    {
+     "composer": "Traditional",
+     "title": "Greensleeves"
+    }
+   ],
+   "sound": "The sound is clear, light and breathy, high and simple — pure like a child's voice, easy to play and easy to listen to. In the low register it turns warm and mellow.",
+   "techniques": [
+    {
+     "description": "Articulating notes with the tongue (tu, du) for clear, separated notes.",
+     "name": "Tonguing"
+    },
+    {
+     "description": "A gentle vibrato made by wobbling a finger over a hole instead of with the breath.",
+     "name": "Finger vibrato"
+    },
+    {
+     "description": "Fast trills and ornaments, central to Baroque recorder style.",
+     "name": "Trills and ornamentation"
+    },
+    {
+     "description": "Two tongue strokes per note for fast passages.",
+     "name": "Double-tonguing"
+    }
+   ],
+   "use_when": "Use it for children's videos, education, gentle content, or whenever a simple, pure flute sound is needed. It also suits Renaissance and Baroque moods and pastoral scenes.",
+   "variants": "Sopranino, soprano (descant), alto (treble), tenor, bass, great bass and contrabass recorders."
+  },
+  "example_piece": "Brandenburg Concerto No. 4, Johann Sebastian Bach",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Frans Brüggen",
+    "note": "Nghệ sĩ recorder người Hà Lan, người tiên phong đưa recorder trở lại sân khấu hòa nhạc trong thế kỷ 20."
+   },
+   {
+    "name": "Michala Petri",
+    "note": "Nghệ sĩ recorder người Đan Mạch, soloist quốc tế với hơn 100 album thu âm."
+   },
+   {
+    "name": "Dan Laurin",
+    "note": "Nghệ sĩ recorder người Thụy Điển nổi tiếng với các bản thu Vivaldi và nhạc đương đại."
+   }
+  ],
+  "how_it_works_vi": "Người chơi thổi vào đầu ống hình mỏ chim; luồng hơi đi qua một rãnh hẹp và đập vào cạnh sắc gọi là labium, làm cột hơi trong ống dao động. Bịt bảy lỗ ngón tay và lỗ ngón cái để thay đổi độ dài hiệu dụng của ống, từ đó đổi cao độ. Khác với sáo ngang, recorder không cần khẩu hình đặc biệt mới ra được tiếng.",
+  "id": "I019",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là recorder alto Yamaha.",
+  "images": [
+   {
+    "caption_vi": "Sáo recorder alto Yamaha YRA-901",
+    "credit": "Yamaha Corporation",
+    "is_main": true,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yamaha_Recorder_YRA-901.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Yamaha_Recorder_YRA-901.jpg"
+   },
+   {
+    "caption_vi": "Recorder alto với bản nhạc",
+    "credit": "Shieladixon (Wikimedia Commons)",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Recorder_Alto_Treble_with_music.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Recorder_Alto_Treble_with_music.jpg"
+   }
+  ],
+  "learning_note_vi": "Thổi nhẹ thôi — người mới thường thổi quá mạnh khiến sáo kêu chói. Tập bịt kín lỗ bằng ngón tay thả lỏng, và bắt đầu với recorder soprano hoặc alto, hai cỡ phổ biến nhất.",
+  "level": "co_ban",
+  "mood": [
+   "trong sáng",
+   "giản dị",
+   "tuổi thơ"
+  ],
+  "name_en": "recorder",
+  "name_vi": "Sáo recorder",
+  "orchestra_position": "Không thuộc dàn giao hưởng hiện đại, dùng trong nhạc cổ điển thời Baroque, nhạc thiếu nhi và nhạc dân gian. Recorder thường chơi theo nhóm consort gồm nhiều cỡ khác nhau.",
+  "range_vi": "Tùy cỡ: soprano nốt thấp nhất C5, alto F4, tenor C4, bass F3 (đã kiểm chứng qua Wikipedia); mỗi cỡ chơi được khoảng hai quãng tám trở lên.",
+  "repertoire_vi": [
+   {
+    "composer": "Johann Sebastian Bach",
+    "title": "Brandenburg Concerto No. 4 in G major, BWV 1049"
+   },
+   {
+    "composer": "Antonio Vivaldi",
+    "title": "Recorder Concerto in C major, RV 443"
+   },
+   {
+    "composer": "George Frideric Handel",
+    "title": "Recorder Sonata in C major, HWV 365"
+   },
+   {
+    "composer": "Jacob van Eyck",
+    "title": "Der Fluyten Lust-hof"
+   },
+   {
+    "composer": "Traditional",
+    "title": "Greensleeves"
+   }
+  ],
+  "sound": "Âm trong, nhẹ và hơi thở, cao và đơn giản, nghe trong sáng như tiếng trẻ con, dễ chơi và dễ nghe. Ở quãng trầm, tiếng recorder trở nên ấm và dịu.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Recorder_(musical_instrument)",
+   "https://en.wikipedia.org/wiki/Western_concert_flute"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Ngắt nốt bằng lưỡi (tu, du) để các nốt rõ ràng, tách bạch.",
+    "name": "Tonguing (đánh lưỡi)"
+   },
+   {
+    "description": "Rung nhẹ tạo bằng cách lắc ngón tay trên lỗ thay vì bằng hơi thở.",
+    "name": "Finger vibrato"
+   },
+   {
+    "description": "Láy nhanh và trang trí, đặc trưng của phong cách Baroque.",
+    "name": "Trills và ornamentation"
+   },
+   {
+    "description": "Hai nhịp lưỡi trên một nốt để chơi đoạn nhanh.",
+    "name": "Double-tonguing (lưỡi kép)"
+   }
+  ],
+  "use_when": "Dùng cho video thiếu nhi, giáo dục, nội dung nhẹ nhàng, hoặc khi cần âm sáo đơn giản, trong trẻo. Recorder cũng hợp với không khí Phục hưng, Baroque và cảnh đồng quê.",
+  "variants_vi": "Sopranino, soprano (descant), alto (treble), tenor, bass, great bass và contrabass."
+ },
+ {
+  "description_vi": "Piccolo là phiên bản nhỏ nhất của họ sáo ngang phương Tây, đôi khi được gọi là “sáo baby”, với âm thanh cao hơn sáo flute thường đúng một quãng tám. Sáo ngang cỡ octave đã xuất hiện từ thời Trung cổ, piccolo bắt đầu được dùng trong nhạc nghệ thuật qua các tác phẩm của Jean-Philippe Rameau nửa đầu thế kỷ 18 và có vị trí ổn định trong dàn nhạc từ đầu thế kỷ 19; đến cuối thế kỷ 19 piccolo được chế tạo với cơ chế Boehm như sáo hiện đại. Piccolo ngày nay làm từ gỗ grenadilla, kim loại hoặc nhựa, dài chỉ khoảng 32 cm.",
+  "difficulty_vi": "Trung bình đến khó. Thế bấm giống sáo flute nhưng khẩu hình phải chính xác hơn nhiều và âm cao rất dễ chói, lệch cao độ — người mới thường học sáo flute trước rồi mới chuyển sang piccolo; ước lượng chung cần nền tảng sáo vững vài năm mới chơi piccolo ổn.",
+  "en": {
+   "description": "The piccolo is the smallest member of the Western concert flute family, sometimes called the “baby flute”, sounding exactly one octave higher than the standard flute. Octave transverse flutes existed since the Middle Ages; the piccolo entered art music in the works of Jean-Philippe Rameau in the first half of the 18th century and gained a stable place in the orchestra in the early 19th century, adopting the Boehm mechanism in the late 19th century like the modern flute. Today's piccolos are made of grenadilla wood, metal or plastic and are only about 32 cm long.",
+   "difficulty": "Intermediate to advanced. The fingering is the same as the flute, but the embouchure must be far more precise and the high notes easily turn shrill or out of tune — players usually learn the flute first and then move to the piccolo; a rough general estimate is a few years of solid flute foundation before the piccolo sounds steady.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Peter Verhoyen",
+     "note": "Nghệ sĩ piccolo người Bỉ, người đặt hàng và công diễn lần đầu rất nhiều tác phẩm mới cho piccolo."
+    },
+    {
+     "name": "Jean-Louis Beaumadier",
+     "note": "Nghệ sĩ piccolo người Pháp, cựu piccolo chính của Dàn nhạc giao hưởng quốc gia Pháp."
+    },
+    {
+     "name": "Nicola Mazzanti",
+     "note": "Nghệ sĩ piccolo người Ý, soloist và tác giả sách dạy piccolo được dùng rộng rãi."
+    }
+   ],
+   "how_it_works": "The piccolo works exactly like the transverse flute: the player blows across the embouchure hole and presses keys to change the effective length of the tube. Because it is about half the size of a flute, the same fingering produces notes one octave higher, so its music is written an octave lower than it sounds.",
+   "learning_note": "Learn the flute first — the piccolo magnifies every embouchure mistake. Practise quietly in the low and middle registers before pushing into the very high notes, and use ear protection when practising at full volume.",
+   "mood": [
+    "brilliant",
+    "shrill and clear",
+    "lively"
+   ],
+   "name": "Piccolo",
+   "orchestra_position": "In the middle rows, sitting with the flute section at the centre of the orchestra. It is the highest instrument in the symphony orchestra and usually doubles the flutes or violins an octave higher.",
+   "range": "Written D5 to C8 (sounding D6 to C9); some piccolos have a low C5 key (verified from Wikipedia).",
+   "repertoire": [
+    {
+     "composer": "John Philip Sousa",
+     "title": "Stars and Stripes Forever (piccolo solo in the trio)"
+    },
+    {
+     "composer": "Lowell Liebermann",
+     "title": "Piccolo Concerto, Op. 50"
+    },
+    {
+     "composer": "Amanda Harberg",
+     "title": "Piccolo Concerto"
+    },
+    {
+     "composer": "Gioachino Rossini",
+     "title": "Semiramide Overture"
+    },
+    {
+     "composer": "Pyotr Ilyich Tchaikovsky",
+     "title": "Symphony No. 4 in F minor (piccolo solo)"
+    }
+   ],
+   "sound": "The sound is very high, bright and piercing, cutting through the whole orchestra like a whistle — used to add sparkle and brilliance. Played softly it can be sweet and bird-like; played loudly it becomes brilliant and almost shrill.",
+   "techniques": [
+    {
+     "description": "The same fast double and triple tonguing as the flute, demanding even more precision at this pitch.",
+     "name": "Double and triple tonguing"
+    },
+    {
+     "description": "Rolling the tongue for a trembling effect, used sparingly because it is very prominent at this pitch.",
+     "name": "Flutter-tonguing"
+    },
+    {
+     "description": "Careful breath and embouchure control to keep very high notes in tune.",
+     "name": "High-register intonation"
+    },
+    {
+     "description": "A special mechanism on some piccolos that helps the high E speak cleanly.",
+     "name": "Split-E mechanism"
+    }
+   ],
+   "use_when": "Use it for climaxes, marches, festivals, or whenever a soaring high voice is needed above the orchestra. It also works for bird calls, sparkling highlights and military-band brilliance.",
+   "variants": "Piccolo in C is the standard; the D♭ piccolo is historical (Sousa wrote for it). The fife is a related instrument but is distinct — one-piece, with a smaller cylindrical bore and a more strident sound."
+  },
+  "example_piece": "Stars and Stripes Forever, John Philip Sousa",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Peter Verhoyen",
+    "note": "Nghệ sĩ piccolo người Bỉ, người đặt hàng và công diễn lần đầu rất nhiều tác phẩm mới cho piccolo."
+   },
+   {
+    "name": "Jean-Louis Beaumadier",
+    "note": "Nghệ sĩ piccolo người Pháp, cựu piccolo chính của Dàn nhạc giao hưởng quốc gia Pháp."
+   },
+   {
+    "name": "Nicola Mazzanti",
+    "note": "Nghệ sĩ piccolo người Ý, soloist và tác giả sách dạy piccolo được dùng rộng rãi."
+   }
+  ],
+  "how_it_works_vi": "Piccolo hoạt động giống hệt sáo flute ngang: người chơi thổi qua lỗ thổi và bấm phím để đổi độ dài hiệu dụng của ống. Vì piccolo chỉ bằng khoảng một nửa sáo flute nên cùng một thế bấm cho ra nốt cao hơn đúng một quãng tám, do đó nhạc piccolo được viết thấp hơn một quãng tám so với âm thực nghe.",
+  "id": "I020",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200.",
+  "images": [
+   {
+    "caption_vi": "Piccolo trên nền đỏ",
+    "credit": "Greatkate3303 (Wikimedia Commons)",
+    "is_main": true,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Piccolo_on_red_backdrop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Piccolo_on_red_backdrop.jpg"
+   },
+   {
+    "caption_vi": "Piccolo Yamaha YPC-81",
+    "credit": "Yamaha Corporation",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yamaha_Piccolo_YPC-81.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Yamaha_Piccolo_YPC-81.png"
+   }
+  ],
+  "learning_note_vi": "Nên học sáo flute trước — piccolo phóng đại mọi lỗi khẩu hình. Tập nhỏ tiếng ở quãng trầm và trung trước khi đẩy lên các nốt rất cao, và nên đeo bảo vệ tai khi tập hết cỡ.",
+  "level": "trung_cap",
+  "mood": [
+   "chói sáng",
+   "lanh lảnh",
+   "rộn ràng"
+  ],
+  "name_en": "piccolo",
+  "name_vi": "Piccolo",
+  "orchestra_position": "Hàng giữa, ngồi cùng nhóm flute, ở trung tâm dàn nhạc, là nhạc cụ cao nhất trong dàn giao hưởng. Piccolo thường chơi cùng flute hoặc violin cao hơn một quãng tám.",
+  "range_vi": "Nốt viết D5–C8 (nghe thành D6–C9); một số piccolo có phím đô thấp C5 (đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "John Philip Sousa",
+    "title": "Stars and Stripes Forever (solo piccolo ở đoạn trio)"
+   },
+   {
+    "composer": "Lowell Liebermann",
+    "title": "Piccolo Concerto, Op. 50"
+   },
+   {
+    "composer": "Amanda Harberg",
+    "title": "Piccolo Concerto"
+   },
+   {
+    "composer": "Gioachino Rossini",
+    "title": "Semiramide Overture"
+   },
+   {
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "title": "Symphony No. 4 in F minor (solo piccolo)"
+   }
+  ],
+  "sound": "Âm rất cao, sắc và chói, xuyên qua cả dàn nhạc, nghe lanh lảnh như tiếng huýt sáo, dùng để tạo điểm nhấn chói sáng. Thổi nhỏ, piccolo nghe ngọt và như tiếng chim; thổi lớn thì rực rỡ và gần như chói tai.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Piccolo",
+   "https://en.wikipedia.org/wiki/Western_concert_flute"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Lưỡi kép, lưỡi ba giống sáo flute nhưng đòi hỏi chính xác hơn nhiều ở cao độ này.",
+    "name": "Double/triple tonguing (lưỡi kép, lưỡi ba)"
+   },
+   {
+    "description": "Rung lưỡi tạo hiệu ứng rung rền, dùng tiết chế vì rất nổi bật ở cao độ này.",
+    "name": "Flutter-tonguing"
+   },
+   {
+    "description": "Kiểm soát hơi thở và khẩu hình cẩn thận để các nốt rất cao không bị lệch cao độ.",
+    "name": "Ngữ điệu quãng cao (high-register intonation)"
+   },
+   {
+    "description": "Cơ chế đặc biệt trên một số piccolo giúp nốt Mi cao kêu rõ và sạch.",
+    "name": "Split-E mechanism"
+   }
+  ],
+  "use_when": "Dùng cho đoạn cao trào, diễu hành, lễ hội, hoặc khi cần một tiếng cao vút nổi bật trên nền nhạc. Piccolo cũng hợp với tiếng chim hót, điểm nhấn lấp lánh và khí thế quân nhạc.",
+  "variants_vi": "Piccolo giọng C là chuẩn; piccolo giọng D♭ là loại lịch sử (Sousa từng viết cho loại này). Fife là nhạc cụ họ hàng nhưng khác biệt — một đoạn liền, ống trụ nhỏ hơn và tiếng gắt hơn."
+ },
+ {
+  "description_vi": "English horn, còn gọi là cor anglais, là nhạc cụ hơi dăm kép thuộc họ oboe, dài gấp rưỡi oboe nên thực chất là oboe alto giọng F. English horn KHÔNG phải kèn đồng và không liên quan gì đến horn — tên gọi bắt nguồn từ tiếng Pháp, có giả thuyết cho rằng từ “cor anglé” (kèn gấp khúc) bị đọc chệch thành “cor anglais”. Đặc điểm nhận dạng rõ nhất là loa hình quả lê (bulbous bell) và ống cong ở đầu. English horn phát triển từ oboe da caccia trong thế kỷ 18 và trở thành giọng solo buồn nổi tiếng của dàn nhạc lãng mạn.",
+  "difficulty_vi": "Nâng cao. Khó hơn oboe vì dăm lớn hơn, cần nhiều hơi hơn và kiểm soát cao độ khó hơn — người chơi thường học oboe trước nhiều năm rồi mới chuyển sang; ước lượng chung cần nền tảng oboe vững mới chơi English horn ổn định.",
+  "en": {
+   "description": "The English horn, also called the cor anglais, is a double-reed woodwind instrument in the oboe family, about one and a half times the length of an oboe — essentially an alto oboe in F. It is NOT a brass horn and has nothing to do with the horn family; its name comes from French, with one theory that “cor anglé” (angled horn) was misread as “cor anglais”. Its most recognisable features are the pear-shaped (bulbous) bell and the curved bocal. It developed from the oboe da caccia in the 18th century and became the famous sad solo voice of the Romantic orchestra.",
+   "difficulty": "Advanced. Harder than the oboe because the reed is larger, it needs more air and pitch control is more difficult — players usually study the oboe for years first; a rough general estimate is that a solid oboe foundation is needed before the English horn sounds steady.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Thomas Stacy",
+     "note": "Nghệ sĩ English horn người Mỹ, English horn chính của Dàn nhạc giao hưởng New York trong nhiều thập kỷ."
+    },
+    {
+     "name": "Carolyn Hove",
+     "note": "Nghệ sĩ English horn người Mỹ, English horn chính của Dàn nhạc giao hưởng Los Angeles."
+    },
+    {
+     "name": "Stefan Schilli",
+     "note": "Nghệ sĩ oboe và English horn người Đức, oboe chính của Dàn nhạc giao hưởng Bavarian Radio."
+    }
+   ],
+   "how_it_works": "It works like the oboe: a double reed vibrates and sets the air column in the long conical body in motion, with the sound leaving through the pear-shaped bell. It is a transposing instrument in F, sounding a perfect fifth lower than written, so its music is written a fifth higher than it sounds.",
+   "learning_note": "Learn the oboe first and get comfortable making and adjusting oboe reeds, since English horn reeds are larger versions of the same craft. Focus on breath support and a relaxed embouchure — forcing the sound makes the pitch go sharp.",
+   "mood": [
+    "nostalgic",
+    "wistful and sad",
+    "dreamy"
+   ],
+   "name": "English Horn",
+   "orchestra_position": "In the middle rows, sitting with the oboe section at the centre of the orchestra. It usually appears only when a work calls for it, often for a single famous solo.",
+   "range": "Sounding E3 to C6; some versions have a low B♭ key extending the range down to sounding E♭3 (verified from Wikipedia).",
+   "repertoire": [
+    {
+     "composer": "Antonín Dvořák",
+     "title": "Symphony No. 9 “From the New World”, II. Largo"
+    },
+    {
+     "composer": "Jean Sibelius",
+     "title": "The Swan of Tuonela (Lemminkäinen Suite)"
+    },
+    {
+     "composer": "Richard Wagner",
+     "title": "Tristan und Isolde, Act 3 (shepherd's tune)"
+    },
+    {
+     "composer": "Hector Berlioz",
+     "title": "Symphonie fantastique, III. Scène aux champs"
+    },
+    {
+     "composer": "Hector Berlioz",
+     "title": "Roman Carnival Overture"
+    }
+   ],
+   "sound": "The sound is lower than the oboe, warm, sad and deeply poetic, like a song heard from far away, evoking strong nostalgia. Its pear-shaped bell gives it a covered, veiled tone that no other wind instrument has.",
+   "techniques": [
+    {
+     "description": "A slow, controlled vibrato central to the English horn's singing, melancholy tone.",
+     "name": "Vibrato"
+    },
+    {
+     "description": "Long, seamless legato phrasing for the instrument's famous sad solos.",
+     "name": "Legato phrasing"
+    },
+    {
+     "description": "Fast double-tonguing, used more rarely than on the oboe because of the larger reed.",
+     "name": "Double-tonguing"
+    },
+    {
+     "description": "Breathing in through the nose while still playing, for long unbroken phrases.",
+     "name": "Circular breathing"
+    }
+   ],
+   "use_when": "Use it for scenes of homesickness, longing for one's homeland, gently sad film music, or whenever a deep, poetic solo voice is needed. It is the classic sound of nostalgia and distance.",
+   "variants": "The English horn is itself the alto member of the oboe family; its close relatives are the oboe d'amore (alto oboe in A) and the bass oboe."
+  },
+  "example_piece": "Symphony No. 9 (New World) – Largo, Antonín Dvořák",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Thomas Stacy",
+    "note": "Nghệ sĩ English horn người Mỹ, English horn chính của Dàn nhạc giao hưởng New York trong nhiều thập kỷ."
+   },
+   {
+    "name": "Carolyn Hove",
+    "note": "Nghệ sĩ English horn người Mỹ, English horn chính của Dàn nhạc giao hưởng Los Angeles."
+   },
+   {
+    "name": "Stefan Schilli",
+    "note": "Nghệ sĩ oboe và English horn người Đức, oboe chính của Dàn nhạc giao hưởng Bavarian Radio."
+   }
+  ],
+  "how_it_works_vi": "English horn hoạt động như oboe: dăm kép rung lên làm cột hơi trong thân ống hình nón dao động, âm thanh thoát ra qua loa hình quả lê. Đây là nhạc cụ chuyển giọng ở giọng F, nghe thấp hơn nốt viết đúng một quãng năm, nên nhạc viết cho English horn cao hơn âm thực nghe một quãng năm.",
+  "id": "I021",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là cor anglais của hãng Gautrot-Marquet trong bộ sưu tập Bảo tàng Auckland.",
+  "images": [
+   {
+    "caption_vi": "Cor anglais (English horn) của hãng Gautrot-Marquet",
+    "credit": "Gautrot-Marquet (nhà chế tác)",
+    "is_main": true,
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cor_anglais_(AM_1998.60.224-5).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cor_anglais_%28AM_1998.60.224-5%29.jpg"
+   },
+   {
+    "caption_vi": "English horn của nhà chế tác H. Grenser, bộ sưu tập Bảo tàng Met",
+    "credit": "H. Grenser (nhà chế tác)",
+    "is_main": false,
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:English_Horn_MET_DP218075.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/English_Horn_MET_DP218075.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên học oboe trước và quen với việc làm, chỉnh dăm oboe, vì dăm English horn là phiên bản lớn hơn của cùng một nghề. Chú trọng hơi thở và khẩu hình thả lỏng — gồng ép sẽ làm cao độ bị cao lên.",
+  "level": "nang_cao",
+  "mood": [
+   "hoài niệm",
+   "buồn man mác",
+   "thơ mộng"
+  ],
+  "name_en": "english horn",
+  "name_vi": "English horn",
+  "orchestra_position": "Hàng giữa, ngồi cùng nhóm oboe ở trung tâm dàn nhạc, thường chỉ xuất hiện khi tác phẩm yêu cầu, đa số để chơi một đoạn solo nổi tiếng duy nhất.",
+  "range_vi": "Âm thực nghe từ E3 đến C6; một số loại có phím B♭ thấp mở rộng xuống tới E♭3 (đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "Antonín Dvořák",
+    "title": "Symphony No. 9 “From the New World”, II. Largo"
+   },
+   {
+    "composer": "Jean Sibelius",
+    "title": "The Swan of Tuonela (Lemminkäinen Suite)"
+   },
+   {
+    "composer": "Richard Wagner",
+    "title": "Tristan und Isolde, Act 3 (giai điệu người chăn cừu)"
+   },
+   {
+    "composer": "Hector Berlioz",
+    "title": "Symphonie fantastique, III. Scène aux champs"
+   },
+   {
+    "composer": "Hector Berlioz",
+    "title": "Roman Carnival Overture"
+   }
+  ],
+  "sound": "Âm trầm hơn oboe, ấm, buồn và rất thơ, như tiếng hát xa vọng lại, gợi cảm giác hoài niệm sâu. Loa hình quả lê cho English horn một âm sắc trầm ấm, hơi mờ mà không nhạc cụ hơi nào khác có được.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Cor_anglais",
+   "https://en.wikipedia.org/wiki/Oboe"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Rung nhẹ, chậm và có kiểm soát — linh hồn của tiếng English horn trữ tình, u buồn.",
+    "name": "Vibrato"
+   },
+   {
+    "description": "Chơi liền mạch, dài hơi cho những đoạn solo buồn nổi tiếng của nhạc cụ này.",
+    "name": "Legato phrasing"
+   },
+   {
+    "description": "Đánh lưỡi kép nhanh, dùng ít hơn trên oboe vì dăm lớn hơn.",
+    "name": "Double-tonguing (lưỡi kép)"
+   },
+   {
+    "description": "Hít vào bằng mũi trong lúc vẫn thổi, để chơi câu nhạc dài không ngắt.",
+    "name": "Circular breathing (thở vòng)"
+   }
+  ],
+  "use_when": "Dùng cho cảnh hoài hương, nhớ quê, nhạc phim buồn nhẹ, hoặc khi cần giọng solo trầm buồn đầy chất thơ. English horn là tiếng nói kinh điển của nỗi nhớ và khoảng cách.",
+  "variants_vi": "English horn chính là thành viên alto của họ oboe; họ hàng gần là oboe d'amore (oboe alto giọng A) và bass oboe."
+ },
+ {
+  "description_vi": "Harmonica, còn gọi là French harp hay mouth organ (kèn miệng), là nhạc cụ hơi dăm tự do (free reed) dùng khắp thế giới trong blues, folk Mỹ, nhạc cổ điển, jazz, country và rock. Harmonica phát triển vào khoảng thập niên 1820 (Christian Friedrich Buschmann chế tạo mẫu đầu tiên ở Berlin), rồi được sản xuất hàng loạt từ năm 1857 bởi Matthias Hohner ở Trossingen, Đức. Các loại chính gồm diatonic, chromatic, tremolo, octave, bass và chord; loại phổ biến nhất là harmonica diatonic 10 lỗ với 20 dăm, thường gọi là blues harp.",
+  "difficulty_vi": "Cơ bản. Harmonica diatonic rất dễ ra tiếng và chơi được giai điệu đơn giản ngay buổi đầu — ước lượng chung vài tuần tập đều là chơi được các bài đơn giản; nhưng kỹ thuật bending để chơi đủ nốt nhạc và chơi chromatic thành thạo thì khó hơn nhiều, cần tập lâu dài.",
+  "en": {
+   "description": "The harmonica, also known as the French harp or mouth organ, is a free-reed wind instrument used worldwide in blues, American folk music, classical music, jazz, country and rock. It developed around the 1820s (Christian Friedrich Buschmann built an early version in Berlin) and was mass-produced from 1857 by Matthias Hohner in Trossingen, Germany. The main types are diatonic, chromatic, tremolo, octave, bass and chord; the most common is the 10-hole diatonic harmonica with 20 reeds, often called the blues harp.",
+   "difficulty": "Beginner. The diatonic harmonica is very easy to get a sound from, and simple melodies come quickly — a rough general estimate is a few weeks of regular practice before simple songs sound steady; but bending to play all the notes, and mastering the chromatic harmonica, are much harder and take long practice.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Little Walter",
+     "note": "Nghệ sĩ harmonica blues người Mỹ, người tiên phong khuếch đại harmonica bằng micro và ampli, tạo nên âm sắc blues điện."
+    },
+    {
+     "name": "Stevie Wonder",
+     "note": "Ca sĩ, nhạc sĩ người Mỹ, bậc thầy harmonica chromatic với các solo nổi tiếng như Isn't She Lovely."
+    },
+    {
+     "name": "Toots Thielemans",
+     "note": "Nghệ sĩ harmonica chromatic người Bỉ, nổi tiếng toàn cầu với Bluesette và tiếng huýt sáo đặc trưng."
+    }
+   ],
+   "how_it_works": "The player uses the lips and tongue to direct air into or out of holes along the mouthpiece; behind each hole is a chamber with at least one free reed. Blowing makes one reed vibrate, drawing makes another vibrate, so each hole gives two different notes. The chromatic harmonica adds a button-operated slide that redirects the air to play all the semitones.",
+   "learning_note": "Start with a diatonic harmonica in C, the standard beginner key. Learn single notes first by isolating one hole, then practise bending slowly — it takes patience, and a cheap harmonica makes it much harder.",
+   "mood": [
+    "rustic",
+    "achingly sad",
+    "wandering"
+   ],
+   "name": "Harmonica",
+   "orchestra_position": "Not part of the symphony orchestra; used in blues, country, folk, rock and film music. Players often wear it on a neck rack so they can play guitar at the same time.",
+   "range": "10-hole diatonic harmonica: about 3 octaves; 16-hole chromatic harmonica: slightly over 4 octaves (verified from Wikipedia).",
+   "repertoire": [
+    {
+     "composer": "Billy Joel",
+     "title": "Piano Man"
+    },
+    {
+     "composer": "Stevie Wonder",
+     "title": "Isn't She Lovely"
+    },
+    {
+     "composer": "Toots Thielemans",
+     "title": "Bluesette"
+    },
+    {
+     "composer": "Magic Dick (The J. Geils Band)",
+     "title": "Whammer Jammer"
+    },
+    {
+     "composer": "The Beatles",
+     "title": "Love Me Do"
+    }
+   ],
+   "sound": "The sound is husky, rustic and deeply emotional — it can play an achingly sad melody or a cheerful, lively tune, sounding like a sigh. Amplified through a microphone it turns gritty and powerful, like a small saxophone.",
+   "techniques": [
+    {
+     "description": "Lowering the pitch of a note by changing the shape of the mouth, essential for playing blues on a diatonic harmonica.",
+     "name": "Bending"
+    },
+    {
+     "description": "Playing notes beyond the normal scale by forcing the normally silent reed to sound.",
+     "name": "Overblow and overdraw"
+    },
+    {
+     "description": "Blocking holes with the tongue to play single notes or chords selectively.",
+     "name": "Tongue blocking"
+    },
+    {
+     "description": "Cupping the hands around the harmonica and opening and closing them to create a wah-wah effect.",
+     "name": "Hand cupping (wah-wah)"
+    }
+   ],
+   "use_when": "Use it for street scenes, road trips, blues and folk music, or whenever a wandering, free and emotional feeling is needed. It also suits lonely, reflective moments and Americana moods.",
+   "variants": "Diatonic (Richter-tuned, 10 holes), chromatic (12, 14 or 16 holes, with a slide button), tremolo, octave, bass and chord harmonicas. The glass harmonica is a different instrument and not a variant."
+  },
+  "example_piece": "Piano Man, Billy Joel",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Little Walter",
+    "note": "Nghệ sĩ harmonica blues người Mỹ, người tiên phong khuếch đại harmonica bằng micro và ampli, tạo nên âm sắc blues điện."
+   },
+   {
+    "name": "Stevie Wonder",
+    "note": "Ca sĩ, nhạc sĩ người Mỹ, bậc thầy harmonica chromatic với các solo nổi tiếng như Isn't She Lovely."
+   },
+   {
+    "name": "Toots Thielemans",
+    "note": "Nghệ sĩ harmonica chromatic người Bỉ, nổi tiếng toàn cầu với Bluesette và tiếng huýt sáo đặc trưng."
+   }
+  ],
+  "how_it_works_vi": "Người chơi dùng môi và lưỡi để đưa hơi vào hoặc hút hơi ra qua các lỗ dọc theo ống thổi; sau mỗi lỗ là một buồng chứa ít nhất một dăm tự do. Thổi ra làm một dăm rung, hít vào làm dăm còn lại rung, nên mỗi lỗ cho hai nốt khác nhau. Harmonica chromatic có thêm nút bấm trượt để chuyển luồng hơi, chơi được đủ các nốt thăng giáng.",
+  "id": "I022",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính so sánh harmonica chromatic 16 lỗ và diatonic 10 lỗ.",
+  "images": [
+   {
+    "caption_vi": "Harmonica chromatic 16 lỗ (trên) và harmonica diatonic 10 lỗ (dưới)",
+    "credit": "George Leung",
+    "is_main": true,
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:16-hole_chrom_10-hole_diatonic.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/16-hole_chrom_10-hole_diatonic.jpg"
+   },
+   {
+    "caption_vi": "Nghệ sĩ Periko Garaikoetxea chơi harmonica tại Iribas, năm 1980",
+    "credit": "Soinuenea (Wikimedia Commons)",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Periko_Garaikoetxea_ezpainetakoa_jotzen._Iribas,_1980.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Periko_Garaikoetxea_ezpainetakoa_jotzen._Iribas%2C_1980.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên bắt đầu với harmonica diatonic giọng Đô (C) — giọng chuẩn cho người mới. Học thổi từng nốt riêng bằng cách bịt một lỗ trước, rồi tập bending chậm rãi — kỹ thuật này cần kiên nhẫn, và một cây harmonica rẻ tiền sẽ khiến việc tập khó hơn nhiều.",
+  "level": "co_ban",
+  "mood": [
+   "mộc mạc",
+   "buồn da diết",
+   "lang thang"
+  ],
+  "name_en": "harmonica",
+  "name_vi": "Harmonica",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc blues, country, folk, rock và nhạc phim. Người chơi thường đeo harmonica trên giá cổ để vừa đàn guitar vừa thổi cùng lúc.",
+  "range_vi": "Harmonica diatonic 10 lỗ: khoảng 3 quãng tám; harmonica chromatic 16 lỗ: hơn 4 quãng tám một chút (đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "Billy Joel",
+    "title": "Piano Man"
+   },
+   {
+    "composer": "Stevie Wonder",
+    "title": "Isn't She Lovely"
+   },
+   {
+    "composer": "Toots Thielemans",
+    "title": "Bluesette"
+   },
+   {
+    "composer": "Magic Dick (The J. Geils Band)",
+    "title": "Whammer Jammer"
+   },
+   {
+    "composer": "The Beatles",
+    "title": "Love Me Do"
+   }
+  ],
+  "sound": "Âm khàn, mộc và rất tình, có thể thổi ra giai điệu buồn da diết hoặc vui rộn ràng, nghe như tiếng thở dài. Khi khuếch đại qua micro, tiếng harmonica trở nên gai góc và mạnh mẽ, gần như một cây saxophone nhỏ.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Harmonica"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Hạ cao độ của nốt bằng cách đổi hình dạng khoang miệng, kỹ thuật cốt lõi để chơi blues trên harmonica diatonic.",
+    "name": "Bending"
+   },
+   {
+    "description": "Chơi các nốt ngoài thang âm chuẩn bằng cách ép dăm vốn im lặng phải kêu lên.",
+    "name": "Overblow và overdraw"
+   },
+   {
+    "description": "Dùng lưỡi chặn các lỗ để chọn nốt đơn hoặc hợp âm.",
+    "name": "Tongue blocking"
+   },
+   {
+    "description": "Úp hai bàn tay quanh harmonica rồi mở ra khép vào để tạo hiệu ứng wah-wah.",
+    "name": "Hand cupping (wah-wah)"
+   }
+  ],
+  "use_when": "Dùng cho video đường phố, du lịch bụi, nhạc blues, hoặc cảnh cần cảm giác lang thang, tự do. Harmonica cũng hợp với những khoảnh khắc cô đơn, trầm tư và không khí Americana.",
+  "variants_vi": "Diatonic (lên dây Richter, 10 lỗ), chromatic (12, 14 hoặc 16 lỗ, có nút trượt), tremolo, octave, bass và chord. Glass harmonica là nhạc cụ khác, không phải biến thể của harmonica."
+ },
+ {
+  "description_vi": "Sáo pan, còn gọi là panpipes hay syrinx, là nhạc cụ hơi gồm nhiều ống kín xếp cạnh nhau với độ dài tăng dần, mỗi ống cho một nốt nhạc. Sáo pan được đặt tên theo thần Pan trong thần thoại Hy Lạp, vị thần của thiên nhiên và người chăn cừu thường được vẽ với cây sáo này. Đây là nhạc cụ dân gian cổ xưa có mặt ở nhiều nền văn hóa: sáo nai cong của Romania, zampoña hai hàng của vùng Andes, syrinx của Hy Lạp, paixiao của Trung Quốc. Ống sáo thường làm bằng tre, sậy, gỗ, nhựa hoặc kim loại.",
+  "difficulty_vi": "Trung bình. Thổi ra tiếng từng ống khá dễ, nhưng chuyển nhanh và chính xác giữa các ống, giữ cao độ ổn định và chơi được giai điệu nhanh thì khó — ước lượng chung cần vài tháng tập đều mới chơi được các giai điệu dân ca trôi chảy.",
+  "en": {
+   "description": "The pan flute, also known as panpipes or syrinx, is a wind instrument made of several closed tubes of gradually increasing length placed side by side, each tube producing one note. It is named after Pan, the Greek god of nature and shepherds, who is often depicted playing it. It is an ancient folk instrument found in many cultures: the curved Romanian nai, the two-row Andean zampoña, the Greek syrinx and the Chinese paixiao. The pipes are usually made of bamboo, cane, wood, plastic or metal.",
+   "difficulty": "Intermediate. Producing a sound from a single pipe is fairly easy, but moving quickly and accurately between pipes, keeping the pitch steady and playing fast melodies is hard — a rough general estimate is a few months of regular practice before folk melodies flow smoothly.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Gheorghe Zamfir",
+     "note": "Nghệ sĩ sáo pan người Romania, người đưa sáo pan ra thế giới với bản The Lonely Shepherd."
+    },
+    {
+     "name": "Damian Drăghici",
+     "note": "Nghệ sĩ sáo pan người Romania, nổi tiếng với việc kết hợp sáo pan và jazz."
+    },
+    {
+     "name": "Simion Stanciu",
+     "note": "Nghệ sĩ sáo pan người Romania gốc Thụy Sĩ, biểu diễn dưới nghệ danh Syrinx."
+    }
+   ],
+   "how_it_works": "The player blows across the open top of each tube, like blowing across the top of a bottle; the air column inside the closed tube vibrates and produces one pitch. A longer tube gives a lower note and a shorter tube a higher one. To play a melody, the player moves the instrument or turns the head to reach the right pipe.",
+   "learning_note": "Start with a small pan flute of 15 to 18 pipes in C major, which is easier to handle than a large concert nai. Practise moving between neighbouring pipes slowly first, and keep the airstream gentle — blowing too hard makes the note jump to a harmonic.",
+   "mood": [
+    "wild",
+    "ethereal",
+    "natural"
+   ],
+   "name": "Pan Flute",
+   "orchestra_position": "Not part of the symphony orchestra; used in Andean folk music, Romanian folk music, New Age music and film scores.",
+   "range": "Chưa kiểm chứng — âm vực tùy thuộc vào số ống của từng cây sáo; mỗi ống chỉ cho một nốt, sáo pan Romania (nai) thường có khoảng 20 ống trở lên, bao phủ chừng ba quãng tám (ước lượng chung, chưa kiểm chứng chính xác).",
+   "repertoire": [
+    {
+     "composer": "Gheorghe Zamfir",
+     "title": "The Lonely Shepherd"
+    },
+    {
+     "composer": "Daniel Alomía Robles",
+     "title": "El cóndor pasa"
+    },
+    {
+     "composer": "Dân ca Romania",
+     "title": "Doina de jale"
+    },
+    {
+     "composer": "Grigoraș Dinicu",
+     "title": "Hora staccato"
+    },
+    {
+     "composer": "Angheluș Dinicu",
+     "title": "Ciocârlia (The Lark)"
+    }
+   ],
+   "sound": "The sound is light as breath, floating and slightly wild, evoking high mountains, meadows and wide open spaces. It is soft and airy, with a natural, rustic colour.",
+   "techniques": [
+    {
+     "description": "A gentle vibrato made with the jaw or the breath, giving the tone a singing quality.",
+     "name": "Vibrato"
+    },
+    {
+     "description": "Short, detached notes produced with crisp tonguing.",
+     "name": "Staccato"
+    },
+    {
+     "description": "Sliding quickly across several pipes for a sweeping run.",
+     "name": "Glissando"
+    },
+    {
+     "description": "Rolling the tongue while blowing for a trembling effect.",
+     "name": "Flutter-tonguing"
+    }
+   ],
+   "use_when": "Use it for nature videos, mountains, travel, or scenes that need a feeling of vastness, wilderness and peace. It also suits mystical, pastoral and New Age moods.",
+   "variants": "Romanian nai (curved array of pipes), Andean zampoña or antaras (two rows of pipes), Greek syrinx, Chinese paixiao and Russian kugikly."
+  },
+  "example_piece": "The Lonely Shepherd, Gheorghe Zamfir",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Gheorghe Zamfir",
+    "note": "Nghệ sĩ sáo pan người Romania, người đưa sáo pan ra thế giới với bản The Lonely Shepherd."
+   },
+   {
+    "name": "Damian Drăghici",
+    "note": "Nghệ sĩ sáo pan người Romania, nổi tiếng với việc kết hợp sáo pan và jazz."
+   },
+   {
+    "name": "Simion Stanciu",
+    "note": "Nghệ sĩ sáo pan người Romania gốc Thụy Sĩ, biểu diễn dưới nghệ danh Syrinx."
+   }
+  ],
+  "how_it_works_vi": "Người chơi thổi ngang qua miệng trên của từng ống, giống như thổi qua miệng chai; cột hơi trong ống kín dao động và tạo ra một cao độ. Ống càng dài nốt càng trầm, ống càng ngắn nốt càng cao. Để chơi giai điệu, người chơi di chuyển cây sáo hoặc xoay đầu để thổi đúng ống cần thiết.",
+  "id": "I023",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là sáo pan Gibonus FP-12 chụp rõ các ống.",
+  "images": [
+   {
+    "caption_vi": "Sáo pan Gibonus FP-12 với các ống xếp theo độ dài tăng dần",
+    "credit": "Wikimedia Commons (người tải lên, CC0)",
+    "is_main": true,
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pan_flute_Gibonus_FP-12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Pan_flute_Gibonus_FP-12.jpg"
+   },
+   {
+    "caption_vi": "Sáo pan trong bộ sưu tập Bảo tàng Lịch sử Tự nhiên Toulouse",
+    "credit": "Didier Descouens",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flute_de_pan_MHNT_ETH_AC_NH_31_Sav%C3%A8s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Flute_de_pan_MHNT_ETH_AC_NH_31_Sav%C3%A8s.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên bắt đầu với sáo pan nhỏ 15–18 ống giọng Đô trưởng, dễ cầm và dễ chơi hơn sáo nai hòa nhạc lớn. Tập chuyển chậm giữa các ống kề nhau trước, và thổi nhẹ — thổi quá mạnh sẽ làm nốt nhảy lên hài âm.",
+  "level": "trung_cap",
+  "mood": [
+   "hoang dã",
+   "bay bổng",
+   "thiên nhiên"
+  ],
+  "name_en": "pan flute",
+  "name_vi": "Sáo pan",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc dân gian Andean, nhạc dân gian Romania, nhạc New Age và nhạc phim.",
+  "range_vi": "Chưa kiểm chứng — âm vực tùy thuộc vào số ống của từng cây sáo; mỗi ống chỉ cho một nốt, sáo pan Romania (nai) thường có khoảng 20 ống trở lên, bao phủ chừng ba quãng tám (ước lượng chung, chưa kiểm chứng chính xác).",
+  "repertoire_vi": [
+   {
+    "composer": "Gheorghe Zamfir",
+    "title": "The Lonely Shepherd"
+   },
+   {
+    "composer": "Daniel Alomía Robles",
+    "title": "El cóndor pasa"
+   },
+   {
+    "composer": "Dân ca Romania",
+    "title": "Doina de jale"
+   },
+   {
+    "composer": "Grigoraș Dinicu",
+    "title": "Hora staccato"
+   },
+   {
+    "composer": "Angheluș Dinicu",
+    "title": "Ciocârlia (The Lark)"
+   }
+  ],
+  "sound": "Âm nhẹ như hơi thở, bay và hơi hoang dã, gợi núi cao, đồng cỏ và không gian rộng lớn. Tiếng sáo pan mềm, thoáng và mang màu sắc mộc mạc tự nhiên.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Pan_flute"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Rung nhẹ tạo bằng hàm hoặc hơi thở, giúp tiếng sáo có chất hát.",
+    "name": "Vibrato"
+   },
+   {
+    "description": "Ngắt nốt ngắn, rõ bằng kỹ thuật lưỡi.",
+    "name": "Staccato"
+   },
+   {
+    "description": "Lướt nhanh qua nhiều ống để tạo đoạn chạy dài.",
+    "name": "Glissando"
+   },
+   {
+    "description": "Rung lưỡi trong lúc thổi tạo hiệu ứng rung rền.",
+    "name": "Flutter-tonguing"
+   }
+  ],
+  "use_when": "Dùng cho video thiên nhiên, núi non, du lịch, hoặc cảnh cần cảm giác rộng lớn, hoang sơ và bình yên. Sáo pan cũng hợp với không khí huyền bí, đồng quê và New Age.",
+  "variants_vi": "Nai Romania (ống xếp cong), zampoña hay antaras vùng Andes (hai hàng ống), syrinx Hy Lạp, paixiao Trung Quốc và kugikly Nga."
+ },
+ {
+  "description_vi": "Clarinet bass là thành viên trầm của họ clarinet, thường ở giọng B♭ và chơi thấp hơn clarinet soprano B♭ đúng một quãng tám. Những cây clarinet bass đầu tiên xuất hiện cuối thế kỷ 18, rồi được cải tiến nhiều trong thế kỷ 19, trong đó Adolphe Sax — cha đẻ của saxophone — góp phần hoàn thiện thiết kế. Clarinet bass lớn và nặng, thường có chân chống xuống sàn và ống thổi cong hình cổ ngỗng; thân đàn làm bằng gỗ hoặc kim loại. Nhạc cụ này xuất hiện thường xuyên trong dàn nhạc giao hưởng, dàn nhạc gió và thỉnh thoảng trong jazz.",
+  "difficulty_vi": "Nâng cao. Đòi hỏi hơi thở lớn, dăm và ống thổi lớn khó kiểm soát, đàn nặng cần chân chống — người chơi thường học clarinet thường trước nhiều năm; ước lượng chung cần nền tảng clarinet vững mới chơi clarinet bass ổn định.",
+  "en": {
+   "description": "The bass clarinet is the low member of the clarinet family, usually in B♭ and sounding one octave below the soprano B♭ clarinet. The first bass clarinets appeared in the late 18th century and were improved through the 19th century, with Adolphe Sax — the inventor of the saxophone — contributing to the design. It is large and heavy, usually with a floor peg and a curved goose-neck mouthpiece, and its body is made of wood or metal. It appears regularly in orchestras, wind ensembles and occasionally in jazz.",
+   "difficulty": "Advanced. It needs a large air supply, a big reed and mouthpiece that are hard to control, and the heavy instrument needs a floor peg — players usually study the ordinary clarinet for years first; a rough general estimate is that a solid clarinet foundation is needed before the bass clarinet sounds steady.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Eric Dolphy",
+     "note": "Nghệ sĩ jazz người Mỹ, người đưa clarinet bass thành nhạc cụ solo trong jazz hiện đại với album Out to Lunch!"
+    },
+    {
+     "name": "Harry Sparnaay",
+     "note": "Nghệ sĩ clarinet bass người Hà Lan, soloist hàng đầu và người đặt hàng nhiều tác phẩm đương đại cho nhạc cụ này."
+    },
+    {
+     "name": "Michael Lowenstern",
+     "note": "Nghệ sĩ clarinet bass người Mỹ, nổi tiếng với các dự án clarinet bass điện tử và nhạc đương đại."
+    }
+   ],
+   "how_it_works": "It works like the soprano clarinet: a single reed on a large mouthpiece vibrates and sets the air column in the long tube in motion, with keys changing the effective length of the tube. Because it sounds an octave lower than written, its music is written in the treble clef like the soprano clarinet. Players usually support it with a floor peg and a neck strap.",
+   "learning_note": "Learn the B♭ soprano clarinet first — the fingering is the same, so the transition is mostly about breath and embouchure. Use a floor peg from the start to take the weight off your arms, and practise long tones in the low register to build a full, even sound.",
+   "mood": [
+    "mysterious",
+    "dark and deep",
+    "tense"
+   ],
+   "name": "Bass Clarinet",
+   "orchestra_position": "In the middle rows, sitting with the clarinet section at the centre of the orchestra. It usually appears only when a work calls for it, often for dark, mysterious low passages.",
+   "range": "Lowest sounding note around D2 (written E3), spanning up to about four octaves in common use; the exact highest note was not verified.",
+   "repertoire": [
+    {
+     "composer": "Igor Stravinsky",
+     "title": "The Rite of Spring"
+    },
+    {
+     "composer": "Maurice Ravel",
+     "title": "Boléro"
+    },
+    {
+     "composer": "Eric Dolphy",
+     "title": "Out to Lunch!"
+    },
+    {
+     "composer": "Kalevi Aho",
+     "title": "Concerto for Bass Clarinet and Orchestra"
+    },
+    {
+     "composer": "Richard Wagner",
+     "title": "Tristan und Isolde"
+    }
+   ],
+   "sound": "The sound is deep, warm and slightly dark, lower than the ordinary clarinet, with a mysterious weight — it suits tense, suspenseful music. In its high register it can turn surprisingly singing and agile.",
+   "techniques": [
+    {
+     "description": "Playing across the chalumeau, clarion and altissimo registers, each with its own colour.",
+     "name": "Register control"
+    },
+    {
+     "description": "The long slide through the registers, as on the soprano clarinet.",
+     "name": "Glissando"
+    },
+    {
+     "description": "Breathing in through the nose while still playing, for long phrases.",
+     "name": "Circular breathing"
+    },
+    {
+     "description": "Playing several notes at once, common in jazz and contemporary music.",
+     "name": "Multiphonics"
+    }
+   ],
+   "use_when": "Use it for suspenseful, mysterious or tense film scenes, or whenever a dark low layer is needed that is not as heavy as the tuba. It also suits brooding, dramatic orchestral moments.",
+   "variants": "Bass clarinet in B♭ is the standard; bass clarinets in A and C also exist but are very rare. The contrabass clarinet is a separate, even lower member of the family."
+  },
+  "example_piece": "The Rite of Spring, Igor Stravinsky",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Eric Dolphy",
+    "note": "Nghệ sĩ jazz người Mỹ, người đưa clarinet bass thành nhạc cụ solo trong jazz hiện đại với album Out to Lunch!"
+   },
+   {
+    "name": "Harry Sparnaay",
+    "note": "Nghệ sĩ clarinet bass người Hà Lan, soloist hàng đầu và người đặt hàng nhiều tác phẩm đương đại cho nhạc cụ này."
+   },
+   {
+    "name": "Michael Lowenstern",
+    "note": "Nghệ sĩ clarinet bass người Mỹ, nổi tiếng với các dự án clarinet bass điện tử và nhạc đương đại."
+   }
+  ],
+  "how_it_works_vi": "Clarinet bass hoạt động như clarinet soprano: dăm đơn trên ống thổi lớn rung lên làm cột hơi trong ống dài dao động, các phím thay đổi độ dài hiệu dụng của ống. Vì nghe thấp hơn nốt viết một quãng tám nên nhạc clarinet bass vẫn viết bằng khóa treble như clarinet thường. Người chơi thường chống đàn bằng chân chống xuống sàn và đeo dây cổ.",
+  "id": "I024",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là clarinet bass Yamaha — đúng loại bass, không phải clarinet thường.",
+  "images": [
+   {
+    "caption_vi": "Clarinet bass Yamaha với ống thổi cong và chân chống",
+    "credit": "Yamaha / Gisel (Wikimedia Commons)",
+    "is_main": true,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bass_clarinet_Yamaha.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bass_clarinet_Yamaha.jpg"
+   },
+   {
+    "caption_vi": "Clarinet bass giọng B♭ của nhà chế tác Franz Losschmidt, bộ sưu tập Bảo tàng Met",
+    "credit": "Franz Losschmidt (nhà chế tác)",
+    "is_main": false,
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bass_Clarinet_in_B-flat_MET_202657.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bass_Clarinet_in_B-flat_MET_202657.jpg"
+   }
+  ],
+  "learning_note_vi": "Nên học clarinet B♭ thường trước — thế bấm giống nhau nên chuyển đổi chủ yếu là hơi thở và khẩu hình. Dùng chân chống ngay từ đầu để đỡ sức nặng, và tập thổi nốt dài ở quãng trầm để xây dựng âm sắc đầy đặn, đều.",
+  "level": "nang_cao",
+  "mood": [
+   "bí ẩn",
+   "trầm tối",
+   "căng thẳng"
+  ],
+  "name_en": "bass clarinet",
+  "name_vi": "Clarinet bass",
+  "orchestra_position": "Hàng giữa, ngồi cùng nhóm clarinet ở trung tâm dàn nhạc, thường chỉ xuất hiện khi tác phẩm yêu cầu, đa số để chơi những đoạn trầm tối, bí ẩn.",
+  "range_vi": "Nốt thực nghe thấp nhất khoảng D2 (nốt viết E3), âm vực thường dùng trải rộng tới khoảng bốn quãng tám; nốt cao nhất cụ thể chưa kiểm chứng.",
+  "repertoire_vi": [
+   {
+    "composer": "Igor Stravinsky",
+    "title": "The Rite of Spring"
+   },
+   {
+    "composer": "Maurice Ravel",
+    "title": "Boléro"
+   },
+   {
+    "composer": "Eric Dolphy",
+    "title": "Out to Lunch!"
+   },
+   {
+    "composer": "Kalevi Aho",
+    "title": "Concerto for Bass Clarinet and Orchestra"
+   },
+   {
+    "composer": "Richard Wagner",
+    "title": "Tristan und Isolde"
+   }
+  ],
+  "sound": "Âm trầm, ấm và hơi tối, sâu hơn clarinet thường, nghe bí ẩn và đầy sức nặng, rất hợp đoạn nhạc căng thẳng. Ở quãng cao, clarinet bass lại có thể hát lên một cách linh hoạt đáng ngạc nhiên.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Bass_clarinet",
+   "https://en.wikipedia.org/wiki/Clarinet"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Chơi qua các quãng chalumeau, clarion và altissimo, mỗi quãng một màu âm riêng.",
+    "name": "Kiểm soát quãng (register control)"
+   },
+   {
+    "description": "Trượt dài qua các quãng như trên clarinet thường.",
+    "name": "Glissando"
+   },
+   {
+    "description": "Hít vào bằng mũi trong lúc vẫn thổi, để chơi câu nhạc dài không ngắt.",
+    "name": "Circular breathing (thở vòng)"
+   },
+   {
+    "description": "Chơi nhiều nốt cùng lúc, phổ biến trong jazz và nhạc đương đại.",
+    "name": "Multiphonics (đa âm)"
+   }
+  ],
+  "use_when": "Dùng cho cảnh hồi hộp, bí ẩn, nhạc phim căng thẳng, hoặc khi cần lớp trầm tối mà không nặng như tuba. Clarinet bass cũng hợp với những khoảnh khắc giao hưởng u ám, kịch tính.",
+  "variants_vi": "Clarinet bass giọng B♭ là chuẩn; clarinet bass giọng A và giọng C cũng có nhưng rất hiếm. Clarinet contrabass là thành viên thấp hơn nữa của họ, không phải biến thể của clarinet bass."
+ },
+ {
+  "description_vi": "Contrabassoon, còn gọi là double bassoon, là phiên bản lớn hơn của bassoon và chơi thấp hơn bassoon đúng một quãng tám — đây là nhạc cụ trầm nhất trong họ Gỗ. Contrabassoon phát triển vào cuối thế kỷ 18 và đầu thế kỷ 19; ống của nó dài tới khoảng 5,5 mét, gấp khúc nhiều lần nên đàn vẫn cao chừng 1,8 mét. Dăm của contrabassoon lớn hơn hẳn dăm bassoon, dài 65–75 mm. Hầu hết dàn nhạc lớn chỉ có một nghệ sĩ contrabassoon, và nhạc cụ này thường chỉ xuất hiện khi tác phẩm yêu cầu.",
+  "difficulty_vi": "Nâng cao — khó nhất trong họ bassoon. Đàn rất nặng, cần nhiều hơi và kiểm soát dăm lớn rất khó — người chơi thường học bassoon trước nhiều năm; ước lượng chung cần nền tảng bassoon vững và thể lực tốt mới chơi contrabassoon ổn định.",
+  "en": {
+   "description": "The contrabassoon, also known as the double bassoon, is a larger version of the bassoon sounding one octave lower — the lowest instrument in the woodwind family. It developed in the late 18th and early 19th centuries; its tube is about 5.5 metres long, folded several times so the instrument stands about 1.8 metres tall. Its reed is considerably larger than the bassoon's, 65–75 mm long. Most major orchestras have only one contrabassoonist, and the instrument usually appears only when a work calls for it.",
+   "difficulty": "Advanced — the hardest in the bassoon family. The instrument is very heavy, needs a great deal of air, and the large reed is hard to control — players usually study the bassoon for years first; a rough general estimate is that a solid bassoon foundation and good stamina are needed before the contrabassoon sounds steady.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Arlan Fast",
+     "note": "Nghệ sĩ contrabassoon người Mỹ, contrabassoon chính của Dàn nhạc giao hưởng New York."
+    },
+    {
+     "name": "Lewis Lipnick",
+     "note": "Nghệ sĩ contrabassoon người Mỹ, contrabassoon chính của Dàn nhạc giao hưởng Quốc gia Mỹ (NSO) trong nhiều thập kỷ."
+    },
+    {
+     "name": "Marion Reinhard",
+     "note": "Nghệ sĩ contrabassoon người Đức, nổi tiếng với các bản thu solo và giảng dạy contrabassoon."
+    }
+   ],
+   "how_it_works": "It works like the bassoon, with a double reed vibrating to set the air column in the long folded tube in motion, but everything is larger: a bigger reed, a longer tube and much more air. The player usually sits with the instrument supported by a spike or peg, and the fingering is similar to the bassoon's with a few differences.",
+   "learning_note": "Learn the bassoon first — the fingering and reed skills transfer directly. Build breath support gradually, since the contrabassoon demands far more air than the bassoon, and always use a peg or support so the weight does not strain your arms and back.",
+   "mood": [
+    "dark and deep",
+    "majestic",
+    "mysterious"
+   ],
+   "name": "Contrabassoon",
+   "orchestra_position": "In the middle rows, sitting with the bassoon section at the centre of the orchestra. It usually appears only when a work calls for it, adding the deepest woodwind layer.",
+   "range": "Sounding range begins at B♭0 (or A0 with a low-A extension) — the lowest notes in the orchestra; the exact highest note was not verified.",
+   "repertoire": [
+    {
+     "composer": "Ludwig van Beethoven",
+     "title": "Symphony No. 9 in D minor, Op. 125"
+    },
+    {
+     "composer": "Igor Stravinsky",
+     "title": "The Rite of Spring"
+    },
+    {
+     "composer": "Johannes Brahms",
+     "title": "Symphony No. 1 in C minor, Op. 68"
+    },
+    {
+     "composer": "Hector Berlioz",
+     "title": "Symphonie fantastique, Op. 14"
+    },
+    {
+     "composer": "Richard Strauss",
+     "title": "Also sprach Zarathustra, Op. 30"
+    }
+   ],
+   "sound": "The sound is the deepest in the woodwind family — dark, heavy and almost growling, like a low rumble under the whole orchestra. It gives a mysterious, ominous foundation that no other woodwind can provide.",
+   "techniques": [
+    {
+     "description": "The same quick flicks of extra keys as on the bassoon, to help high notes speak.",
+     "name": "Flicking"
+    },
+    {
+     "description": "Short, crisp low notes that punch through the orchestra.",
+     "name": "Staccato in the low register"
+    },
+    {
+     "description": "Breathing in through the nose while still playing, for long low phrases.",
+     "name": "Circular breathing"
+    },
+    {
+     "description": "Careful control of the large reed and air column to keep very low notes stable and in tune.",
+     "name": "Low-register control"
+    }
+   ],
+   "use_when": "Use it for suspenseful, mysterious or tense film scenes, or whenever the deepest, darkest orchestral layer is needed without the weight of the tuba. It suits ominous, dramatic and supernatural moods.",
+   "variants": "Contrabassoon in C is the standard, sometimes with a low-A extension. The Contraforte, a redesigned contrabassoon developed by Benedikt Eppelsheim with Guntram Wolf in the early 2000s, is a modern alternative."
+  },
+  "example_piece": "Symphony No. 9, Ludwig van Beethoven",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Arlan Fast",
+    "note": "Nghệ sĩ contrabassoon người Mỹ, contrabassoon chính của Dàn nhạc giao hưởng New York."
+   },
+   {
+    "name": "Lewis Lipnick",
+    "note": "Nghệ sĩ contrabassoon người Mỹ, contrabassoon chính của Dàn nhạc giao hưởng Quốc gia Mỹ (NSO) trong nhiều thập kỷ."
+   },
+   {
+    "name": "Marion Reinhard",
+    "note": "Nghệ sĩ contrabassoon người Đức, nổi tiếng với các bản thu solo và giảng dạy contrabassoon."
+   }
+  ],
+  "how_it_works_vi": "Contrabassoon hoạt động như bassoon: dăm kép rung lên làm cột hơi trong ống dài gấp khúc dao động, nhưng mọi thứ đều lớn hơn — dăm lớn hơn, ống dài hơn và cần nhiều hơi hơn rất nhiều. Người chơi thường ngồi với đàn chống bằng chân chống, thế bấm tương tự bassoon với một vài khác biệt.",
+  "id": "I070",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là contrabassoon hiện đại; tác giả ảnh chính không ghi rõ trên Commons nên credit ghi là không rõ.",
+  "images": [
+   {
+    "caption_vi": "Contrabassoon hiện đại",
+    "credit": "Không rõ tác giả (Wikimedia Commons)",
+    "is_main": true,
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Contrabassoon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Contrabassoon.jpg"
+   },
+   {
+    "caption_vi": "Contrabassoon giọng C của nhà chế tác Johann Tobias Uhlmann, khoảng 1825–1833",
+    "credit": "Johann Tobias Uhlmann (nhà chế tác, 1776–1838)",
+    "is_main": false,
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Contrabassoon_in_C_1825%E2%80%9333.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Contrabassoon_in_C_1825%E2%80%9333.png"
+   }
+  ],
+  "learning_note_vi": "Nên học bassoon trước — thế bấm và kỹ năng làm dăm chuyển thẳng sang contrabassoon. Rèn hơi thở dần dần vì contrabassoon cần nhiều hơi hơn bassoon rất nhiều, và luôn dùng chân chống để sức nặng không làm mỏi tay và lưng.",
+  "level": "nang_cao",
+  "mood": [
+   "trầm tối",
+   "hùng tráng",
+   "bí ẩn"
+  ],
+  "name_en": "contrabassoon",
+  "name_vi": "Contrabassoon",
+  "orchestra_position": "Hàng giữa, ngồi cùng nhóm bassoon ở trung tâm dàn nhạc, thường chỉ xuất hiện khi tác phẩm yêu cầu, bổ sung lớp trầm sâu nhất cho bộ kèn gỗ.",
+  "range_vi": "Âm thực nghe bắt đầu từ B♭0 (hoặc A0 với loại có nốt La thấp) — những nốt thấp nhất trong dàn nhạc; nốt cao nhất cụ thể chưa kiểm chứng.",
+  "repertoire_vi": [
+   {
+    "composer": "Ludwig van Beethoven",
+    "title": "Symphony No. 9 in D minor, Op. 125"
+   },
+   {
+    "composer": "Igor Stravinsky",
+    "title": "The Rite of Spring"
+   },
+   {
+    "composer": "Johannes Brahms",
+    "title": "Symphony No. 1 in C minor, Op. 68"
+   },
+   {
+    "composer": "Hector Berlioz",
+    "title": "Symphonie fantastique, Op. 14"
+   },
+   {
+    "composer": "Richard Strauss",
+    "title": "Also sprach Zarathustra, Op. 30"
+   }
+  ],
+  "sound": "Âm trầm nhất họ gỗ, sâu, tối và nặng, như tiếng gầm trầm dưới đáy dàn nhạc, tạo nền trầm bí ẩn cho cả dàn. Không nhạc cụ gỗ nào khác cho được lớp nền u ám như contrabassoon.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Contrabassoon",
+   "https://en.wikipedia.org/wiki/Bassoon"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Gạt nhanh các phím phụ như trên bassoon để nốt cao kêu rõ.",
+    "name": "Flicking"
+   },
+   {
+    "description": "Các nốt trầm ngắn, sắc, xuyên qua dàn nhạc.",
+    "name": "Staccato ở quãng trầm"
+   },
+   {
+    "description": "Hít vào bằng mũi trong lúc vẫn thổi, để chơi câu nhạc trầm dài không ngắt.",
+    "name": "Circular breathing (thở vòng)"
+   },
+   {
+    "description": "Kiểm soát cẩn thận dăm lớn và cột hơi để các nốt rất trầm ổn định và đúng cao độ.",
+    "name": "Kiểm soát quãng trầm (low-register control)"
+   }
+  ],
+  "use_when": "Dùng cho cảnh hồi hộp, bí ẩn, nhạc phim căng thẳng, hoặc khi cần lớp trầm tối sâu nhất của dàn nhạc mà không nặng như tuba. Contrabassoon hợp với không khí u ám, kịch tính và siêu nhiên.",
+  "variants_vi": "Contrabassoon giọng C là chuẩn, đôi khi có thêm nốt La thấp. Contraforte — contrabassoon thiết kế lại bởi Benedikt Eppelsheim cùng Guntram Wolf đầu thập niên 2000 — là lựa chọn hiện đại thay thế."
+ },
+ {
+  "description_vi": "Saxophone tenor là thành viên cỡ trung của họ saxophone, do Adolphe Sax phát minh vào thập niên 1840, cùng với alto là hai loại saxophone được dùng nhiều nhất. Tenor ở giọng B♭ và là nhạc cụ chuyển giọng: nốt viết cao hơn âm thực nghe một quãng tám cộng một quãng hai trưởng. Tenor lớn hơn alto, tiếng trầm và khàn hơn, được xem là giọng saxophone gợi cảm nhất và là biểu tượng của jazz — từ Coleman Hawkins, John Coltrane đến Stan Getz.",
+  "difficulty_vi": "Cơ bản đến trung bình. Thế bấm giống alto nên người chơi alto chuyển sang tenor khá dễ, nhưng tenor cần nhiều hơi hơn và ống thổi lớn hơn — ước lượng chung vài tháng tập đều là chơi được giai điệu đơn giản nếu đã biết chơi saxophone, lâu hơn nếu học từ đầu.",
+  "en": {
+   "description": "The tenor saxophone is the medium-sized member of the saxophone family, invented by Adolphe Sax in the 1840s; together with the alto it is one of the two most commonly used saxophones. It is pitched in B♭ and is a transposing instrument: its written notes sound an octave and a major second lower. Larger than the alto, its tone is deeper and huskier, and it is regarded as the most sensual saxophone voice and an icon of jazz — from Coleman Hawkins and John Coltrane to Stan Getz.",
+   "difficulty": "Beginner to intermediate. The fingering is the same as the alto, so alto players switch to tenor easily, but the tenor needs more air and a larger mouthpiece — a rough general estimate is a few months of regular practice before simple melodies sound steady if you already play the saxophone, longer if starting from scratch.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "John Coltrane",
+     "note": "Nghệ sĩ saxophone tenor người Mỹ, biểu tượng của jazz hiện đại với Giant Steps và A Love Supreme."
+    },
+    {
+     "name": "Stan Getz",
+     "note": "Nghệ sĩ saxophone tenor người Mỹ, nổi tiếng với âm sắc mượt mà và The Girl from Ipanema."
+    },
+    {
+     "name": "Sonny Rollins",
+     "note": "Nghệ sĩ saxophone tenor người Mỹ, một trong những bậc thầy improvisation vĩ đại nhất của jazz."
+    }
+   ],
+   "how_it_works": "It works like other saxophones: a single reed on the mouthpiece vibrates and sets the air column inside the conical brass body in motion, with keys changing the effective length of the tube. The tenor's larger bore and mouthpiece need a bigger air column than the alto's, which gives it a warmer, huskier tone.",
+   "learning_note": "If you already play the alto, the switch is mostly about air: take deeper breaths and relax the embouchure, since the tenor punishes biting even more than the alto. Practise long tones in the low register to develop the warm, full tenor sound.",
+   "mood": [
+    "sensual",
+    "romantic",
+    "gently sad"
+   ],
+   "name": "Tenor Saxophone",
+   "orchestra_position": "Not part of the standard symphony orchestra; used in jazz bands, big bands, pop and R&B. In a big band the tenors usually sit in the middle of the saxophone section.",
+   "range": "Concert A♭2 to E5 on modern tenor saxophones with a high F♯ key (verified from Wikipedia).",
+   "repertoire": [
+    {
+     "composer": "George Michael",
+     "title": "Careless Whisper"
+    },
+    {
+     "composer": "Coleman Hawkins",
+     "title": "Body and Soul"
+    },
+    {
+     "composer": "John Coltrane",
+     "title": "Giant Steps"
+    },
+    {
+     "composer": "Stan Getz & João Gilberto",
+     "title": "The Girl from Ipanema"
+    },
+    {
+     "composer": "John Coltrane",
+     "title": "Blue Train"
+    }
+   ],
+   "sound": "The sound is warm, husky and deeply emotional, lower than the alto — like a tenor voice singing, it is the most sensual saxophone sound, recognisable from the very first note.",
+   "techniques": [
+    {
+     "description": "A soft, breathy way of playing the low register, the signature sound of tenor ballads.",
+     "name": "Subtone"
+    },
+    {
+     "description": "Humming or growling while playing for a rough, bluesy edge.",
+     "name": "Growl"
+    },
+    {
+     "description": "Playing harmonics above the normal range for very high notes.",
+     "name": "Altissimo"
+    },
+    {
+     "description": "A gentle pitch wobble that makes the tenor sound like a human voice.",
+     "name": "Vibrato"
+    }
+   ],
+   "use_when": "Use it for night scenes, romance, fashion, or whenever a warm, husky and deeply emotional saxophone melody is needed. The tenor suits ballads, smooth jazz and soulful pop solos.",
+   "variants": "The tenor is itself one size of the saxophone family; its close relatives are the alto, soprano and baritone saxophones. The C melody saxophone is a historical tenor in C, smaller than the B♭ tenor."
+  },
+  "example_piece": "Careless Whisper, George Michael",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "John Coltrane",
+    "note": "Nghệ sĩ saxophone tenor người Mỹ, biểu tượng của jazz hiện đại với Giant Steps và A Love Supreme."
+   },
+   {
+    "name": "Stan Getz",
+    "note": "Nghệ sĩ saxophone tenor người Mỹ, nổi tiếng với âm sắc mượt mà và The Girl from Ipanema."
+   },
+   {
+    "name": "Sonny Rollins",
+    "note": "Nghệ sĩ saxophone tenor người Mỹ, một trong những bậc thầy improvisation vĩ đại nhất của jazz."
+   }
+  ],
+  "how_it_works_vi": "Tenor hoạt động như các saxophone khác: dăm đơn trên ống thổi rung lên làm cột hơi trong thân đồng hình nón dao động, các phím thay đổi độ dài hiệu dụng của ống. Ống và miệng thổi lớn hơn alto nên tenor cần cột hơi lớn hơn, tạo nên âm sắc ấm và khàn đặc trưng.",
+  "id": "I071",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là saxophone tenor — đúng loại tenor, không phải alto.",
+  "images": [
+   {
+    "caption_vi": "Saxophone tenor",
+    "credit": "PiRGoif (Wikimedia Commons)",
+    "is_main": true,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tenor_saxophone_3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Tenor_saxophone_3.jpg"
+   },
+   {
+    "caption_vi": "Saxophone tenor chụp góc khác",
+    "credit": "PiRGoif (Wikimedia Commons)",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tenor_saxophone_4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Tenor_saxophone_4.jpg"
+   }
+  ],
+  "learning_note_vi": "Nếu đã chơi alto, chuyển sang tenor chủ yếu là chuyện hơi thở: hít sâu hơn và thả lỏng khẩu hình, vì tenor phạt lỗi cắn dăm nặng hơn alto. Tập thổi nốt dài ở quãng trầm để xây dựng tiếng tenor ấm và đầy.",
+  "level": "co_ban",
+  "mood": [
+   "gợi cảm",
+   "lãng mạn",
+   "buồn nhẹ"
+  ],
+  "name_en": "tenor saxophone",
+  "name_vi": "Saxophone tenor",
+  "orchestra_position": "Không thuộc biên chế chuẩn của dàn giao hưởng, dùng trong ban nhạc jazz, big band, nhạc pop và R&B. Trong big band, tenor thường ngồi giữa bộ saxophone.",
+  "range_vi": "Âm thực nghe từ A♭2 đến E5 với saxophone tenor hiện đại có phím F♯ cao (đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "George Michael",
+    "title": "Careless Whisper"
+   },
+   {
+    "composer": "Coleman Hawkins",
+    "title": "Body and Soul"
+   },
+   {
+    "composer": "John Coltrane",
+    "title": "Giant Steps"
+   },
+   {
+    "composer": "Stan Getz & João Gilberto",
+    "title": "The Girl from Ipanema"
+   },
+   {
+    "composer": "John Coltrane",
+    "title": "Blue Train"
+   }
+  ],
+  "sound": "Âm ấm, khàn và rất tình, trầm hơn alto, nghe như giọng nam trầm hát, là tiếng saxophone gợi cảm nhất, dễ nhận ra ngay từ nốt đầu.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Tenor_saxophone",
+   "https://en.wikipedia.org/wiki/Saxophone"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Cách thổi trầm, nhẹ đầy hơi ở quãng thấp — âm sắc đặc trưng của ballad tenor.",
+    "name": "Subtone"
+   },
+   {
+    "description": "Vừa thổi vừa gầm nhẹ để tạo âm sắc khàn, đậm chất blues.",
+    "name": "Growl"
+   },
+   {
+    "description": "Chơi các hài âm trên quãng thường để lên những nốt rất cao.",
+    "name": "Altissimo"
+   },
+   {
+    "description": "Rung nhẹ cao độ khiến tiếng tenor nghe như giọng hát con người.",
+    "name": "Vibrato"
+   }
+  ],
+  "use_when": "Dùng cho video đêm, tình cảm, thời trang, hoặc khi cần giai điệu saxophone ấm, khàn và đầy cảm xúc. Tenor hợp với ballad, jazz mượt mà và solo pop đầy tâm hồn.",
+  "variants_vi": "Tenor là một cỡ trong họ saxophone; họ hàng gần là alto, soprano và baritone. C melody saxophone là tenor giọng C trong lịch sử, nhỏ hơn tenor B♭."
+ },
+ {
+  "description_vi": "Sáo alto là thành viên của họ sáo ngang phương Tây, ở giọng G và nghe thấp hơn sáo flute thường đúng một quãng bốn. Đây là thành viên phổ biến thứ ba của họ sáo, sau sáo C và piccolo. Sáo alto có ống dài và to hơn sáo thường, cần cột hơi lớn hơn nhưng tốc độ hơi chậm hơn, cho âm sắc trầm ấm, mượt mà và mơ màng, đặc biệt mạnh ở quãng trầm. Sáo alto nổi tiếng qua đoạn solo trong Daphnis et Chloé của Ravel và được dùng trong nhiều tác phẩm giao hưởng đầu thế kỷ 20.",
+  "difficulty_vi": "Nâng cao. Sáo alto nặng hơn, cần nhiều hơi hơn và kiểm soát hơi thở khó hơn sáo thường, lại ít nhạc cụ và giáo trình hơn — người chơi thường học sáo C trước nhiều năm; ước lượng chung cần nền tảng sáo vững mới chơi sáo alto ổn định.",
+  "en": {
+   "description": "The alto flute is a member of the Western concert flute family, pitched in G and sounding a perfect fourth below the standard C flute. It is the third-most common member of the flute family, after the standard C flute and the piccolo. Its bore is considerably larger and longer than the C flute's, needing a larger column of air at a slower airspeed, which gives it a rich, mellow, dreamy tone, especially strong in its low register. It is famous for its solo in Ravel's Daphnis et Chloé and appears in many early-20th-century orchestral works.",
+   "difficulty": "Advanced. The alto flute is heavier, needs more air and harder breath control than the standard flute, and there are fewer instruments and teaching materials — players usually study the C flute for years first; a rough general estimate is that a solid flute foundation is needed before the alto flute sounds steady.",
+   "family": "Woodwind",
+   "famous_players": [
+    {
+     "name": "Carla Rees",
+     "note": "Nghệ sĩ sáo alto người Anh, chuyên gia hàng đầu về sáo trầm và nhạc đương đại cho sáo alto."
+    },
+    {
+     "name": "Matthias Ziegler",
+     "note": "Nghệ sĩ sáo người Thụy Sĩ nổi tiếng với sáo alto, sáo bass và sáo contrabass."
+    },
+    {
+     "name": "Hubert Laws",
+     "note": "Nghệ sĩ sáo jazz người Mỹ, nổi tiếng với lối chơi sáo alto trong jazz và nhạc cổ điển."
+    }
+   ],
+   "how_it_works": "It works like the standard flute, with the same fingerings: the player blows across the embouchure hole and presses keys to change the effective length of the tube. Because it is a transposing instrument in G, its music sounds a perfect fourth lower than written. Many alto flutes have a curved head joint so the instrument is easier to hold.",
+   "learning_note": "Learn the C flute first — the fingerings are identical, so the challenge is breath, not fingers. Practise long tones in the low register, where the alto flute's sound is at its best, and try a curved head joint if the straight one strains your arms.",
+   "mood": [
+    "dreamy",
+    "gentle",
+    "poetic"
+   ],
+   "name": "Alto Flute",
+   "orchestra_position": "In the middle rows, sitting with the flute section at the centre of the orchestra. It usually appears only when a work calls for it, often for a single dreamy solo.",
+   "range": "G3 (the G below middle C) to G6, plus an altissimo register stretching to D♭7 (verified from Wikipedia).",
+   "repertoire": [
+    {
+     "composer": "Maurice Ravel",
+     "title": "Daphnis et Chloé (alto flute solo)"
+    },
+    {
+     "composer": "Igor Stravinsky",
+     "title": "The Rite of Spring"
+    },
+    {
+     "composer": "Gustav Holst",
+     "title": "The Planets"
+    },
+    {
+     "composer": "Maurice Ravel",
+     "title": "Boléro"
+    }
+   ],
+   "sound": "The sound is lower and warmer than the standard flute, soft, smooth and dreamy, like a low voice singing in open space — very suited to romantic passages. Its low register is especially rich and present.",
+   "techniques": [
+    {
+     "description": "The same controlled vibrato as the flute, especially expressive in the low register.",
+     "name": "Vibrato"
+    },
+    {
+     "description": "Long, seamless legato lines that show off the alto flute's singing low register.",
+     "name": "Legato phrasing"
+    },
+    {
+     "description": "Rolling the tongue for a trembling effect, used sparingly.",
+     "name": "Flutter-tonguing"
+    },
+    {
+     "description": "Careful breath management, since the larger bore demands much more air than the C flute.",
+     "name": "Breath control"
+    }
+   ],
+   "use_when": "Use it for dreamy, romantic scenes, gentle film music, or whenever a low, warm flute sound that still floats is needed. It suits moonlit, nostalgic and poetic moods.",
+   "variants": "The alto flute is usually in G; the flûte d'amour (in A♭ or A) is a rarer, slightly higher relative. The bass flute is the next lower member of the family."
+  },
+  "example_piece": "Daphnis et Chloé, Maurice Ravel",
+  "family": "Gỗ",
+  "famous_players_vi": [
+   {
+    "name": "Carla Rees",
+    "note": "Nghệ sĩ sáo alto người Anh, chuyên gia hàng đầu về sáo trầm và nhạc đương đại cho sáo alto."
+   },
+   {
+    "name": "Matthias Ziegler",
+    "note": "Nghệ sĩ sáo người Thụy Sĩ nổi tiếng với sáo alto, sáo bass và sáo contrabass."
+   },
+   {
+    "name": "Hubert Laws",
+    "note": "Nghệ sĩ sáo jazz người Mỹ, nổi tiếng với lối chơi sáo alto trong jazz và nhạc cổ điển."
+   }
+  ],
+  "how_it_works_vi": "Sáo alto hoạt động như sáo thường với cùng thế bấm: người chơi thổi qua lỗ thổi và bấm phím để đổi độ dài hiệu dụng của ống. Vì là nhạc cụ chuyển giọng ở giọng G nên âm thực nghe thấp hơn nốt viết đúng một quãng bốn. Nhiều cây sáo alto có đầu cong để cầm đàn thoải mái hơn.",
+  "id": "I072",
+  "image_note": "Đã tìm được 2 ảnh Commons đạt chuẩn, đều kiểm chứng HEAD 200. Ảnh chính là sáo alto của hãng Boehm & Mendler trong bộ sưu tập Bảo tàng Met — đúng loại alto flute, không phải flute thường.",
+  "images": [
+   {
+    "caption_vi": "Sáo alto của hãng Boehm & Mendler, bộ sưu tập Bảo tàng Met",
+    "credit": "Boehm & Mendler (nhà chế tác)",
+    "is_main": true,
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alto_Flute_MET_DP158085.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Alto_Flute_MET_DP158085.jpg"
+   },
+   {
+    "caption_vi": "Sáo alto Yamaha YFL-A421U",
+    "credit": "Yamaha Corporation",
+    "is_main": false,
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yamaha_Flute_YFL-A421U.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Yamaha_Flute_YFL-A421U.png"
+   }
+  ],
+  "learning_note_vi": "Nên học sáo C trước — thế bấm giống hệt nhau nên thử thách nằm ở hơi thở chứ không phải ngón tay. Tập thổi nốt dài ở quãng trầm, nơi tiếng sáo alto hay nhất, và thử đầu cong nếu đầu thẳng làm mỏi tay.",
+  "level": "nang_cao",
+  "mood": [
+   "mơ màng",
+   "êm dịu",
+   "thơ mộng"
+  ],
+  "name_en": "alto flute",
+  "name_vi": "Sáo alto",
+  "orchestra_position": "Hàng giữa, ngồi cùng nhóm flute ở trung tâm dàn nhạc, thường chỉ xuất hiện khi tác phẩm yêu cầu, đa số để chơi một đoạn solo mơ màng duy nhất.",
+  "range_vi": "Từ G3 (nốt Sol dưới đô giữa) đến G6, cộng thêm quãng altissimo lên tới D♭7 (đã kiểm chứng qua Wikipedia).",
+  "repertoire_vi": [
+   {
+    "composer": "Maurice Ravel",
+    "title": "Daphnis et Chloé (solo sáo alto)"
+   },
+   {
+    "composer": "Igor Stravinsky",
+    "title": "The Rite of Spring"
+   },
+   {
+    "composer": "Gustav Holst",
+    "title": "The Planets"
+   },
+   {
+    "composer": "Maurice Ravel",
+    "title": "Boléro"
+   }
+  ],
+  "sound": "Âm trầm và ấm hơn flute thường, mềm, mượt và mơ màng, như tiếng hát trầm giữa không gian, rất hợp đoạn nhạc lãng mạn. Quãng trầm của sáo alto đặc biệt đầy đặn và vang.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Alto_flute",
+   "https://en.wikipedia.org/wiki/Western_concert_flute"
+  ],
+  "techniques_vi": [
+   {
+    "description": "Rung nhẹ có kiểm soát như trên sáo thường, đặc biệt biểu cảm ở quãng trầm.",
+    "name": "Vibrato"
+   },
+   {
+    "description": "Chơi liền mạch, dài hơi để khoe quãng trầm hát được của sáo alto.",
+    "name": "Legato phrasing"
+   },
+   {
+    "description": "Rung lưỡi tạo hiệu ứng rung rền, dùng tiết chế.",
+    "name": "Flutter-tonguing"
+   },
+   {
+    "description": "Quản lý hơi thở cẩn thận vì ống lớn cần nhiều hơi hơn sáo C rất nhiều.",
+    "name": "Kiểm soát hơi thở (breath control)"
+   }
+  ],
+  "use_when": "Dùng cho cảnh mơ màng, lãng mạn, nhạc phim nhẹ nhàng, hoặc khi cần tiếng sáo trầm, ấm mà vẫn bay bổng. Sáo alto hợp với không khí trăng, hoài niệm và chất thơ.",
+  "variants_vi": "Sáo alto thường ở giọng G; flûte d'amour (giọng A♭ hoặc A) là họ hàng hiếm hơn, cao hơn một chút. Sáo bass là thành viên thấp hơn tiếp theo trong họ."
+ }
+]

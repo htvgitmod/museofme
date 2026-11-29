@@ -1,0 +1,3171 @@
+[
+ {
+  "id": "I033",
+  "name_vi": "Trống drums",
+  "name_en": "drums",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "năng lượng",
+   "sôi động",
+   "mạnh mẽ"
+  ],
+  "example_piece": "In the Air Tonight, Phil Collins",
+  "sound": "Âm mạnh, chắc và đầy năng lượng, giữ nhịp cho cả ban nhạc. Tiếng bass trầm và nặng như nhịp tim, snare sắc và giòn, cymbal chói và ngân dài. Bộ trống có thể chơi từ nhẹ nhàng, thủ thỉ trong ballad đến dồn dập, bùng nổ trong rock.",
+  "orchestra_position": "Không thuộc dàn giao hưởng cổ điển; trong ban nhạc rock, pop, jazz, tay trống thường ngồi phía sau cùng, ở trung tâm, để nhìn được cả ban nhạc. Trong dàn nhạc giao hưởng, vị trí tương ứng là bộ gõ ở hàng cuối cùng, phía sau dàn nhạc.",
+  "use_when": "Dùng khi video cần nhịp mạnh, năng lượng cao, chuyển cảnh nhanh, hoặc đoạn cao trào cần trống dồn dập. Cũng dùng cho vlog, nhạc nền thể thao, trailer và bất cứ cảnh nào cần cảm giác tiến về phía trước, đầy sức sống.",
+  "description_vi": "Trống drums, thường gọi là drum kit hay drum set, là một bộ gồm nhiều trống và chũm chọe được một người chơi cùng lúc, gồm trống bass (kick), trống snare, các tom-tom, hi-hat và cymbal. Bộ trống hiện đại hình thành từ cuối thế kỷ 19 trong các dàn nhạc sân khấu, rồi định hình vào thập niên 1920 ở New Orleans khi pedal trống bass và hi-hat ra đời, cho phép một người dùng cả tay lẫn chân. Từ đó drum kit trở thành trái tim nhịp điệu của jazz, rock, pop và hầu hết nhạc nhẹ hiện đại.",
+  "how_it_works_vi": "Người chơi ngồi sau bộ trống, dùng hai dùi gõ snare, tom và cymbal bằng tay, đồng thời đạp pedal bằng chân để đánh trống bass và đóng mở hi-hat. Mỗi trống cho một âm khác nhau: snare sắc và giòn, bass trầm và nặng, tom vang theo cao độ, cymbal chói và ngân. Người chơi phối hợp cả bốn chi để tạo groove, fill và điểm nhấn.",
+  "range_vi": "Không có cao độ cố định: các trống và cymbal trong bộ trống là nhạc cụ gõ không định âm (unpitched), chỉ khác nhau về độ cao tương đối và âm sắc, không lên nốt chuẩn như piano hay marimba.",
+  "techniques_vi": [
+   {
+    "name": "Groove / giữ nhịp",
+    "description": "Chơi pattern lặp ổn định trên hi-hat, snare và bass để giữ nhịp cho cả ban nhạc."
+   },
+   {
+    "name": "Fill",
+    "description": "Đoạn chạy nhanh qua các tom để chuyển đoạn hoặc kết câu nhạc."
+   },
+   {
+    "name": "Rimshot",
+    "description": "Gõ dùi đồng thời vào mặt trống và vành snare để tạo tiếng sắc, đanh."
+   },
+   {
+    "name": "Chơi bằng chổi (brushes)",
+    "description": "Dùng chổi quét mặt snare thay vì dùi, cho âm mềm, thường dùng trong jazz ballad."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "John Bonham",
+    "note": "Tay trống Led Zeppelin, được nhiều bảng xếp hạng coi là tay trống rock vĩ đại nhất."
+   },
+   {
+    "name": "Neil Peart",
+    "note": "Tay trống kiêm người viết lời của Rush, nổi tiếng với bộ trống lớn và kỹ thuật phức tạp."
+   },
+   {
+    "name": "Buddy Rich",
+    "note": "Huyền thoại big band, nổi tiếng với tốc độ và solo trống trên snare."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "In the Air Tonight",
+    "composer": "Phil Collins"
+   },
+   {
+    "title": "When the Levee Breaks",
+    "composer": "Led Zeppelin"
+   },
+   {
+    "title": "Tom Sawyer",
+    "composer": "Rush"
+   },
+   {
+    "title": "Sing, Sing, Sing",
+    "composer": "Benny Goodman (solo trống của Gene Krupa)"
+   },
+   {
+    "title": "Take Five",
+    "composer": "Dave Brubeck Quartet"
+   }
+  ],
+  "variants_vi": "Bộ 4 trống (bass, snare, 1 tom treo, 1 floor tom) là chuẩn phổ biến; ngoài ra có bộ jazz nhỏ, bộ rock/metal lớn với 2 trống bass, bộ trống điện tử và bộ trống Cajón kết hợp.",
+  "difficulty_vi": "Cơ bản: dễ làm quen, vài buổi đã gõ được nhịp đơn giản; chơi tốt cần phối hợp 4 chi nên ở mức trung bình. (Ước lượng chung, không phải số giờ chính xác.)",
+  "learning_note_vi": "Người mới nên bắt đầu với nhịp rock cơ bản (bass-snare-hi-hat) và luyện rudiment trên snare trước khi ghép cả bộ; cần tai nghe bảo vệ khi tập trống acoustic vì âm lượng lớn.",
+  "source_urls": [
+   "https://www.daviddarling.info/encyclopedia_of_music/D/drum-kit.html",
+   "https://makedrums.com/best-drummers-of-all-time"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Drum_kit.jpg/960px-Drum_kit.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Drum_kit.jpg",
+    "caption_vi": "Một bộ trống drums đầy đủ",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Drum Kit",
+   "family": "Percussion",
+   "description": "The drum kit, or drum set, is a collection of drums and cymbals played by one person: a bass (kick) drum, a snare drum, tom-toms, a hi-hat and cymbals. The modern kit grew out of late-19th-century theatre pit bands and took shape in 1920s New Orleans, when the bass-drum pedal and hi-hat let one player use hands and feet together. Since then it has become the rhythmic heart of jazz, rock, pop and most modern popular music.",
+   "how_it_works": "The player sits behind the kit, striking the snare, toms and cymbals with two sticks while foot pedals play the bass drum and open and close the hi-hat. Each drum has its own voice: the snare is sharp and crisp, the bass is deep and heavy, the toms sing at different pitches, and the cymbals are bright and sustaining. Coordinating all four limbs creates grooves, fills and accents.",
+   "range": "No fixed pitch: the drums and cymbals of a kit are unpitched percussion, differing in relative height and timbre rather than sounding definite notes like a piano or marimba.",
+   "techniques": [
+    {
+     "name": "Groove / timekeeping",
+     "description": "Playing a steady repeated pattern on hi-hat, snare and bass to hold the beat for the whole band."
+    },
+    {
+     "name": "Fill",
+     "description": "A quick run across the toms to move between sections or end a phrase."
+    },
+    {
+     "name": "Rimshot",
+     "description": "Striking the drumhead and the snare rim at the same time for a sharp, cracking sound."
+    },
+    {
+     "name": "Brush playing",
+     "description": "Sweeping brushes across the snare instead of sticks, for a soft sound often used in jazz ballads."
+    }
+   ],
+   "sound": "Powerful, solid and full of energy, holding the beat for the whole band. The bass is deep and heavy like a heartbeat, the snare is sharp and crisp, and the cymbals are bright and sustaining. A kit can whisper in a ballad or explode in a rock climax.",
+   "orchestra_position": "Not part of the classical symphony orchestra; in rock, pop and jazz bands the drummer usually sits at the back, in the centre, where the whole band can be seen. In a symphony orchestra the equivalent place is the percussion section at the very back.",
+   "use_when": "Use when a video needs a strong beat, high energy, fast cuts, or a climax driven by drums. It also suits vlogs, sports soundtracks, trailers and any scene that needs a feeling of moving forward.",
+   "difficulty": "Beginner: easy to start, with a simple beat possible after a few sessions; playing well needs four-limb coordination, so it is intermediate level. (A general estimate, not an exact number of hours.)",
+   "learning_note": "Beginners should start with a basic rock beat (bass-snare-hi-hat) and practise snare rudiments before combining the whole kit; wear hearing protection when practising an acoustic kit because it is loud.",
+   "famous_players": [
+    {
+     "name": "John Bonham",
+     "note": "Led Zeppelin's drummer, often ranked the greatest rock drummer of all time."
+    },
+    {
+     "name": "Neil Peart",
+     "note": "Rush's drummer and lyricist, famous for huge kits and complex technique."
+    },
+    {
+     "name": "Buddy Rich",
+     "note": "Big-band legend, famous for speed and snare-drum solos."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "In the Air Tonight",
+     "composer": "Phil Collins"
+    },
+    {
+     "title": "When the Levee Breaks",
+     "composer": "Led Zeppelin"
+    },
+    {
+     "title": "Tom Sawyer",
+     "composer": "Rush"
+    },
+    {
+     "title": "Sing, Sing, Sing",
+     "composer": "Benny Goodman (Gene Krupa drum solo)"
+    },
+    {
+     "title": "Take Five",
+     "composer": "Dave Brubeck Quartet"
+    }
+   ],
+   "variants": "The common four-piece kit (bass, snare, one rack tom, one floor tom); also jazz kits, large rock/metal kits with two bass drums, electronic kits and cajón-based kits.",
+   "mood": [
+    "energetic",
+    "lively",
+    "powerful"
+   ]
+  }
+ },
+ {
+  "id": "I034",
+  "name_vi": "Timpani",
+  "name_en": "timpani",
+  "family": "Gõ",
+  "level": "trung_cap",
+  "mood": [
+   "hùng tráng",
+   "hồi hộp",
+   "kịch tính"
+  ],
+  "example_piece": "Also sprach Zarathustra, Richard Strauss (đoạn mở đầu)",
+  "sound": "Âm trầm, vang và hùng tráng, từng tiếng như sấm rền lan khắp phòng hòa nhạc. Nhờ có cao độ rõ ràng, timpani vừa tạo nhịp vừa tạo hòa âm trầm, làm nền cho kèn đồng và dây. Khi roll nhẹ, tiếng timpani có thể thì thầm đầy hồi hộp; khi đánh mạnh, nó rung chuyển cả dàn nhạc.",
+  "orchestra_position": "Hàng cuối cùng, trung tâm, phía sau dàn nhạc, là trung tâm của bộ gõ trong dàn giao hưởng. Vị trí này giúp tiếng trống trầm lan đều và người chơi nhìn rõ nhạc trưởng.",
+  "use_when": "Dùng cho trailer, mở đầu hoành tráng, cảnh hồi hộp, hoặc khi cần tiếng trống trầm vang tạo kịch tính. Rất hợp với cảnh chiến trận, nghi lễ, hoặc khoảnh khắc một nhân vật quan trọng xuất hiện.",
+  "description_vi": "Timpani, còn gọi là trống định âm hay kettle drum, là những trống lớn có mặt da căng trên một bầu hình chảo, truyền thống làm bằng đồng. Tổ tiên của timpani là trống kỵ binh từ Trung Đông và Trung Á, du nhập châu Âu từ thời Trung cổ, rồi vào dàn nhạc từ thế kỷ 17 và trở thành nhạc cụ gõ định âm chính của dàn giao hưởng vào cuối thế kỷ 18. Timpani hiện đại dùng pedal chân để lên dây nhanh ngay trong lúc chơi.",
+  "how_it_works_vi": "Người chơi gõ mặt trống bằng cặp dùi đầu bọc nỉ, đánh vào vị trí cách vành khoảng một phần tư đến một phần ba đường kính để âm rõ cao độ nhất. Đạp pedal chân sẽ căng hoặc chùng mặt trống, làm cao độ lên hoặc xuống, nên một trống có thể chơi nhiều nốt khác nhau trong một bản nhạc.",
+  "range_vi": "Mỗi trống thường có dải khoảng một quãng 5 đúng (7 nửa cung). Một bộ 4 trống tiêu chuẩn có dải gộp khoảng D2–A3; trống nhỏ (piccolo timpani) có thể lên cao hơn. (Theo nguồn đã kiểm chứng.)",
+  "techniques_vi": [
+   {
+    "name": "Timpani roll",
+    "description": "Lăn dùi nhanh luân phiên hai tay để tạo âm ngân dài, liền mạch."
+   },
+   {
+    "name": "Lên dây bằng pedal (pedal glissando)",
+    "description": "Đổi cao độ trong lúc gõ, tạo hiệu ứng trượt nốt đặc trưng."
+   },
+   {
+    "name": "Chơi pianissimo / fortissimo",
+    "description": "Điều chỉnh lực gõ để tạo tiếng sấm rền rất nhỏ hoặc rất lớn, từ thì thầm đến rung chuyển."
+   },
+   {
+    "name": "Dập âm (dampening)",
+    "description": "Dùng tay hoặc dùi chặn mặt trống để cắt âm đúng lúc, tránh âm ngân lấn sang nốt sau."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "David Herbert",
+    "note": "Nghệ sĩ timpani chính của Chicago Symphony Orchestra, một trong những vị trí timpani danh giá nhất."
+   },
+   {
+    "name": "Jonathan Haas",
+    "note": "Nghệ sĩ timpani nổi tiếng, từng là timpani chính của New York Philharmonic."
+   },
+   {
+    "name": "Saul Goodman",
+    "note": "Nghệ sĩ timpani chính lâu năm của New York Philharmonic, tác giả sách luyện tập timpani được dùng rộng rãi."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Also sprach Zarathustra (đoạn mở đầu)",
+    "composer": "Richard Strauss"
+   },
+   {
+    "title": "Symphony No. 103 'Drumroll'",
+    "composer": "Joseph Haydn"
+   },
+   {
+    "title": "Symphony No. 9",
+    "composer": "Ludwig van Beethoven"
+   },
+   {
+    "title": "Symphonie fantastique",
+    "composer": "Hector Berlioz"
+   },
+   {
+    "title": "The Rite of Spring",
+    "composer": "Igor Stravinsky"
+   }
+  ],
+  "variants_vi": "Bộ thường có 3–5 trống kích cỡ khác nhau (26, 29, 32 inch là phổ biến); có loại pedal timpani hiện đại, loại máy (machine timpani) và loại lên dây bằng tay dùng cho nhạc cổ điển thời kỳ đầu.",
+  "difficulty_vi": "Trung bình đến nâng cao: gõ nhịp thì không khó, nhưng lên dây chính xác bằng tai trong lúc chơi là kỹ năng khó, cần nhiều năm luyện tập. (Ước lượng chung.)",
+  "learning_note_vi": "Người học cần có tai nghe cao độ tốt và luyện lên dây bằng pedal trước khi chơi cùng dàn nhạc; nên bắt đầu với 2 trống, tập roll đều tay và nghe hòa âm với kèn đồng.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Timpani",
+   "https://www.musillection.com/2026/09/timpani-instrument.html"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Timpani.jpg/960px-Timpani.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Timpani.jpg",
+    "caption_vi": "Một bộ timpani trong dàn nhạc",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Timpani",
+   "family": "Percussion",
+   "description": "Timpani, also called kettledrums, are large drums with a skin head stretched over a bowl, traditionally made of copper. Their ancestors were cavalry drums from the Middle East and Central Asia, brought to Europe in the Middle Ages; they entered the orchestra in the 17th century and became its main pitched percussion by the late 18th century. Modern timpani use a foot pedal for fast retuning during a piece.",
+   "how_it_works": "The player strikes the head with a pair of felt-headed mallets, hitting about a quarter to a third of the way in from the rim, where the pitch sounds clearest. Pressing the foot pedal tightens or loosens the whole head, raising or lowering the pitch, so one drum can play many notes in a piece.",
+   "range": "Each drum typically covers about a perfect fifth (seven semitones). A standard set of four has a combined range of about D2–A3; small piccolo timpani can play higher. (From a verified source.)",
+   "techniques": [
+    {
+     "name": "Timpani roll",
+     "description": "Rapid alternating strokes with both hands to make a long, continuous sound."
+    },
+    {
+     "name": "Pedal tuning (pedal glissando)",
+     "description": "Changing pitch while playing, for a sliding-note effect."
+    },
+    {
+     "name": "Pianissimo / fortissimo playing",
+     "description": "Controlling stroke force to make a whisper-quiet rumble or a thunderous crash."
+    },
+    {
+     "name": "Dampening",
+     "description": "Stopping the head with a hand or mallet to cut the sound off at the right moment."
+    }
+   ],
+   "sound": "Deep, resonant and majestic, each stroke like rolling thunder spreading through the concert hall. Because timpani have definite pitch, they provide both rhythm and low harmony, supporting the brass and strings. A soft roll can whisper with suspense; a loud stroke shakes the whole orchestra.",
+   "orchestra_position": "At the very back, in the centre, behind the orchestra — the heart of the percussion section. From there the deep sound spreads evenly and the player can see the conductor clearly.",
+   "use_when": "Use for trailers, grand openings, suspenseful scenes, or whenever a deep, resonant drum sound is needed to create drama. It suits battle scenes, ceremonies, or the entrance of an important character.",
+   "difficulty": "Intermediate to advanced: striking the beat is not hard, but tuning accurately by ear while playing is a difficult skill that takes years of practice. (A general estimate.)",
+   "learning_note": "Learners need a good ear for pitch and should practise pedal tuning before playing with an orchestra; start with two drums, practise even rolls and listen to the harmony with the brass.",
+   "famous_players": [
+    {
+     "name": "David Herbert",
+     "note": "Principal timpanist of the Chicago Symphony Orchestra, one of the most prestigious timpani posts."
+    },
+    {
+     "name": "Jonathan Haas",
+     "note": "Famous timpanist, formerly principal timpani of the New York Philharmonic."
+    },
+    {
+     "name": "Saul Goodman",
+     "note": "Long-serving principal timpanist of the New York Philharmonic and author of a widely used timpani method."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Also sprach Zarathustra (opening)",
+     "composer": "Richard Strauss"
+    },
+    {
+     "title": "Symphony No. 103 'Drumroll'",
+     "composer": "Joseph Haydn"
+    },
+    {
+     "title": "Symphony No. 9",
+     "composer": "Ludwig van Beethoven"
+    },
+    {
+     "title": "Symphonie fantastique",
+     "composer": "Hector Berlioz"
+    },
+    {
+     "title": "The Rite of Spring",
+     "composer": "Igor Stravinsky"
+    }
+   ],
+   "variants": "Sets usually have 3–5 drums of different sizes (26, 29 and 32 inches are common); modern pedal timpani, machine timpani, and hand-tuned drums used for early music.",
+   "mood": [
+    "majestic",
+    "suspenseful",
+    "dramatic"
+   ]
+  }
+ },
+ {
+  "id": "I035",
+  "name_vi": "Trống snare",
+  "name_en": "snare drum",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "kỷ luật",
+   "diễu hành",
+   "căng thẳng"
+  ],
+  "example_piece": "Boléro, Maurice Ravel (nhịp snare drum lặp suốt bản nhạc)",
+  "sound": "Âm sắc, giòn và khô, tiếng lách cách rất rõ nhịp nhờ dây kim loại ở mặt dưới. Tiếng snare nghe như tiếng vỗ tay sắc hoặc tiếng bước chân diễu hành, luôn nổi bật trên nền dàn nhạc dù chơi nhỏ. Khi tắt dây snare, âm trở nên trầm và tròn như tom.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, gần timpani và cymbals. Trong dàn diễu hành, snare đi ở hàng đầu của đội trống; trong bộ trống, snare đặt giữa hai chân người chơi.",
+  "use_when": "Dùng cho video diễu hành, quân đội, hoặc khi cần nhịp sắc, rõ ràng để đẩy nhịp và tạo căng thẳng tăng dần. Tiếng snare lặp đều rất hợp với cảnh tập luyện, hành quân, hoặc đoạn nhạc leo thang.",
+  "description_vi": "Trống snare là trống trụ tròn, hai mặt da, nổi bật nhờ dây kim loại (snares) căng ở mặt dưới, tạo tiếng lách cách đặc trưng. Snare có nguồn gốc từ trống quân đội châu Âu thế kỷ 14–15, dùng để ra hiệu lệnh và giữ nhịp diễu hành, rồi trở thành nhạc cụ không thể thiếu trong dàn nhạc giao hưởng, dàn diễu hành và bộ trống hiện đại.",
+  "how_it_works_vi": "Người chơi gõ mặt trên bằng dùi; khi mặt trống rung, dây kim loại ở mặt dưới rung theo và tạo tiếng sột soạt, sắc và giòn. Một cần gạt (strainer) cho phép bật hoặc tắt dây snare, đổi từ tiếng giòn sang tiếng tom trầm hơn. Lực gõ, vị trí gõ và độ căng dây quyết định âm sắc.",
+  "range_vi": "Không có cao độ cố định: snare là nhạc cụ gõ không định âm, âm của nó được nhận biết bằng độ sắc và độ giòn chứ không phải nốt nhạc cụ thể.",
+  "techniques_vi": [
+   {
+    "name": "Rudiment (single stroke, double stroke, paradiddle)",
+    "description": "Các mẫu gõ cơ bản ghép từ cú đơn, cú kép và đảo tay, là nền tảng của mọi bài snare."
+   },
+   {
+    "name": "Roll",
+    "description": "Lăn dùi nhanh luân phiên để tạo âm ngân liền, dùng nhiều trong diễu hành và giao hưởng."
+   },
+   {
+    "name": "Rimshot",
+    "description": "Gõ đồng thời vào mặt trống và vành để tạo tiếng sắc, đanh, rất to."
+   },
+   {
+    "name": "Flam và drag",
+    "description": "Kỹ thuật gõ phụ nhẹ trước nốt chính, tạo cảm giác nảy và trang trí cho nhịp."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Gene Krupa",
+    "note": "Tay trống Benny Goodman, người đưa solo trống và snare lên vị trí trung tâm trong jazz swing."
+   },
+   {
+    "name": "Buddy Rich",
+    "note": "Bậc thầy snare và big band, nổi tiếng với tốc độ tay và rudiment điêu luyện."
+   },
+   {
+    "name": "Steve Gadd",
+    "note": "Tay trống session huyền thoại, nổi tiếng với kỹ thuật snare tinh tế trong nhiều bản thu pop và jazz."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Boléro (nhịp snare lặp suốt bản nhạc)",
+    "composer": "Maurice Ravel"
+   },
+   {
+    "title": "The Rite of Spring",
+    "composer": "Igor Stravinsky"
+   },
+   {
+    "title": "1812 Overture",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   },
+   {
+    "title": "Stars and Stripes Forever",
+    "composer": "John Philip Sousa"
+   }
+  ],
+  "variants_vi": "Snare dàn nhạc (orchestral), snare diễu hành (marching, thân sâu, âm to), snare bộ trống (kit snare, thường 14 inch), piccolo snare (thân nông, âm cao sắc) và snare dây thép hoặc dây ruột.",
+  "difficulty_vi": "Cơ bản: dễ bắt đầu, là trống đầu tiên người mới học trống thường tập. Chơi rudiment nhanh và đều ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập rudiment chậm, đều tay với metronome trước khi tăng tốc; tư thế cầm dùi đúng giúp tránh mỏi cổ tay khi tập lâu.",
+  "source_urls": [
+   "https://www.daviddarling.info/encyclopedia_of_music/D/drum-kit.html",
+   "https://cajonguide.com/drum-history/"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Snare_Drum.jpg/960px-Snare_Drum.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snare_Drum.jpg",
+    "caption_vi": "Trống snare",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Snare_drum_%28PSF%29.png/960px-Snare_drum_%28PSF%29.png",
+    "credit": "Wikimedia Commons (Pearsons Scrapbook, public domain)",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snare_drum_(PSF).png",
+    "caption_vi": "Sơ đồ cấu tạo trống snare",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Snare Drum",
+   "family": "Percussion",
+   "description": "The snare drum is a cylindrical drum with two heads, distinguished by metal wires (snares) stretched across the bottom head, which give it its characteristic rattling sound. It descends from European military drums of the 14th–15th centuries, used for signals and marching, and became essential in the symphony orchestra, marching bands and the modern drum kit.",
+   "how_it_works": "The player strikes the top head with sticks; as the head vibrates, the wires on the bottom head vibrate too, adding a crisp, rattling sound. A strainer lever switches the snares on or off, changing the sound from crisp to a deeper tom-like tone. Stroke force, striking position and wire tension all shape the sound.",
+   "range": "No fixed pitch: the snare drum is unpitched percussion — it is recognised by its sharpness and crispness, not by a definite note.",
+   "techniques": [
+    {
+     "name": "Rudiments (single stroke, double stroke, paradiddle)",
+     "description": "Basic sticking patterns built from single, double and alternating strokes — the foundation of all snare playing."
+    },
+    {
+     "name": "Roll",
+     "description": "Rapid alternating strokes to make a sustained sound, widely used in marching and orchestral music."
+    },
+    {
+     "name": "Rimshot",
+     "description": "Striking the head and the rim together for a sharp, loud crack."
+    },
+    {
+     "name": "Flam and drag",
+     "description": "A soft grace note just before the main note, giving a bouncing, decorated feel."
+    }
+   ],
+   "sound": "Sharp, crisp and dry, with a clear rattling beat from the wires on the bottom head. It sounds like a sharp clap or marching footsteps, always standing out even when played softly. With the snares off, it sounds deeper and rounder, like a tom.",
+   "orchestra_position": "At the very back, in the percussion section, near the timpani and cymbals. In a marching band the snare leads the drum line; in a drum kit it sits between the player's knees.",
+   "use_when": "Use for parade or military videos, or whenever a sharp, clear beat is needed to drive the rhythm and build tension. A steady snare suits training, marching, or music that climbs towards a climax.",
+   "difficulty": "Beginner: easy to start — the snare is usually the first drum a new drummer learns. Fast, even rudiments are intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise rudiments slowly and evenly with a metronome before speeding up; a correct grip prevents wrist strain during long practice.",
+   "famous_players": [
+    {
+     "name": "Gene Krupa",
+     "note": "Benny Goodman's drummer, who brought drum solos and the snare to the centre of swing jazz."
+    },
+    {
+     "name": "Buddy Rich",
+     "note": "Big-band master, famous for hand speed and brilliant rudiments."
+    },
+    {
+     "name": "Steve Gadd",
+     "note": "Legendary session drummer, famous for refined snare technique on many pop and jazz recordings."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Boléro (snare rhythm repeated throughout)",
+     "composer": "Maurice Ravel"
+    },
+    {
+     "title": "The Rite of Spring",
+     "composer": "Igor Stravinsky"
+    },
+    {
+     "title": "1812 Overture",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "title": "Stars and Stripes Forever",
+     "composer": "John Philip Sousa"
+    }
+   ],
+   "variants": "Orchestral snare, marching snare (deep shell, very loud), drum-kit snare (usually 14 inches), piccolo snare (shallow shell, high and sharp) and snares with steel or gut wires.",
+   "mood": [
+    "disciplined",
+    "marching",
+    "tense"
+   ]
+  }
+ },
+ {
+  "id": "I036",
+  "name_vi": "Cymbals",
+  "name_en": "cymbals",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "chói sáng",
+   "bùng nổ",
+   "kịch tính"
+  ],
+  "example_piece": "1812 Overture, Pyotr Ilyich Tchaikovsky",
+  "sound": "Âm chói, vang và lấp lánh khi va vào nhau, như tiếng sấm sét hoặc ánh chớp xé ngang dàn nhạc. Một cú crash mạnh có thể át cả dàn nhạc trong tích tắc, rồi ngân dần và tan đi. Cymbal treo gõ nhẹ thì cho âm xào xạc, lấp lánh như mưa kim loại.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, gần timpani. Người chơi cymbals thường đứng, để có thể đập hai đĩa mạnh và kiểm soát âm ngân.",
+  "use_when": "Dùng cho điểm nhấn cao trào, kết thúc hoành tráng, hoặc khi cần một tiếng vang chói để đánh dấu khoảnh khắc quan trọng. Cũng dùng trong trailer, cảnh chiến thắng, hoặc đoạn nhạc cần một cú nổ âm thanh đúng nhịp.",
+  "description_vi": "Cymbals là cặp đĩa kim loại, thường làm từ hợp kim đồng thiếc, được gõ vào nhau hoặc gõ bằng dùi để tạo âm. Cymbals có nguồn gốc từ châu Á, du nhập châu Âu qua các ban nhạc Thổ Nhĩ Kỳ, rồi Mozart đưa vào opera 'Die Entführung aus dem Serail' và trở thành nhạc cụ chuẩn của dàn giao hưởng từ cuối thế kỷ 18.",
+  "how_it_works_vi": "Có hai cách chơi chính: crash cymbals — hai đĩa cầm tay đập vào nhau rồi tách ra để âm ngân; và suspended cymbal — một đĩa treo trên giá, gõ bằng dùi hoặc chổi, có thể dập âm bằng tay để cắt tiếng. Độ dày, kích cỡ và hợp kim quyết định âm sáng hay tối, ngân dài hay ngắn.",
+  "range_vi": "Không có cao độ cố định: cymbals là nhạc cụ gõ không định âm, âm của nó là một dải âm sắc chói và ngân chứ không phải một nốt nhạc cụ thể.",
+  "techniques_vi": [
+   {
+    "name": "Crash",
+    "description": "Đập hai đĩa vào nhau rồi tách ra, tạo tiếng nổ chói ở cao trào."
+   },
+   {
+    "name": "Suspended cymbal roll",
+    "description": "Lăn dùi nhanh trên đĩa treo để tạo âm ngân dần to, như sóng dâng."
+   },
+   {
+    "name": "Choke / dập âm",
+    "description": "Ôm đĩa vào người ngay sau cú đập để cắt âm đột ngột, tạo điểm nhấn gọn."
+   },
+   {
+    "name": "Chơi bằng chổi hoặc dùi mềm",
+    "description": "Cho âm nhẹ, xào xạc, thường dùng trong jazz và nhạc nền."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo nổi tiếng thế giới, dùng cymbals và nhiều nhạc cụ gõ trong các buổi độc tấu."
+   },
+   {
+    "name": "Colin Currie",
+    "note": "Nghệ sĩ bộ gõ cổ điển hàng đầu, thường biểu diễn các tác phẩm bộ gõ có cymbals."
+   },
+   {
+    "name": "Gia đình Zildjian",
+    "note": "Dòng họ làm cymbal từ thế kỷ 17, gắn với âm thanh cymbal của jazz và rock hiện đại (ghi chú: nhà sản xuất, không phải nghệ sĩ biểu diễn)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "1812 Overture",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   },
+   {
+    "title": "Also sprach Zarathustra",
+    "composer": "Richard Strauss"
+   },
+   {
+    "title": "Scheherazade",
+    "composer": "Nikolai Rimsky-Korsakov"
+   },
+   {
+    "title": "Symphony No. 9 (đoạn cuối)",
+    "composer": "Ludwig van Beethoven"
+   }
+  ],
+  "variants_vi": "Crash cymbals (cặp đập tay), suspended cymbal (đĩa treo), hi-hat (cặp đĩa trên pedal trong bộ trống), ride và splash cymbal (trong bộ trống), cymbal Trung Quốc (China cymbal, âm sắc lạ).",
+  "difficulty_vi": "Cơ bản: gõ một cú crash đúng nhịp thì dễ; chơi roll đều, kiểm soát độ to và dập âm đúng lúc cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập crash với hai đĩa chạm nhau theo góc xiên, không đập thẳng mặt vào nhau để tránh làm mẻ vành; luôn cầm đĩa chắc tay vì cymbal nặng và dễ trượt.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Orchestral_percussion",
+   "https://promusicvault.com/percussion-instruments/"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2006-07-06_Crash_Zildjian_14.jpg/960px-2006-07-06_Crash_Zildjian_14.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2006-07-06_Crash_Zildjian_14.jpg",
+    "caption_vi": "Cặp crash cymbals",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Cymbals",
+   "family": "Percussion",
+   "description": "Cymbals are a pair of metal discs, usually made of a bronze-tin alloy, struck together or hit with sticks. They come from Asia, reached Europe through Turkish military bands, and Mozart brought them into his opera 'Die Entführung aus dem Serail'; they have been a standard orchestral instrument since the late 18th century.",
+   "how_it_works": "There are two main ways to play: crash cymbals — two hand-held discs clashed together and pulled apart so the sound rings; and the suspended cymbal — one disc hung on a stand, struck with sticks or brushes, and muted by hand to cut the sound. Thickness, size and alloy decide whether the sound is bright or dark, long or short.",
+   "range": "No fixed pitch: cymbals are unpitched percussion — their sound is a bright, shimmering band of overtones, not a definite note.",
+   "techniques": [
+    {
+     "name": "Crash",
+     "description": "Clashing two discs together and apart for a bright explosion at a climax."
+    },
+    {
+     "name": "Suspended cymbal roll",
+     "description": "Rapid rolling on a hanging cymbal to build a swelling, wave-like sound."
+    },
+    {
+     "name": "Choke / dampening",
+     "description": "Hugging the disc to the body right after a crash to cut the sound off abruptly."
+    },
+    {
+     "name": "Brush or soft-mallet playing",
+     "description": "A light, whispering sound, often used in jazz and film scores."
+    }
+   ],
+   "sound": "Bright, ringing and sparkling when clashed, like thunder or a flash of lightning across the orchestra. A strong crash can cover the whole orchestra for a moment, then ring away and fade. A softly struck suspended cymbal shimmers like metallic rain.",
+   "orchestra_position": "At the very back, in the percussion section, near the timpani. Cymbal players usually stand, so they can clash the discs strongly and control the ring.",
+   "use_when": "Use for climaxes, grand endings, or whenever a bright crash is needed to mark an important moment. It also suits trailers, victory scenes, or music that needs one explosive sound on the beat.",
+   "difficulty": "Beginner: striking one crash on the beat is easy; even rolls, dynamic control and muting at the right moment need practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise crashing with the discs meeting at an angle, not flat face to face, to avoid chipping the edge; hold the discs firmly, as cymbals are heavy and can slip.",
+   "famous_players": [
+    {
+     "name": "Evelyn Glennie",
+     "note": "World-famous solo percussionist, using cymbals and many percussion instruments in solo recitals."
+    },
+    {
+     "name": "Colin Currie",
+     "note": "Leading classical percussionist, often performing percussion works that feature cymbals."
+    },
+    {
+     "name": "The Zildjian family",
+     "note": "Cymbal makers since the 17th century, linked to the cymbal sound of modern jazz and rock (note: makers, not performers)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "1812 Overture",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "title": "Also sprach Zarathustra",
+     "composer": "Richard Strauss"
+    },
+    {
+     "title": "Scheherazade",
+     "composer": "Nikolai Rimsky-Korsakov"
+    },
+    {
+     "title": "Symphony No. 9 (finale)",
+     "composer": "Ludwig van Beethoven"
+    }
+   ],
+   "variants": "Crash cymbals (hand-held pair), suspended cymbal (hanging disc), hi-hat (pedal pair in a drum kit), ride and splash cymbals (drum kit), and the China cymbal (with a distinctive trashy sound).",
+   "mood": [
+    "bright",
+    "explosive",
+    "dramatic"
+   ]
+  }
+ },
+ {
+  "id": "I037",
+  "name_vi": "Xylophone",
+  "name_en": "xylophone",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "vui nhộn",
+   "tinh nghịch",
+   "trong trẻo"
+  ],
+  "example_piece": "Fossils (Carnival of the Animals), Camille Saint-Saëns",
+  "sound": "Âm sáng, giòn và trong như tiếng gỗ gõ, nốt cao lanh lảnh và tắt rất nhanh, nghe vui tai và hơi tinh nghịch. Khác với marimba ấm và ngân, xylophone nghe khô, sắc và rõ từng nốt, nên rất hợp với những đoạn chạy nhanh, dí dỏm.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, gần marimba và vibraphone. Trong dàn nhạc, xylophone thường chỉ xuất hiện khi tác phẩm yêu cầu, do một nhạc công bộ gõ kiêm thêm.",
+  "use_when": "Dùng cho video vui nhộn, hoạt hình, nội dung thiếu nhi, hoặc khi cần giai điệu gõ sáng, giòn và lạ tai. Tiếng xylophone cũng rất hợp với cảnh xương khô, ma quái dí dỏm hoặc đoạn nhạc cần điểm nhấn trong trẻo.",
+  "description_vi": "Xylophone là nhạc cụ gõ có thanh gỗ (thường là gỗ hồng sắc rosewood hoặc vật liệu tổng hợp) xếp như phím đàn piano, mỗi thanh có một ống cộng hưởng kim loại bên dưới. Xylophone có nguồn gốc từ châu Phi và Đông Nam Á, du nhập châu Âu vào thế kỷ 19 và trở thành nhạc cụ chuẩn của dàn giao hưởng. So với marimba, thanh xylophone hẹp và dày hơn, cho âm cao, sáng và giòn hơn.",
+  "how_it_works_vi": "Người chơi dùng hai hoặc bốn dùi đầu cứng (cao su hoặc nhựa) gõ lên các thanh gỗ; thanh rung và ống cộng hưởng bên dưới khuếch đại âm. Vì thanh gỗ tắt âm rất nhanh, các đoạn chạy nhanh vẫn rõ từng nốt. Nhạc xylophone thường được viết thấp hơn một quãng 8 so với âm nghe thật.",
+  "range_vi": "Đàn hòa nhạc thường có 3,5–4 quãng tám; âm nghe thật cao hơn nốt viết một quãng 8. (Theo nguồn đã kiểm chứng.)",
+  "techniques_vi": [
+   {
+    "name": "Chơi 2 dùi",
+    "description": "Cách chơi cơ bản cho giai điệu nhanh, rõ từng nốt."
+   },
+   {
+    "name": "Chơi 4 dùi",
+    "description": "Cầm 2 dùi mỗi tay để chơi hợp âm và giai điệu cùng lúc."
+   },
+   {
+    "name": "Roll",
+    "description": "Lăn dùi nhanh trên một thanh để kéo dài âm vốn tắt rất nhanh."
+   },
+   {
+    "name": "Glissando",
+    "description": "Quét dùi nhanh dọc các thanh để tạo hiệu ứng trượt âm vui tai."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Ian Finkel",
+    "note": "Nghệ sĩ xylophone người Mỹ, nổi tiếng với các buổi độc tấu xylophone cổ điển và nhạc nhẹ."
+   },
+   {
+    "name": "Bob Becker",
+    "note": "Nghệ sĩ bộ gõ của nhóm Nexus, nổi tiếng với kỹ thuật mallet và xylophone."
+   },
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, thường biểu diễn xylophone trong chương trình độc tấu."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Fossils (Carnival of the Animals)",
+    "composer": "Camille Saint-Saëns"
+   },
+   {
+    "title": "Danse macabre (tiếng xương khô)",
+    "composer": "Camille Saint-Saëns"
+   },
+   {
+    "title": "The Sorcerer's Apprentice",
+    "composer": "Paul Dukas"
+   },
+   {
+    "title": "Peter and the Wolf",
+    "composer": "Sergei Prokofiev"
+   }
+  ],
+  "variants_vi": "Xylophone hòa nhạc (3,5–4 quãng tám), xylophone diễu hành (marching xylophone / xylorimba mở rộng tới 5 quãng tám), xylophone đồ chơi/giáo dục cho trẻ em với ít thanh hơn.",
+  "difficulty_vi": "Cơ bản đến trung bình: đọc nốt và gõ đúng thanh thì dễ làm quen; chơi nhanh, chính xác và 4 dùi cần luyện tập lâu. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập thang âm và các bài giai điệu đơn giản với 2 dùi, nhìn thanh chứ không nhìn dùi; chọn dùi đầu cứng vừa tay để âm rõ mà không làm đau cổ tay.",
+  "source_urls": [
+   "https://www.tonalics.com/blog/glockenspiel-vs-xylophone-vs-marimba-vs-vibraphone",
+   "https://bandtrainer.net/guides/bells-xylophone-marimba-vibraphone"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Xylophone.jpg/960px-Xylophone.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Xylophone.jpg",
+    "caption_vi": "Đàn xylophone với các thanh gỗ",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nusa-Dua_Bali_Indonesia_Xylophone-player-01.jpg/960px-Nusa-Dua_Bali_Indonesia_Xylophone-player-01.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nusa-Dua_Bali_Indonesia_Xylophone-player-01.jpg",
+    "caption_vi": "Nghệ sĩ đang chơi xylophone ở Bali",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Xylophone",
+   "family": "Percussion",
+   "description": "The xylophone is a percussion instrument with wooden bars (usually rosewood or a synthetic material) laid out like a piano keyboard, each bar with a metal resonator tube below. It comes from Africa and Southeast Asia, reached Europe in the 19th century and became a standard orchestral instrument. Compared with the marimba, its bars are narrower and thicker, giving a higher, brighter and crisper sound.",
+   "how_it_works": "The player strikes the wooden bars with two or four hard-headed mallets (rubber or plastic); the bar vibrates and the resonator below amplifies it. Because wooden bars stop sounding very quickly, fast passages stay clear, note by note. Xylophone music is usually written an octave lower than it sounds.",
+   "range": "Concert instruments usually have 3.5–4 octaves; the sounding pitch is an octave higher than written. (From a verified source.)",
+   "techniques": [
+    {
+     "name": "Two-mallet playing",
+     "description": "The basic way to play fast, clear melodies."
+    },
+    {
+     "name": "Four-mallet playing",
+     "description": "Holding two mallets in each hand to play chords and melody together."
+    },
+    {
+     "name": "Roll",
+     "description": "Rapid rolling on one bar to sustain a sound that would otherwise die away very fast."
+    },
+    {
+     "name": "Glissando",
+     "description": "Sweeping a mallet quickly along the bars for a sliding, playful effect."
+    }
+   ],
+   "sound": "Bright, crisp and clear like struck wood, with high, ringing notes that die away very fast — cheerful and slightly mischievous. Unlike the warm, sustaining marimba, the xylophone sounds dry, sharp and precise, so it suits fast, witty passages.",
+   "orchestra_position": "At the very back, in the percussion section, near the marimba and vibraphone. In the orchestra the xylophone usually appears only when a work calls for it, played by a percussionist doubling on it.",
+   "use_when": "Use for funny, animated or children's videos, or whenever a bright, crisp, unusual tuned-percussion melody is needed. The xylophone also suits rattling-bones scenes, playful spooks, or music needing a clear, sparkling accent.",
+   "difficulty": "Beginner to intermediate: reading notes and striking the right bar is easy to learn; fast, accurate playing and four mallets need longer practice. (A general estimate.)",
+   "learning_note": "Beginners should practise scales and simple melodies with two mallets, watching the bars rather than the mallets; choose medium-hard mallets so the sound is clear without straining the wrist.",
+   "famous_players": [
+    {
+     "name": "Ian Finkel",
+     "note": "American xylophone artist, known for classical and light-music xylophone recitals."
+    },
+    {
+     "name": "Bob Becker",
+     "note": "Percussionist of the Nexus ensemble, known for mallet and xylophone technique."
+    },
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, often performing on xylophone in solo recitals."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Fossils (Carnival of the Animals)",
+     "composer": "Camille Saint-Saëns"
+    },
+    {
+     "title": "Danse macabre (the rattling bones)",
+     "composer": "Camille Saint-Saëns"
+    },
+    {
+     "title": "The Sorcerer's Apprentice",
+     "composer": "Paul Dukas"
+    },
+    {
+     "title": "Peter and the Wolf",
+     "composer": "Sergei Prokofiev"
+    }
+   ],
+   "variants": "Concert xylophone (3.5–4 octaves), marching xylophone / xylorimba (extended to 5 octaves), and small educational xylophones for children with fewer bars.",
+   "mood": [
+    "playful",
+    "mischievous",
+    "clear"
+   ]
+  }
+ },
+ {
+  "id": "I038",
+  "name_vi": "Marimba",
+  "name_en": "marimba",
+  "family": "Gõ",
+  "level": "trung_cap",
+  "mood": [
+   "ấm áp",
+   "mượt mà",
+   "trữ tình"
+  ],
+  "example_piece": "Concerto for Marimba and String Orchestra, Ney Rosauro",
+  "sound": "Âm ấm, tròn và vang hơn xylophone, trầm và mượt, nghe vừa sang vừa gần gũi. Tiếng marimba ngân vừa đủ để giai điệu liền mạch nhưng vẫn rõ từng nốt, giống như tiếng gỗ ấm được đánh bóng. Đây là giọng gõ trữ tình nhất trong họ nhạc cụ gõ có thanh.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc; thường chỉ xuất hiện khi tác phẩm yêu cầu. Trong nhạc thính phòng và độc tấu, marimba thường đứng một mình ở trung tâm sân khấu.",
+  "use_when": "Dùng cho video cần giai điệu gõ ấm, sang, hoặc nhạc nền nhẹ nhàng mà vẫn có nhịp rõ. Rất hợp với cảnh hoàng hôn, du lịch, phim tài liệu thiên nhiên, hoặc đoạn nhạc cần cảm giác ấm áp, mượt mà.",
+  "description_vi": "Marimba là nhạc cụ gõ có thanh gỗ rộng và mỏng (thường là gỗ hồng sắc rosewood), xếp như phím piano, với ống cộng hưởng dài bên dưới mỗi thanh. Marimba có nguồn gốc từ châu Phi, phát triển mạnh ở Guatemala và Mexico, nơi nó trở thành nhạc cụ quốc gia, rồi lan sang Mỹ và châu Âu từ đầu thế kỷ 20. So với xylophone, marimba trầm hơn, ấm hơn và ngân lâu hơn.",
+  "how_it_works_vi": "Người chơi dùng dùi đầu bọc sợi (yarn) gõ lên thanh gỗ; thanh rung, ống cộng hưởng khuếch đại và kéo dài âm. Marimba thường được chơi bằng 2 hoặc 4 dùi, cho phép chơi cả giai điệu lẫn hợp âm. Nhạc marimba được viết đúng cao độ nghe thật, không dịch quãng 8 như xylophone.",
+  "range_vi": "Đàn hòa nhạc thường có 4,3 hoặc 5 quãng tám; đàn 4 quãng tám có dải khoảng C3–C7. (Theo nguồn đã kiểm chứng.)",
+  "techniques_vi": [
+   {
+    "name": "Chơi 4 dùi",
+    "description": "Kỹ thuật đặc trưng: cầm 2 dùi mỗi tay để chơi hợp âm, giai điệu và bass cùng lúc."
+   },
+   {
+    "name": "Roll",
+    "description": "Lăn dùi để kéo dài âm, tạo cảm giác ngân như dây đàn."
+   },
+   {
+    "name": "Dead stroke",
+    "description": "Gõ rồi giữ dùi trên thanh để dập âm, tạo tiếng khô, gọn."
+   },
+   {
+    "name": "Chơi bằng dùi mềm / cứng",
+    "description": "Đổi loại dùi để thay đổi âm sắc từ ấm, tối sang sáng, rõ."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Keiko Abe",
+    "note": "Nghệ sĩ marimba người Nhật, người có công lớn đưa marimba 5 quãng tám và kỹ thuật 4 dùi vào nhạc cổ điển."
+   },
+   {
+    "name": "Ney Rosauro",
+    "note": "Nhà soạn nhạc kiêm nghệ sĩ marimba người Brazil, tác giả concerto marimba nổi tiếng nhất."
+   },
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, thường biểu diễn marimba trong các buổi hòa nhạc."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Concerto for Marimba and String Orchestra",
+    "composer": "Ney Rosauro"
+   },
+   {
+    "title": "Marimba Spiritual",
+    "composer": "Minoru Miki"
+   },
+   {
+    "title": "Two Mexican Dances",
+    "composer": "Gordon Stout"
+   },
+   {
+    "title": "Yellow After the Rain",
+    "composer": "Mitchell Peters"
+   }
+  ],
+  "variants_vi": "Marimba hòa nhạc 4,3 và 5 quãng tám; marimba Guatemala truyền thống (marimba grande, chơi bởi nhiều người cùng lúc); marimba diễu hành và marimba bass (âm trầm, thanh rất lớn).",
+  "difficulty_vi": "Trung bình: chơi 2 dùi thì dễ làm quen, nhưng chơi 4 dùi và điều khiển hợp âm cần luyện tập lâu, ở mức trung bình đến nâng cao. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập 2 dùi trước, học thang âm và hợp âm cơ bản; khi chuyển sang 4 dùi cần tập riêng cách cầm (grip) và độc lập hai tay, vì đây là kỹ năng khó nhất của marimba.",
+  "source_urls": [
+   "https://www.tonalics.com/blog/glockenspiel-vs-xylophone-vs-marimba-vs-vibraphone",
+   "https://www.bonopercussion.com/blog/marimba-vs-xylophone"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Marimba.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marimba.jpg",
+    "caption_vi": "Đàn marimba",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marimba-Antonko-AMC12.jpg/960px-Marimba-Antonko-AMC12.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Marimba-Antonko-AMC12.jpg",
+    "caption_vi": "Đàn marimba hòa nhạc",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Marimba",
+   "family": "Percussion",
+   "description": "The marimba is a percussion instrument with wide, thin wooden bars (usually rosewood) laid out like a piano keyboard, with long resonator tubes below each bar. It comes from Africa, developed strongly in Guatemala and Mexico, where it became a national instrument, and spread to the USA and Europe from the early 20th century. Compared with the xylophone, it is lower, warmer and more sustaining.",
+   "how_it_works": "The player strikes the wooden bars with yarn-wrapped mallets; the bar vibrates and the resonator amplifies and lengthens the sound. The marimba is usually played with two or four mallets, allowing melody and harmony together. Marimba music is written at sounding pitch, unlike the xylophone, which is transposed by an octave.",
+   "range": "Concert instruments usually have 4.3 or 5 octaves; a 4-octave instrument covers about C3–C7. (From a verified source.)",
+   "techniques": [
+    {
+     "name": "Four-mallet playing",
+     "description": "The signature technique: two mallets in each hand to play chords, melody and bass together."
+    },
+    {
+     "name": "Roll",
+     "description": "Rolling the mallets to sustain a note, making it sing like a string instrument."
+    },
+    {
+     "name": "Dead stroke",
+     "description": "Striking and leaving the mallet on the bar to mute it, for a dry, short sound."
+    },
+    {
+     "name": "Soft / hard mallets",
+     "description": "Changing mallet hardness to shift the tone from warm and dark to bright and clear."
+    }
+   ],
+   "sound": "Warm, round and resonant — deeper and smoother than the xylophone, both elegant and approachable. Marimba notes sustain just long enough for melodies to flow while staying clear, like polished warm wood. It is the most lyrical voice among the barred percussion instruments.",
+   "orchestra_position": "At the very back, in the percussion section; it usually appears only when a work calls for it. In chamber music and solo recitals the marimba often stands alone at the centre of the stage.",
+   "use_when": "Use for videos needing a warm, elegant tuned-percussion melody, or gentle background music that still has a clear beat. It suits sunsets, travel, nature documentaries, or music that needs a warm, smooth feeling.",
+   "difficulty": "Intermediate: two-mallet playing is easy to learn, but four-mallet playing and chord control need long practice, at intermediate to advanced level. (A general estimate.)",
+   "learning_note": "Beginners should start with two mallets, learning scales and basic chords; moving to four mallets needs separate practice of the grip and hand independence, the hardest marimba skill.",
+   "famous_players": [
+    {
+     "name": "Keiko Abe",
+     "note": "Japanese marimba artist, who did much to bring the five-octave marimba and four-mallet technique into classical music."
+    },
+    {
+     "name": "Ney Rosauro",
+     "note": "Brazilian composer and marimba player, author of the most famous marimba concerto."
+    },
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, often performing on marimba in concert."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Concerto for Marimba and String Orchestra",
+     "composer": "Ney Rosauro"
+    },
+    {
+     "title": "Marimba Spiritual",
+     "composer": "Minoru Miki"
+    },
+    {
+     "title": "Two Mexican Dances",
+     "composer": "Gordon Stout"
+    },
+    {
+     "title": "Yellow After the Rain",
+     "composer": "Mitchell Peters"
+    }
+   ],
+   "variants": "Concert marimbas of 4.3 and 5 octaves; the traditional Guatemalan marimba grande, played by several people at once; marching marimbas and bass marimbas (very large, low bars).",
+   "mood": [
+    "warm",
+    "smooth",
+    "lyrical"
+   ]
+  }
+ },
+ {
+  "id": "I039",
+  "name_vi": "Vibraphone",
+  "name_en": "vibraphone",
+  "family": "Gõ",
+  "level": "trung_cap",
+  "mood": [
+   "mơ màng",
+   "mát lạnh",
+   "jazz nhẹ"
+  ],
+  "example_piece": "Bags' Groove, Milt Jackson",
+  "sound": "Âm trong, ngân dài và rung nhẹ như mơ, nghe mát và lấp lánh nhờ hiệu ứng vibrato của motor. Tiếng vibraphone vừa có độ trong của kim loại, vừa có độ ấm của jazz, khác hẳn xylophone khô giòn và marimba ấm gỗ. Khi tắt motor, âm trở nên phẳng và trong như chuông kim loại.",
+  "orchestra_position": "Không thuộc biên chế chuẩn dàn giao hưởng, dùng trong nhạc jazz, nhạc phim và nhạc đương đại; khi xuất hiện trong dàn nhạc thì ở hàng bộ gõ phía sau. Trong ban nhạc jazz, vibraphone thường đứng phía trước, ngang hàng với piano.",
+  "use_when": "Dùng cho video đêm, jazz nhẹ, không gian mơ màng, hoặc khi cần âm thanh ngân dài, mát và thư giãn. Rất hợp với quán cà phê, phim noir, cảnh mưa đêm, hoặc nhạc nền cần cảm giác sang và mơ màng.",
+  "description_vi": "Vibraphone, còn gọi là vibes hay vibraharp, là nhạc cụ gõ có thanh kim loại nhôm xếp như phím piano, mỗi thanh có một ống cộng hưởng với đĩa xoay bên trong. Vibraphone được Herman Winterhoff ở hãng Leedy (Mỹ) phát triển khoảng năm 1916, hoàn thiện với motor điện năm 1921, rồi trở thành giọng solo đặc trưng của jazz từ thập niên 1930 nhờ Lionel Hampton.",
+  "how_it_works_vi": "Người chơi dùng dùi đầu bọc sợi gõ lên thanh nhôm; ống cộng hưởng khuếch đại âm, còn motor điện xoay các đĩa trong ống để tạo hiệu ứng rung (vibrato/tremolo) đặc trưng. Một pedal chân như pedal piano điều khiển thanh chặn âm: đạp xuống thì âm ngân dài vài giây, nhả ra thì âm tắt ngay.",
+  "range_vi": "Đàn chuẩn có dải 3 quãng tám, từ F3 đến F6; có loại 3,5 và 4 quãng tám. (Theo Wikipedia, đã kiểm chứng.)",
+  "techniques_vi": [
+   {
+    "name": "Chơi 4 dùi (Burton grip)",
+    "description": "Cầm 2 dùi mỗi tay theo cách của Gary Burton để chơi hợp âm jazz."
+   },
+   {
+    "name": "Điều khiển pedal chặn âm",
+    "description": "Đạp và nhả pedal đúng lúc để âm ngân hoặc tắt, tạo câu nhạc rõ ràng."
+   },
+   {
+    "name": "Chỉnh tốc độ motor",
+    "description": "Thay đổi tốc độ đĩa xoay để vibrato chậm mơ màng hoặc nhanh dồn dập."
+   },
+   {
+    "name": "Chơi 2 dùi giai điệu",
+    "description": "Chơi giai điệu đơn với 2 dùi, thường dùng trong các đoạn solo nhanh."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Lionel Hampton",
+    "note": "Người đưa vibraphone vào jazz, solo đầu tiên nổi tiếng trong bản thu 'Memories of You' với Louis Armstrong năm 1930."
+   },
+   {
+    "name": "Milt Jackson",
+    "note": "Nghệ sĩ vibraphone của Modern Jazz Quartet, giọng vibes ấm và bluesy đặc trưng."
+   },
+   {
+    "name": "Gary Burton",
+    "note": "Nghệ sĩ vibraphone jazz hiện đại, người sáng tạo cách cầm 4 dùi mang tên ông (Burton grip)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Bags' Groove",
+    "composer": "Milt Jackson / Modern Jazz Quartet"
+   },
+   {
+    "title": "Memories of You (với Louis Armstrong)",
+    "composer": "Lionel Hampton"
+   },
+   {
+    "title": "Django",
+    "composer": "Modern Jazz Quartet"
+   },
+   {
+    "title": "Crystal Silence",
+    "composer": "Chick Corea và Gary Burton"
+   },
+   {
+    "title": "Stardust",
+    "composer": "Lionel Hampton"
+   }
+  ],
+  "variants_vi": "Vibraphone chuẩn 3 quãng tám; loại 3,5 và 4 quãng tám cho nhạc cổ điển; loại không motor (chơi như marimba kim loại) ít gặp hơn.",
+  "difficulty_vi": "Trung bình: gõ giai điệu 2 dùi thì dễ làm quen, nhưng chơi 4 dùi, điều khiển pedal và motor cùng lúc cần luyện tập lâu. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập 2 dùi và pedal trước, nghe rõ khi nào âm cần ngân và khi nào cần tắt; chỉ chuyển sang 4 dùi khi đã vững thang âm và hợp âm jazz cơ bản.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Vibraharp",
+   "https://worldinstruments.org/instruments/vibraphone/"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Vibraphone.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vibraphone.jpg",
+    "caption_vi": "Đàn vibraphone với các thanh kim loại",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vibraphone_Resonators.jpg/960px-Vibraphone_Resonators.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vibraphone_Resonators.jpg",
+    "caption_vi": "Ống cộng hưởng của vibraphone",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Vibraphone",
+   "family": "Percussion",
+   "description": "The vibraphone, also called vibes or vibraharp, is a percussion instrument with aluminium bars laid out like a piano keyboard, each bar over a resonator tube with a rotating disc inside. It was developed around 1916 by Herman Winterhoff at the Leedy company in the USA, completed with an electric motor in 1921, and became a defining solo voice of jazz from the 1930s thanks to Lionel Hampton.",
+   "how_it_works": "The player strikes the aluminium bars with yarn-wrapped mallets; the resonators amplify the sound, while an electric motor spins discs in the tubes to create the instrument's signature vibrato/tremolo. A foot pedal like a piano's controls a damper bar: pedal down lets notes ring for several seconds, pedal up mutes them at once.",
+   "range": "The standard instrument has 3 octaves, from F3 to F6; 3.5- and 4-octave models exist. (From Wikipedia, verified.)",
+   "techniques": [
+    {
+     "name": "Four-mallet playing (Burton grip)",
+     "description": "Holding two mallets in each hand in Gary Burton's grip to play jazz chords."
+    },
+    {
+     "name": "Damper-pedal control",
+     "description": "Pressing and releasing the pedal at the right moment to let notes ring or stop, keeping phrases clear."
+    },
+    {
+     "name": "Motor-speed control",
+     "description": "Changing the disc speed for a slow, dreamy shimmer or a fast pulse."
+    },
+    {
+     "name": "Two-mallet melody playing",
+     "description": "Playing single-line melodies with two mallets, often used in fast solos."
+    }
+   ],
+   "sound": "Clear, long-sustaining and gently pulsing, like a dream — cool and sparkling thanks to the motor vibrato. The vibraphone has both the clarity of metal and the warmth of jazz, quite different from the dry xylophone and the woody marimba. With the motor off, it sounds flat and clear like a metal bell.",
+   "orchestra_position": "Not a standard member of the symphony orchestra; used in jazz, film music and contemporary music, and when it appears in an orchestra it sits in the percussion section at the back. In a jazz band the vibraphone often stands at the front, beside the piano.",
+   "use_when": "Use for night-time videos, light jazz, dreamy spaces, or whenever a long-sustaining, cool and relaxing sound is needed. It suits cafés, film noir, rainy nights, or background music that needs an elegant, dreamy feeling.",
+   "difficulty": "Intermediate: two-mallet melody playing is easy to learn, but four-mallet playing plus pedal and motor control together need long practice. (A general estimate.)",
+   "learning_note": "Beginners should practise two mallets and the pedal first, hearing clearly when notes should ring and when they should stop; move to four mallets only once scales and basic jazz chords are secure.",
+   "famous_players": [
+    {
+     "name": "Lionel Hampton",
+     "note": "The player who brought the vibraphone into jazz, with the first famous solo on 'Memories of You' with Louis Armstrong in 1930."
+    },
+    {
+     "name": "Milt Jackson",
+     "note": "Vibraphonist of the Modern Jazz Quartet, with a warm, bluesy vibes voice."
+    },
+    {
+     "name": "Gary Burton",
+     "note": "Modern jazz vibraphonist who created the four-mallet grip named after him (Burton grip)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Bags' Groove",
+     "composer": "Milt Jackson / Modern Jazz Quartet"
+    },
+    {
+     "title": "Memories of You (with Louis Armstrong)",
+     "composer": "Lionel Hampton"
+    },
+    {
+     "title": "Django",
+     "composer": "Modern Jazz Quartet"
+    },
+    {
+     "title": "Crystal Silence",
+     "composer": "Chick Corea and Gary Burton"
+    },
+    {
+     "title": "Stardust",
+     "composer": "Lionel Hampton"
+    }
+   ],
+   "variants": "Standard 3-octave vibraphone; 3.5- and 4-octave models for classical music; rarer models without a motor (played like a metal marimba).",
+   "mood": [
+    "dreamy",
+    "cool",
+    "light jazz"
+   ]
+  }
+ },
+ {
+  "id": "I040",
+  "name_vi": "Tambourine",
+  "name_en": "tambourine",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "rộn ràng",
+   "lễ hội",
+   "vui vẻ"
+  ],
+  "example_piece": "Mr. Tambourine Man, Bob Dylan",
+  "sound": "Âm leng keng vui tai nhờ các vòng kim loại quanh vành, tạo nhịp rộn ràng ngay cả khi chỉ lắc nhẹ. Khi gõ mặt da, tambourine có thêm tiếng trống trầm, ấm; khi lắc mạnh, tiếng jingles trở nên chói và náo nhiệt, nghe là thấy lễ hội.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, thường do nhạc công bộ gõ kiêm thêm. Trong nhạc folk và pop, người chơi tambourine thường đứng cùng ca sĩ, phía trước sân khấu.",
+  "use_when": "Dùng cho video lễ hội, vui vẻ, nhạc folk, hoặc khi cần thêm nhịp leng keng rộn ràng cho nhạc nền. Tambourine rất hợp với cảnh đám cưới, du lịch, tiệc tùng, hoặc đoạn nhạc cần cảm giác vui tươi, náo nhiệt.",
+  "description_vi": "Tambourine là khung tròn (thường bằng gỗ) có một mặt da hoặc không có mặt da, quanh vành gắn các cặp đĩa kim loại nhỏ gọi là jingles. Tambourine có lịch sử rất lâu đời, xuất hiện từ Trung Đông, Hy Lạp và La Mã cổ đại, rồi lan khắp châu Âu, gắn với nhạc dân gian, nhạc tôn giáo và lễ hội.",
+  "how_it_works_vi": "Người chơi cầm khung bằng một tay và gõ, lắc hoặc xoay bằng tay còn lại; các đĩa kim loại va vào nhau tạo tiếng leng keng, còn mặt da (nếu có) cho thêm tiếng trống trầm. Có thể gõ bằng ngón tay, lòng bàn tay, hoặc đập vào đùi để tạo nhịp nhanh.",
+  "range_vi": "Không có cao độ cố định: tambourine là nhạc cụ gõ không định âm, chỉ tạo nhịp và âm sắc leng keng chứ không lên nốt nhạc cụ thể.",
+  "techniques_vi": [
+   {
+    "name": "Shake roll",
+    "description": "Lắc nhanh để các jingles kêu liên tục, tạo âm ngân rộn ràng."
+   },
+   {
+    "name": "Thumb roll",
+    "description": "Lăn ngón cái quanh vành để tạo tiếng leng keng đều, nhanh."
+   },
+   {
+    "name": "Gõ mặt da",
+    "description": "Gõ vào mặt da bằng ngón tay để tạo nhịp trống, kết hợp với tiếng jingles."
+   },
+   {
+    "name": "Đập vào đùi / tay",
+    "description": "Đập khung vào đùi hoặc lòng bàn tay để tạo nhịp mạnh, thường dùng trong nhạc dân gian."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, dùng tambourine trong nhiều tác phẩm bộ gõ cổ điển và đương đại."
+   },
+   {
+    "name": "Airto Moreira",
+    "note": "Nghệ sĩ bộ gõ Brazil, nổi tiếng với tambourine và pandeiro trong nhạc jazz Latin."
+   },
+   {
+    "name": "Các nhạc công bộ gõ dàn nhạc giao hưởng",
+    "note": "Tambourine ít có nghệ sĩ solo chuyên biệt; trong dàn nhạc, nó thường do nhạc công bộ gõ kiêm thêm (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Mr. Tambourine Man",
+    "composer": "Bob Dylan"
+   },
+   {
+    "title": "Trepak (The Nutcracker)",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   },
+   {
+    "title": "Symphony No. 4 'Italian' (đoạn cuối)",
+    "composer": "Felix Mendelssohn"
+   },
+   {
+    "title": "Carmen (nhạc Tây Ban Nha)",
+    "composer": "Georges Bizet"
+   }
+  ],
+  "variants_vi": "Tambourine có mặt da (dùng trong dàn nhạc) và không mặt da (chỉ khung và jingles, dùng trong nhạc pop/rock); loại cầm tay hình tròn và loại gắn vào chân trống hoặc micro cho ca sĩ.",
+  "difficulty_vi": "Cơ bản: rất dễ bắt đầu, chỉ cần lắc và gõ theo nhịp; chơi thumb roll nhanh và đều cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập gõ nhịp cơ bản theo nhạc trước, rồi mới tập lắc đều và thumb roll; chú ý cầm khung chắc tay để jingles kêu rõ mà không bị mỏi cổ tay.",
+  "source_urls": [
+   "https://promusicvault.com/percussion-instruments/",
+   "https://en.wikipedia.org/wiki/Orchestral_percussion"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tambourine.jpg/960px-Tambourine.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tambourine.jpg",
+    "caption_vi": "Tambourine với các đĩa kim loại quanh vành",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Tambourine",
+   "family": "Percussion",
+   "description": "The tambourine is a round frame (usually wood) with one skin head, or no head at all, with pairs of small metal discs called jingles around the rim. It has a very long history, appearing in the ancient Middle East, Greece and Rome, and spread across Europe, linked to folk music, religious music and festivals.",
+   "how_it_works": "The player holds the frame in one hand and strikes, shakes or spins it with the other; the metal discs clash to make a jingling sound, while the skin head (if present) adds a low drum tone. It can be struck with fingers, the palm, or against the thigh for fast rhythms.",
+   "range": "No fixed pitch: the tambourine is unpitched percussion — it makes rhythm and a jingling colour, not definite notes.",
+   "techniques": [
+    {
+     "name": "Shake roll",
+     "description": "Shaking fast so the jingles sound continuously, for a lively ringing effect."
+    },
+    {
+     "name": "Thumb roll",
+     "description": "Rolling the thumb around the rim for a fast, even jingle."
+    },
+    {
+     "name": "Striking the head",
+     "description": "Hitting the skin with fingers for a drum beat, combined with the jingles."
+    },
+    {
+     "name": "Striking the thigh / hand",
+     "description": "Hitting the frame against the thigh or palm for a strong beat, often used in folk music."
+    }
+   ],
+   "sound": "A cheerful jingle from the metal rings around the rim, making a lively beat even with a gentle shake. With a skin head, the tambourine adds a warm, low drum tone; shaken hard, the jingles become bright and festive — the sound of celebration itself.",
+   "orchestra_position": "At the very back, in the percussion section, usually played by a percussionist doubling on it. In folk and pop music the tambourine player often stands with the singer, at the front of the stage.",
+   "use_when": "Use for festival, cheerful or folk videos, or whenever a lively jingling beat is needed in the background. The tambourine suits weddings, travel, parties, or music that needs a joyful, festive feeling.",
+   "difficulty": "Beginner: very easy to start — just shake and strike in time; fast, even thumb rolls need practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise basic striking in time with music first, then even shaking and thumb rolls; hold the frame firmly so the jingles sound clearly without tiring the wrist.",
+   "famous_players": [
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, using the tambourine in many classical and contemporary percussion works."
+    },
+    {
+     "name": "Airto Moreira",
+     "note": "Brazilian percussionist, famous for tambourine and pandeiro in Latin jazz."
+    },
+    {
+     "name": "Orchestral percussionists",
+     "note": "The tambourine has few dedicated soloists; in the orchestra it is usually played by a percussionist doubling on it (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Mr. Tambourine Man",
+     "composer": "Bob Dylan"
+    },
+    {
+     "title": "Trepak (The Nutcracker)",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "title": "Symphony No. 4 'Italian' (finale)",
+     "composer": "Felix Mendelssohn"
+    },
+    {
+     "title": "Carmen (Spanish music)",
+     "composer": "Georges Bizet"
+    }
+   ],
+   "variants": "Tambourine with a skin head (orchestral) and without a head (frame and jingles only, used in pop/rock); round hand-held types and types mounted on a drum or microphone for singers.",
+   "mood": [
+    "festive",
+    "lively",
+    "cheerful"
+   ]
+  }
+ },
+ {
+  "id": "I041",
+  "name_vi": "Cajón",
+  "name_en": "cajón",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "mộc mạc",
+   "groovy",
+   "đường phố"
+  ],
+  "example_piece": "Entre dos aguas, Paco de Lucía (nhịp cajón flamenco)",
+  "sound": "Âm trầm, chắc và mộc, gõ bằng tay trên thùng gỗ nên nghe rất gần gũi và tự nhiên. Tiếng bass sâu như trống, tiếng slap sắc như vỗ tay, kết hợp lại tạo groove đầy đủ mà không cần cả bộ trống. Cajón flamenco có thêm tiếng sột soạt của dây snare, nghe sống động hơn.",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc flamenco, nhạc acoustic, pop và nhạc đường phố. Người chơi ngồi trên thùng, thường ở vị trí tay trống trong ban nhạc, phía sau ca sĩ và guitar.",
+  "use_when": "Dùng cho video acoustic, flamenco, biểu diễn đường phố, hoặc khi cần nhịp trống mộc mà không quá ồn. Cajón rất hợp với cover unplugged, vlog du lịch, hoặc cảnh cần groove ấm mà vẫn gọn nhẹ.",
+  "description_vi": "Cajón (tiếng Tây Ban Nha nghĩa là 'cái hộp') là thùng gỗ hình hộp chữ nhật, người chơi ngồi lên và gõ mặt trước bằng tay. Cajón ra đời ở Peru ven biển vào thế kỷ 19, được cho là do người nô lệ gốc Phi sáng tạo từ thùng gỗ chở hàng khi trống bị cấm; đến thập niên 1970, Paco de Lucía mang nó từ Peru về Tây Ban Nha và đưa vào flamenco, từ đó cajón lan khắp thế giới.",
+  "how_it_works_vi": "Người chơi ngồi lên thùng, gõ mặt trước mỏng (gọi là tapa) bằng lòng bàn tay và ngón tay: gõ giữa mặt cho tiếng bass trầm, gõ gần mép trên cho tiếng slap sắc và cao. Bên trong cajón flamenco có dây đàn guitar hoặc dây snare căng sát mặt tapa, tạo tiếng sột soạt như trống snare. Lỗ thoát âm ở mặt sau giúp âm vang.",
+  "range_vi": "Không có cao độ cố định: cajón là nhạc cụ gõ không định âm, chỉ có hai vùng âm chính là bass trầm ở giữa mặt và slap sắc ở mép trên, không lên nốt chuẩn.",
+  "techniques_vi": [
+   {
+    "name": "Bass tone",
+    "description": "Gõ lòng bàn tay vào giữa mặt tapa để tạo tiếng trầm, thay cho trống bass."
+   },
+   {
+    "name": "Slap / high tone",
+    "description": "Gõ ngón tay gần mép trên để tạo tiếng sắc, thay cho snare."
+   },
+   {
+    "name": "Ghost note",
+    "description": "Gõ rất nhẹ để tạo nhịp phụ, làm groove dày và sống động hơn."
+   },
+   {
+    "name": "Chơi bằng chổi hoặc dùi",
+    "description": "Dùng chổi hoặc dùi mềm để tạo âm sắc khác, thường dùng trong nhạc acoustic."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Paco de Lucía",
+    "note": "Nghệ sĩ guitar flamenco đưa cajón từ Peru về Tây Ban Nha vào thập niên 1970, mở đầu cajón flamenco."
+   },
+   {
+    "name": "Rubem Dantas",
+    "note": "Nghệ sĩ bộ gõ Brazil, người đầu tiên chơi cajón trong nhạc flamenco cùng Paco de Lucía."
+   },
+   {
+    "name": "Alex Acuña",
+    "note": "Nghệ sĩ bộ gõ Peru nổi tiếng, góp phần đưa cajón ra thế giới."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Entre dos aguas (nhịp cajón flamenco)",
+    "composer": "Paco de Lucía"
+   },
+   {
+    "title": "Bulería (nhịp flamenco truyền thống)",
+    "composer": "Truyền thống flamenco Tây Ban Nha"
+   },
+   {
+    "title": "Festejo (nhạc Afro-Peru truyền thống)",
+    "composer": "Truyền thống Peru"
+   },
+   {
+    "title": "Solo quiero caminar",
+    "composer": "Paco de Lucía"
+   }
+  ],
+  "variants_vi": "Cajón Peru truyền thống (không dây snare, âm khô); cajón flamenco (có dây guitar/snare bên trong); cajón Cuba (cajón de rumba, nhiều cỡ); cajón bass và cajón nhỏ (cajita) cho trẻ em.",
+  "difficulty_vi": "Cơ bản: rất dễ bắt đầu, ngồi lên và gõ theo nhịp là chơi được; chơi groove phức tạp và phân tách bass/slap nhanh cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập phân biệt bass (giữa mặt) và slap (mép trên) chậm rãi, rồi ghép thành pattern cơ bản; ngồi đúng tư thế, lưng thẳng, để tránh mỏi lưng khi chơi lâu.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Cajon",
+   "https://drummagazine.com/a-brief-history-of-the-cajon/"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cajon_player_on_stage.jpg/960px-Cajon_player_on_stage.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cajon_player_on_stage.jpg",
+    "caption_vi": "Nghệ sĩ đang chơi cajón trên sân khấu",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Cajón",
+   "family": "Percussion",
+   "description": "The cajón (Spanish for 'box') is a rectangular wooden box that the player sits on and strikes with the hands. It was born in coastal Peru in the 19th century, said to have been created by enslaved African people from shipping crates when drums were banned; in the 1970s Paco de Lucía brought it from Peru to Spain and into flamenco, and from there it spread worldwide.",
+   "how_it_works": "The player sits on the box and strikes the thin front face (the tapa) with palms and fingers: the centre gives a deep bass tone, the top edge gives a sharp, high slap. Inside a flamenco cajón, guitar strings or snare wires pressed against the tapa add a snare-like buzz. A sound hole at the back lets the sound resonate.",
+   "range": "No fixed pitch: the cajón is unpitched percussion, with two main sound areas — a deep bass in the centre and a sharp slap at the top edge — not definite notes.",
+   "techniques": [
+    {
+     "name": "Bass tone",
+     "description": "Striking the centre of the tapa with the palm for a deep sound, replacing the bass drum."
+    },
+    {
+     "name": "Slap / high tone",
+     "description": "Striking near the top edge with the fingers for a sharp sound, replacing the snare."
+    },
+    {
+     "name": "Ghost note",
+     "description": "Very soft strokes that add quiet subdivisions, making the groove thicker and more alive."
+    },
+    {
+     "name": "Brush or mallet playing",
+     "description": "Using brushes or soft mallets for a different colour, often in acoustic music."
+    }
+   ],
+   "sound": "Deep, solid and woody — struck by hand on a wooden box, so it sounds very natural and close. The bass is deep like a drum, the slap is sharp like a clap, and together they make a complete groove without a full drum kit. A flamenco cajón adds a snare-wire buzz, sounding more lively.",
+   "orchestra_position": "Not part of the symphony orchestra; used in flamenco, acoustic music, pop and street music. The player sits on the box, usually in the drummer's place in the band, behind the singer and guitar.",
+   "use_when": "Use for acoustic, flamenco or street-performance videos, or whenever a woody drum beat is needed without being too loud. The cajón suits unplugged covers, travel vlogs, or scenes needing a warm groove in a compact form.",
+   "difficulty": "Beginner: very easy to start — sit and strike in time; complex grooves and fast bass/slap separation need practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise telling bass (centre) and slap (top edge) apart slowly, then combine them into a basic pattern; sit upright to avoid back strain when playing for a long time.",
+   "famous_players": [
+    {
+     "name": "Paco de Lucía",
+     "note": "Flamenco guitarist who brought the cajón from Peru to Spain in the 1970s, starting the flamenco cajón."
+    },
+    {
+     "name": "Rubem Dantas",
+     "note": "Brazilian percussionist, the first to play cajón in flamenco music with Paco de Lucía."
+    },
+    {
+     "name": "Alex Acuña",
+     "note": "Peruvian percussionist, famous for bringing the cajón to the world."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Entre dos aguas (flamenco cajón rhythm)",
+     "composer": "Paco de Lucía"
+    },
+    {
+     "title": "Bulería (traditional flamenco rhythm)",
+     "composer": "Traditional flamenco, Spain"
+    },
+    {
+     "title": "Festejo (traditional Afro-Peruvian music)",
+     "composer": "Traditional Peru"
+    },
+    {
+     "title": "Solo quiero caminar",
+     "composer": "Paco de Lucía"
+    }
+   ],
+   "variants": "Traditional Peruvian cajón (no snare wires, dry sound); flamenco cajón (with guitar strings/snare wires inside); Cuban cajón de rumba (several sizes); bass cajón and small cajita for children.",
+   "mood": [
+    "rustic",
+    "groovy",
+    "street"
+   ]
+  }
+ },
+ {
+  "id": "I042",
+  "name_vi": "Conga",
+  "name_en": "conga",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "Latin",
+   "sôi động",
+   "nhảy múa"
+  ],
+  "example_piece": "Oye Como Va, Santana",
+  "sound": "Âm trầm, ấm và nảy, nhịp Latin rộn ràng khiến người nghe muốn lắc hông. Tiếng conga vừa có độ sâu của da trống, vừa có độ nảy của gỗ, khác với djembe hoang dã và vang xa hơn. Khi chơi cả bộ, các trống đối đáp nhau tạo thành cuộc trò chuyện nhịp điệu.",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc Latin, salsa, pop Latin và nhạc nhảy. Người chơi conga thường đứng sau giá trống, ở hàng bộ gõ phía sau ban nhạc, cạnh bongo và timbales.",
+  "use_when": "Dùng cho video nhảy, tiệc tùng, du lịch biển, hoặc khi cần nhịp Latin sôi động, vui vẻ. Tiếng conga rất hợp với salsa, bãi biển Caribe, lễ hội đường phố, hoặc cảnh cần cảm giác nóng bỏng và rộn ràng.",
+  "description_vi": "Conga, tên đúng trong tiếng Cuba là tumbadora, là trống cao hình thùng, thân làm từ các thanh gỗ ghép (hoặc sợi thủy tinh hiện đại), một mặt da căng phía trên. Conga phát triển ở Cuba thế kỷ 20 từ các trống Afro-Cuba trước đó, gắn với rumba, son và salsa, rồi lan khắp thế giới qua nhạc Latin và jazz Latin.",
+  "how_it_works_vi": "Người chơi thường chơi một bộ 2–3 trống (quinto nhỏ nhất, conga vừa, tumba lớn nhất) đặt trên giá hoặc nghiêng khỏi mặt đất, gõ bằng lòng bàn tay và ngón tay. Mỗi trống được lên dây theo quãng tương đối, không theo nốt chuẩn; kỹ thuật gồm tiếng bass trầm (lòng bàn tay), tone (ngón tay) và slap sắc.",
+  "range_vi": "Không có cao độ cố định theo nốt nhạc: các trống trong bộ conga được lên dây theo quãng tương đối với nhau, không phải nhạc cụ định âm. (Theo nguồn đã kiểm chứng.)",
+  "techniques_vi": [
+   {
+    "name": "Open tone",
+    "description": "Gõ ngón tay rồi nhấc tay ngay để âm vang, rõ và nảy."
+   },
+   {
+    "name": "Bass tone",
+    "description": "Gõ lòng bàn tay vào giữa mặt trống để tạo tiếng trầm, sâu."
+   },
+   {
+    "name": "Slap",
+    "description": "Gõ rồi giữ tay trên mặt trống một nhịp ngắn để tạo tiếng sắc, giòn."
+   },
+   {
+    "name": "Tumbao",
+    "description": "Pattern nhịp cơ bản của salsa, kết hợp bass, tone và slap thành groove lặp."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Mongo Santamaría",
+    "note": "Nghệ sĩ conga Cuba, tác giả bản 'Watermelon Man' nổi tiếng, đưa conga vào jazz Mỹ."
+   },
+   {
+    "name": "Chano Pozo",
+    "note": "Nghệ sĩ conga Cuba, cộng tác với Dizzy Gillespie trong 'Manteca', mở đầu jazz Afro-Cuba."
+   },
+   {
+    "name": "Poncho Sanchez",
+    "note": "Nghệ sĩ conga và bandleader Latin jazz người Mỹ gốc Mexico, nổi tiếng với salsa và Latin jazz."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Oye Como Va",
+    "composer": "Santana (bản gốc của Tito Puente)"
+   },
+   {
+    "title": "Watermelon Man",
+    "composer": "Mongo Santamaría"
+   },
+   {
+    "title": "Manteca",
+    "composer": "Dizzy Gillespie và Chano Pozo"
+   },
+   {
+    "title": "Afro Blue",
+    "composer": "Mongo Santamaría"
+   }
+  ],
+  "variants_vi": "Quinto (nhỏ nhất, âm cao, chơi lead), conga (cỡ vừa), tumba (lớn nhất, âm trầm); ngoài ra có conga sợi thủy tinh, conga mini (quinto nhỏ cho trẻ em) và bongo (cặp trống nhỏ, họ hàng gần của conga).",
+  "difficulty_vi": "Cơ bản đến trung bình: gõ được tiếng bass và tone thì dễ; chơi slap rõ, đều và pattern tumbao nhanh cần luyện tập lâu. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập từng tiếng (bass, tone, slap) riêng lẻ, chậm và đều, trước khi ghép thành tumbao; chú ý không gõ quá mạnh bằng đầu ngón tay để tránh đau khớp.",
+  "source_urls": [
+   "https://www.sweetwater.com/insync/world-percussion-with-karl-perazzo/",
+   "https://www.musicradar.com/tuition/tech/a-quick-guide-to-percussion-for-the-electronic-producer-607554"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Conga_drum.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Conga_drum.jpg",
+    "caption_vi": "Trống conga",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2006-06-03_Congas1.JPG/960px-2006-06-03_Congas1.JPG",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2006-06-03_Congas1.JPG",
+    "caption_vi": "Một bộ conga gồm nhiều trống",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Conga",
+   "family": "Percussion",
+   "description": "The conga, correctly called tumbadora in Cuba, is a tall barrel-shaped drum with a staved wooden shell (or modern fibreglass) and a single skin head on top. It developed in 20th-century Cuba from earlier Afro-Cuban drums, linked to rumba, son and salsa, and spread worldwide through Latin music and Latin jazz.",
+   "how_it_works": "Players usually play a set of 2–3 drums (quinto, smallest; conga, middle; tumba, largest) on stands or tilted off the floor, striking with palms and fingers. Each drum is tuned to a relative interval, not to a standard note; techniques include a deep bass (palm), an open tone (fingers) and a sharp slap.",
+   "range": "No fixed pitch in notes: the drums in a conga set are tuned to relative intervals with each other, not as a pitched instrument. (From a verified source.)",
+   "techniques": [
+    {
+     "name": "Open tone",
+     "description": "Striking with the fingers and lifting the hand at once, for a ringing, bouncing sound."
+    },
+    {
+     "name": "Bass tone",
+     "description": "Striking the centre of the head with the palm for a deep, low sound."
+    },
+    {
+     "name": "Slap",
+     "description": "Striking and holding the hand briefly on the head for a sharp, crisp sound."
+    },
+    {
+     "name": "Tumbao",
+     "description": "The basic salsa pattern, combining bass, tone and slap into a repeating groove."
+    }
+   ],
+   "sound": "Deep, warm and bouncing, with a Latin rhythm that makes listeners want to sway their hips. The conga has both the depth of a skin drum and the bounce of wood, unlike the wilder, more projecting djembe. Played as a set, the drums answer each other like a rhythmic conversation.",
+   "orchestra_position": "Not part of the symphony orchestra; used in Latin music, salsa, Latin pop and dance music. Conga players usually stand behind their stands, in the percussion row at the back of the band, beside bongos and timbales.",
+   "use_when": "Use for dance, party or beach-travel videos, or whenever a lively Latin beat is needed. The conga suits salsa, the Caribbean beach, street festivals, or scenes needing a hot, joyful feeling.",
+   "difficulty": "Beginner to intermediate: bass and open tones are easy to learn; clear, even slaps and fast tumbao patterns need long practice. (A general estimate.)",
+   "learning_note": "Beginners should practise each sound (bass, tone, slap) separately, slowly and evenly, before combining them into tumbao; avoid striking too hard with the fingertips to protect the joints.",
+   "famous_players": [
+    {
+     "name": "Mongo Santamaría",
+     "note": "Cuban conga player, author of the famous 'Watermelon Man', who brought the conga into American jazz."
+    },
+    {
+     "name": "Chano Pozo",
+     "note": "Cuban conga player who worked with Dizzy Gillespie on 'Manteca', starting Afro-Cuban jazz."
+    },
+    {
+     "name": "Poncho Sanchez",
+     "note": "Mexican-American conga player and Latin-jazz bandleader, famous for salsa and Latin jazz."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Oye Como Va",
+     "composer": "Santana (original by Tito Puente)"
+    },
+    {
+     "title": "Watermelon Man",
+     "composer": "Mongo Santamaría"
+    },
+    {
+     "title": "Manteca",
+     "composer": "Dizzy Gillespie and Chano Pozo"
+    },
+    {
+     "title": "Afro Blue",
+     "composer": "Mongo Santamaría"
+    }
+   ],
+   "variants": "Quinto (smallest, highest, plays the lead), conga (middle size), tumba (largest, deepest); also fibreglass congas, mini congas for children, and the bongo (a small paired drum, a close relative of the conga).",
+   "mood": [
+    "Latin",
+    "lively",
+    "dance"
+   ]
+  }
+ },
+ {
+  "id": "I043",
+  "name_vi": "Djembe",
+  "name_en": "djembe",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "hoang dã",
+   "năng lượng",
+   "lễ hội"
+  ],
+  "example_piece": "Waka Waka (This Time for Africa), Shakira",
+  "sound": "Âm trầm sâu và vang, gõ bằng tay tạo nhiều sắc thái từ trầm ấm đến sắc giòn. Tiếng bass của djembe sâu như tiếng trống ngực, tiếng slap sắc như tiếng vỗ tay, và âm lượng tổng thể rất lớn so với kích cỡ. Nghe djembe là thấy lễ hội, lửa trại và nhịp điệu hoang dã của Tây Phi.",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc châu Phi, nhạc world music, lễ hội và biểu diễn đường phố. Người chơi thường ngồi với trống kẹp giữa hai chân, ở vị trí trung tâm của vòng trống (drum circle).",
+  "use_when": "Dùng cho video châu Phi, lễ hội, du lịch, hoặc khi cần nhịp trống tay hoang dã, rộn ràng và đầy sức sống. Tiếng djembe rất hợp với cảnh lửa trại, nhảy múa tập thể, hoặc đoạn nhạc cần năng lượng nguyên sơ, mạnh mẽ.",
+  "description_vi": "Djembe là trống hình chén (goblet) khoét từ một khúc gỗ cứng nguyên khối, mặt da dê căng bằng dây thừng, có nguồn gốc từ người Mandinka ở Tây Phi (khu vực Mali và Guinea ngày nay), được cho là xuất hiện từ khoảng thế kỷ 13. Djembe là trống chính trong các lễ hội, đám cưới và nghi lễ của người Mandé, rồi lan khắp thế giới qua nhạc world music và drum circle.",
+  "how_it_works_vi": "Người chơi đặt trống nghiêng giữa hai chân (hoặc đeo dây đứng chơi), gõ bằng tay trần: lòng bàn tay vào giữa mặt cho tiếng bass trầm, ngón tay cho tiếng tone vang, và slap cho tiếng sắc, cao. Dây thừng quanh thân dùng để lên dây: kéo căng thì âm cao lên, nới lỏng thì âm trầm xuống. Hình chén giúp âm vang xa và to hơn nhiều so với kích cỡ.",
+  "range_vi": "Không có cao độ cố định: djembe là nhạc cụ gõ không định âm, chỉ có ba vùng âm chính là bass, tone và slap, không lên nốt chuẩn.",
+  "techniques_vi": [
+   {
+    "name": "Bass",
+    "description": "Gõ lòng bàn tay vào giữa mặt trống, tạo tiếng trầm sâu, vang."
+   },
+   {
+    "name": "Tone",
+    "description": "Gõ ngón tay gần mép, nhấc tay ngay, tạo tiếng vang rõ và ấm."
+   },
+   {
+    "name": "Slap",
+    "description": "Gõ ngón tay rồi giữ tay một nhịp ngắn, tạo tiếng sắc, giòn và cao."
+   },
+   {
+    "name": "Lên dây bằng dây thừng",
+    "description": "Kéo dây thừng (hệ thống Mali weave) để căng mặt da, thay đổi cao độ và độ vang."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Mamady Keïta",
+    "note": "Bậc thầy djembe người Guinea, người đưa kỹ thuật djembe truyền thống ra thế giới qua giảng dạy và biểu diễn."
+   },
+   {
+    "name": "Famoudou Konaté",
+    "note": "Nghệ sĩ djembe người Guinea, nổi tiếng với các nhịp truyền thống của người Malinké."
+   },
+   {
+    "name": "Babatunde Olatunji",
+    "note": "Nghệ sĩ bộ gõ Nigeria, đưa djembe và nhạc trống châu Phi vào nhạc Mỹ thập niên 1960."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Waka Waka (This Time for Africa) (có tiếng djembe)",
+    "composer": "Shakira"
+   },
+   {
+    "title": "Kuku (nhịp truyền thống Tây Phi)",
+    "composer": "Truyền thống Guinea"
+   },
+   {
+    "title": "Yankadi (nhịp truyền thống Tây Phi)",
+    "composer": "Truyền thống Guinea"
+   },
+   {
+    "title": "Drums of Passion (album)",
+    "composer": "Babatunde Olatunji"
+   }
+  ],
+  "variants_vi": "Djembe gỗ truyền thống (khắc tay, da dê, dây thừng); djembe hiện đại bằng sợi thủy tinh hoặc gỗ ép với khóa lên dây cơ khí; các cỡ từ nhỏ (cho trẻ em) đến lớn (âm bass sâu).",
+  "difficulty_vi": "Cơ bản: gõ được ba tiếng bass, tone, slap thì dễ làm quen; chơi nhanh, đều và đúng nhịp truyền thống cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập từng tiếng riêng lẻ, nghe rõ sự khác nhau giữa bass, tone và slap, rồi mới ghép thành pattern; không gõ quá mạnh khi mới tập để tránh rát và đau tay.",
+  "source_urls": [
+   "https://www.sweetwater.com/insync/world-percussion-with-karl-perazzo/",
+   "https://www.musicradar.com/tuition/tech/a-quick-guide-to-percussion-for-the-electronic-producer-607554"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Djembe.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Djembe.jpg",
+    "caption_vi": "Trống djembe",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Djembe_Oblique_3rd_20231001.jpg/960px-Djembe_Oblique_3rd_20231001.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Djembe_Oblique_3rd_20231001.jpg",
+    "caption_vi": "Trống djembe nhìn nghiêng",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Djembe",
+   "family": "Percussion",
+   "description": "The djembe is a goblet-shaped drum carved from a single piece of hardwood, with a goatskin head tightened by ropes, from the Mandinka people of West Africa (present-day Mali and Guinea), said to date from around the 13th century. It is the main drum of Mandé festivals, weddings and ceremonies, and spread worldwide through world music and drum circles.",
+   "how_it_works": "The player holds the drum tilted between the knees (or on a strap while standing) and strikes with bare hands: the palm in the centre for a deep bass, the fingers for a ringing tone, and a slap for a sharp, high sound. Ropes around the body tune the drum: tighter means higher, looser means lower. The goblet shape makes the sound project far and loud for its size.",
+   "range": "No fixed pitch: the djembe is unpitched percussion, with three main sounds — bass, tone and slap — not definite notes.",
+   "techniques": [
+    {
+     "name": "Bass",
+     "description": "Striking the centre of the head with the palm, for a deep, resonant sound."
+    },
+    {
+     "name": "Tone",
+     "description": "Striking near the edge with the fingers and lifting at once, for a clear, warm ring."
+    },
+    {
+     "name": "Slap",
+     "description": "Striking with the fingers and holding briefly, for a sharp, crisp, high sound."
+    },
+    {
+     "name": "Rope tuning",
+     "description": "Pulling the ropes (the Mali weave system) to tighten the skin and change pitch and resonance."
+    }
+   ],
+   "sound": "Deep and resonant, struck by hand with many shades from warm and low to sharp and crisp. The bass sounds like a deep heartbeat, the slap like a sharp clap, and the overall volume is very large for its size. Hearing a djembe brings to mind festivals, campfires and the wild rhythms of West Africa.",
+   "orchestra_position": "Not part of the symphony orchestra; used in African music, world music, festivals and street performance. Players usually sit with the drum between their knees, at the centre of a drum circle.",
+   "use_when": "Use for African, festival or travel videos, or whenever a wild, joyful hand-drum beat full of life is needed. The djembe suits campfires, group dancing, or music needing a raw, powerful energy.",
+   "difficulty": "Beginner: the three sounds (bass, tone, slap) are easy to learn; fast, even playing and correct traditional rhythms need practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise each sound separately, hearing the clear difference between bass, tone and slap, before combining them into patterns; do not strike too hard at first, to avoid sore hands.",
+   "famous_players": [
+    {
+     "name": "Mamady Keïta",
+     "note": "Guinean djembe master who brought traditional djembe technique to the world through teaching and performance."
+    },
+    {
+     "name": "Famoudou Konaté",
+     "note": "Guinean djembe player, famous for the traditional rhythms of the Malinké people."
+    },
+    {
+     "name": "Babatunde Olatunji",
+     "note": "Nigerian percussionist who brought the djembe and African drumming into American music in the 1960s."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Waka Waka (This Time for Africa) (features djembe)",
+     "composer": "Shakira"
+    },
+    {
+     "title": "Kuku (traditional West African rhythm)",
+     "composer": "Traditional Guinea"
+    },
+    {
+     "title": "Yankadi (traditional West African rhythm)",
+     "composer": "Traditional Guinea"
+    },
+    {
+     "title": "Drums of Passion (album)",
+     "composer": "Babatunde Olatunji"
+    }
+   ],
+   "variants": "Traditional wooden djembe (hand-carved, goatskin, rope-tuned); modern fibreglass or laminated-wood djembe with mechanical tuning; sizes from small (children) to large (deep bass).",
+   "mood": [
+    "wild",
+    "energetic",
+    "festive"
+   ]
+  }
+ },
+ {
+  "id": "I044",
+  "name_vi": "Triangle",
+  "name_en": "triangle",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "lấp lánh",
+   "nhẹ nhàng",
+   "tinh tế"
+  ],
+  "example_piece": "Piano Concerto No. 1 in E-flat major, Franz Liszt (đoạn solo triangle nổi tiếng)",
+  "sound": "Âm cao, trong và leng keng rất nhẹ, ngân dài trong không gian như một ngôi sao nhỏ lấp lánh. Tiếng triangle không lớn nhưng rất xuyên, có thể nghe rõ ngay cả khi cả dàn nhạc đang chơi. Khi gõ nhẹ, nó chỉ điểm xuyết; khi gõ mạnh và roll, nó tạo thành dải âm sáng liên tục.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, thường do nhạc công bộ gõ kiêm thêm. Người chơi thường treo triangle trên giá hoặc cầm dây, đứng gần các nhạc cụ gõ nhỏ khác.",
+  "use_when": "Dùng cho điểm nhấn nhẹ, lấp lánh, video tinh tế, hoặc khi cần một tiếng leng keng nhỏ mà vẫn nổi bật. Tiếng triangle rất hợp với cảnh Giáng sinh, cổ tích, hoặc đoạn nhạc cần cảm giác trong trẻo, thần tiên.",
+  "description_vi": "Triangle là thanh thép uốn thành hình tam giác, một góc để hở, treo trên dây và gõ bằng một que kim loại nhỏ. Triangle có nguồn gốc từ châu Âu thế kỷ 18, ban đầu dùng trong nhạc quân đội và nhạc dân gian, rồi trở thành nhạc cụ chuẩn của dàn giao hưởng, nổi tiếng với đoạn solo trong Piano Concerto No. 1 của Liszt.",
+  "how_it_works_vi": "Người chơi cầm dây treo triangle bằng một tay, dùng que thép gõ vào một cạnh của tam giác bằng tay còn lại. Âm vang lên trong, cao và ngân rất lâu nhờ kim loại; có thể dập âm bằng tay cầm dây để cắt tiếng đúng lúc. Gõ vào các vị trí khác nhau cho âm sắc hơi khác nhau.",
+  "range_vi": "Không có cao độ cố định: triangle là nhạc cụ gõ không định âm, chỉ tạo một tiếng cao, trong và leng keng chứ không lên nốt nhạc cụ thể.",
+  "techniques_vi": [
+   {
+    "name": "Gõ đơn (single stroke)",
+    "description": "Gõ một cú rõ ràng để điểm xuyết, tạo tiếng leng keng nổi bật."
+   },
+   {
+    "name": "Roll / tremolo",
+    "description": "Lăn que nhanh qua lại giữa hai cạnh trong của tam giác để tạo âm ngân liên tục."
+   },
+   {
+    "name": "Dập âm (dampening)",
+    "description": "Dùng tay cầm dây chặn triangle để cắt âm đúng nhịp, tránh âm ngân lấn sang đoạn sau."
+   },
+   {
+    "name": "Gõ pianissimo",
+    "description": "Gõ rất nhẹ để tiếng triangle chỉ lấp lánh nền, không át dàn nhạc."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, dùng triangle trong nhiều tác phẩm bộ gõ cổ điển."
+   },
+   {
+    "name": "Colin Currie",
+    "note": "Nghệ sĩ bộ gõ cổ điển, thường biểu diễn các tác phẩm có triangle trong dàn nhạc."
+   },
+   {
+    "name": "Các nhạc công bộ gõ dàn nhạc giao hưởng",
+    "note": "Triangle ít có nghệ sĩ solo chuyên biệt; trong dàn nhạc, nó thường do nhạc công bộ gõ kiêm thêm (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Piano Concerto No. 1 in E-flat major (đoạn solo triangle nổi tiếng)",
+    "composer": "Franz Liszt"
+   },
+   {
+    "title": "Scheherazade",
+    "composer": "Nikolai Rimsky-Korsakov"
+   },
+   {
+    "title": "The Nutcracker",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   },
+   {
+    "title": "Symphony No. 4 (chương 3)",
+    "composer": "Johannes Brahms"
+   }
+  ],
+  "variants_vi": "Triangle dàn nhạc (thép, nhiều cỡ từ nhỏ đến lớn); triangle đồ chơi/giáo dục cho trẻ em; triangle có nhiều que gõ khác nhau (thép, đồng) để đổi âm sắc.",
+  "difficulty_vi": "Cơ bản: rất dễ bắt đầu, chỉ cần gõ đúng nhịp; chơi roll đều và dập âm đúng lúc cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập gõ đúng nhịp và nghe rõ độ ngân của triangle; đừng gõ quá mạnh vì tiếng triangle rất xuyên, dễ át cả dàn nhạc nếu không kiểm soát lực.",
+  "source_urls": [
+   "https://promusicvault.com/percussion-instruments/",
+   "https://en.wikipedia.org/wiki/Orchestral_percussion"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Triangel1.jpg/960px-Triangel1.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Triangel1.jpg",
+    "caption_vi": "Triangle nhạc cụ với que gõ",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Triangle",
+   "family": "Percussion",
+   "description": "The triangle is a steel bar bent into a triangle, open at one corner, hung on a string and struck with a small metal rod. It comes from 18th-century Europe, first used in military and folk music, then became a standard orchestral instrument, famous for its solo in Liszt's Piano Concerto No. 1.",
+   "how_it_works": "The player holds the hanging string in one hand and strikes one side of the triangle with the steel rod in the other. The sound is clear, high and rings for a long time thanks to the metal; the player can mute it with the string hand to cut the sound off. Striking different places gives slightly different colours.",
+   "range": "No fixed pitch: the triangle is unpitched percussion — it makes one high, clear, jingling sound, not a definite note.",
+   "techniques": [
+    {
+     "name": "Single stroke",
+     "description": "One clear strike for a sparkling accent."
+    },
+    {
+     "name": "Roll / tremolo",
+     "description": "Rolling the rod quickly back and forth between the two inner sides for a continuous ringing sound."
+    },
+    {
+     "name": "Dampening",
+     "description": "Stopping the triangle with the string hand to cut the sound at the right beat."
+    },
+    {
+     "name": "Pianissimo playing",
+     "description": "Striking very softly so the triangle only shimmers in the background, without covering the orchestra."
+    }
+   ],
+   "sound": "High, clear and lightly jingling, ringing for a long time in the air like a small sparkling star. The triangle is not loud, but it cuts through clearly even when the whole orchestra is playing. Struck softly it only decorates; struck hard and rolled it makes a continuous bright band.",
+   "orchestra_position": "At the very back, in the percussion section, usually played by a percussionist doubling on it. The player hangs it on a stand or holds the string, standing near the other small percussion instruments.",
+   "use_when": "Use for light, sparkling accents, refined videos, or whenever a small jingling sound is needed that still stands out. The triangle suits Christmas, fairy tales, or music needing a clear, magical feeling.",
+   "difficulty": "Beginner: very easy to start — just strike in time; even rolls and muting at the right moment need practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise striking in time and hearing how long the triangle rings; do not strike too hard, as its sound cuts through easily and can cover the orchestra if uncontrolled.",
+   "famous_players": [
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, using the triangle in many classical percussion works."
+    },
+    {
+     "name": "Colin Currie",
+     "note": "Classical percussionist, often performing works that feature the triangle in the orchestra."
+    },
+    {
+     "name": "Orchestral percussionists",
+     "note": "The triangle has few dedicated soloists; in the orchestra it is usually played by a percussionist doubling on it (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Piano Concerto No. 1 in E-flat major (famous triangle solo)",
+     "composer": "Franz Liszt"
+    },
+    {
+     "title": "Scheherazade",
+     "composer": "Nikolai Rimsky-Korsakov"
+    },
+    {
+     "title": "The Nutcracker",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "title": "Symphony No. 4 (3rd movement)",
+     "composer": "Johannes Brahms"
+    }
+   ],
+   "variants": "Orchestral triangle (steel, in many sizes from small to large); toy/educational triangles for children; different striking rods (steel, brass) for different colours.",
+   "mood": [
+    "sparkling",
+    "gentle",
+    "refined"
+   ]
+  }
+ },
+ {
+  "id": "I061",
+  "name_vi": "Glockenspiel",
+  "name_en": "glockenspiel",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "lấp lánh",
+   "trong trẻo",
+   "lễ hội"
+  ],
+  "example_piece": "Stars and Stripes Forever, John Philip Sousa",
+  "sound": "Âm kim loại trong, cao và lấp lánh như tiếng chuông nhỏ, ngân sáng và rất rõ, thường điểm xuyết trên đỉnh dàn nhạc. Tiếng glockenspiel cao hơn xylophone, trong và lạnh hơn, nghe như những ngôi sao nhỏ rơi. Vì âm ngân dài, các nốt chồng lên nhau tạo thành dải sáng liên tục.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, gần xylophone và vibraphone. Trong dàn diễu hành, glockenspiel dạng lyra được đeo trước ngực người chơi.",
+  "use_when": "Dùng cho video lễ hội, Giáng sinh, cảnh thần tiên, hoặc khi cần một tiếng chuông cao, sáng lấp lánh để điểm nhấn. Tiếng glockenspiel rất hợp với cảnh tuyết rơi, cổ tích, hoặc đoạn nhạc cần cảm giác trong trẻo, ma thuật.",
+  "description_vi": "Glockenspiel (tiếng Đức nghĩa là 'chuông chơi'), còn gọi là orchestra bells, là nhạc cụ gõ có các thanh thép nhỏ xếp như phím piano, không có ống cộng hưởng. Glockenspiel có nguồn gốc từ châu Âu thế kỷ 17–18, phát triển từ bộ chuông tay, rồi trở thành nhạc cụ chuẩn của dàn giao hưởng và dàn diễu hành. Khác với xylophone bằng gỗ, glockenspiel bằng thép nên âm cao, trong và ngân lâu hơn.",
+  "how_it_works_vi": "Người chơi dùng dùi đầu cứng (nhựa, nhôm hoặc đồng) gõ lên các thanh thép; thanh thép rung và ngân dài như chuông nhỏ. Vì không có ống cộng hưởng và không có pedal chặn âm, các nốt ngân tự nhiên và chồng lên nhau, tạo cảm giác lấp lánh. Nhạc glockenspiel thường được viết thấp hơn hai quãng 8 so với âm nghe thật.",
+  "range_vi": "Đàn hòa nhạc thường có khoảng 2,5–3 quãng tám; âm nghe thật cao hơn nốt viết hai quãng 8. (Theo nguồn đã kiểm chứng.)",
+  "techniques_vi": [
+   {
+    "name": "Chơi 2 dùi",
+    "description": "Cách chơi cơ bản cho giai điệu nhanh, rõ từng nốt."
+   },
+   {
+    "name": "Roll",
+    "description": "Lăn dùi nhanh trên một thanh để kéo dài âm, vì glockenspiel ít khi cần roll do âm đã ngân dài."
+   },
+   {
+    "name": "Chơi pianissimo",
+    "description": "Gõ rất nhẹ để tiếng chuông chỉ lấp lánh nền, không át dàn nhạc."
+   },
+   {
+    "name": "Dập âm bằng tay",
+    "description": "Dùng tay chặn thanh thép để cắt âm khi cần câu nhạc gọn."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, thường biểu diễn glockenspiel trong chương trình độc tấu."
+   },
+   {
+    "name": "Ruth Underwood",
+    "note": "Nghệ sĩ bộ gõ của Frank Zappa, nổi tiếng với glockenspiel và marimba trong nhạc rock thử nghiệm."
+   },
+   {
+    "name": "Các nhạc công bộ gõ dàn nhạc giao hưởng",
+    "note": "Glockenspiel ít có nghệ sĩ solo chuyên biệt; trong dàn nhạc, nó thường do nhạc công bộ gõ kiêm thêm (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Stars and Stripes Forever",
+    "composer": "John Philip Sousa"
+   },
+   {
+    "title": "The Magic Flute (chuông của Papageno)",
+    "composer": "Wolfgang Amadeus Mozart"
+   },
+   {
+    "title": "The Sorcerer's Apprentice",
+    "composer": "Paul Dukas"
+   },
+   {
+    "title": "1812 Overture",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   }
+  ],
+  "variants_vi": "Glockenspiel hòa nhạc (đặt trên giá, thanh thép); glockenspiel diễu hành (lyra, khung hình đàn lia, đeo trước ngực); bell kit (bộ chuông nhỏ trong hộp, dùng cho học sinh).",
+  "difficulty_vi": "Cơ bản: rất dễ làm quen, đọc nốt và gõ đúng thanh là chơi được; chơi nhanh và kiểm soát độ ngân cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập thang âm với 2 dùi, gõ nhẹ vì tiếng glockenspiel rất xuyên và dễ át dàn nhạc; chú ý không dùng dùi quá cứng trên thanh thép mỏng để tránh làm hỏng thanh.",
+  "source_urls": [
+   "https://www.tonalics.com/blog/glockenspiel-vs-xylophone-vs-marimba-vs-vibraphone",
+   "https://bandtrainer.net/guides/bells-xylophone-marimba-vibraphone"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Glockenspiel.jpg/960px-Glockenspiel.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Glockenspiel.jpg",
+    "caption_vi": "Đàn glockenspiel với các thanh thép",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Glockenspiel-malletech.jpg/960px-Glockenspiel-malletech.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Glockenspiel-malletech.jpg",
+    "caption_vi": "Glockenspiel hòa nhạc",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Glockenspiel",
+   "family": "Percussion",
+   "description": "The glockenspiel (German for 'bell play'), also called orchestra bells, is a percussion instrument with small steel bars laid out like a piano keyboard, with no resonator tubes. It comes from 17th–18th-century Europe, developed from hand bells, and became a standard orchestral and marching instrument. Unlike the wooden xylophone, the steel glockenspiel sounds higher, clearer and rings longer.",
+   "how_it_works": "The player strikes the steel bars with hard-headed mallets (plastic, aluminium or brass); the steel vibrates and rings like a small bell. With no resonators and no damper pedal, notes ring naturally and overlap, creating a sparkling effect. Glockenspiel music is usually written two octaves lower than it sounds.",
+   "range": "Concert instruments usually have about 2.5–3 octaves; the sounding pitch is two octaves higher than written. (From a verified source.)",
+   "techniques": [
+    {
+     "name": "Two-mallet playing",
+     "description": "The basic way to play fast, clear melodies."
+    },
+    {
+     "name": "Roll",
+     "description": "Rapid rolling on one bar to lengthen a note, though the glockenspiel rarely needs it because its sound already rings long."
+    },
+    {
+     "name": "Pianissimo playing",
+     "description": "Striking very softly so the bell sound only shimmers in the background."
+    },
+    {
+     "name": "Hand dampening",
+     "description": "Stopping a steel bar with the hand to cut the sound when a clean phrase is needed."
+    }
+   ],
+   "sound": "A clear, high, sparkling metal sound like small bells, ringing brightly and very clearly, usually decorating the top of the orchestra. The glockenspiel is higher than the xylophone, clearer and colder, like small falling stars. Because notes ring long, they overlap into a continuous band of light.",
+   "orchestra_position": "At the very back, in the percussion section, near the xylophone and vibraphone. In marching bands the lyra-form glockenspiel is worn on the chest.",
+   "use_when": "Use for festival, Christmas or fairy-tale videos, or whenever a high, bright, sparkling bell sound is needed as an accent. The glockenspiel suits snowfall, fairy tales, or music needing a clear, magical feeling.",
+   "difficulty": "Beginner: very easy to learn — read the notes and strike the right bar; fast playing and controlling the long ring need practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise scales with two mallets and strike softly, as the glockenspiel cuts through easily; avoid mallets that are too hard on thin steel bars.",
+   "famous_players": [
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, often performing on glockenspiel in solo recitals."
+    },
+    {
+     "name": "Ruth Underwood",
+     "note": "Percussionist with Frank Zappa, famous for glockenspiel and marimba in experimental rock."
+    },
+    {
+     "name": "Orchestral percussionists",
+     "note": "The glockenspiel has few dedicated soloists; in the orchestra it is usually played by a percussionist doubling on it (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Stars and Stripes Forever",
+     "composer": "John Philip Sousa"
+    },
+    {
+     "title": "The Magic Flute (Papageno's bells)",
+     "composer": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "title": "The Sorcerer's Apprentice",
+     "composer": "Paul Dukas"
+    },
+    {
+     "title": "1812 Overture",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    }
+   ],
+   "variants": "Concert glockenspiel (on a stand, steel bars); marching glockenspiel (lyra, lyre-shaped frame worn on the chest); bell kit (small bells in a case, used by students).",
+   "mood": [
+    "sparkling",
+    "clear",
+    "festive"
+   ]
+  }
+ },
+ {
+  "id": "I063",
+  "name_vi": "Chuông ống",
+  "name_en": "tubular bells",
+  "family": "Gõ",
+  "level": "trung_cap",
+  "mood": [
+   "trang nghiêm",
+   "ma mị",
+   "hùng tráng"
+  ],
+  "example_piece": "Tubular Bells, Mike Oldfield",
+  "sound": "Âm chuông ống vang sâu, ngân dài và trang nghiêm như chuông nhà thờ, từ trầm ấm đến cao vút. Tiếng chuông không sắc như glockenspiel mà dày, tối và lan rộng, nghe vừa thiêng liêng vừa ma mị. Một cú gõ có thể ngân hàng chục giây, lấp đầy cả phòng hòa nhạc.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc; thường chỉ xuất hiện khi tác phẩm yêu cầu. Bộ chuông ống chiếm nhiều diện tích vì các ống dài treo thẳng đứng trên khung cao.",
+  "use_when": "Dùng cho video Halloween, mở đầu huyền bí, cảnh trang nghiêm, hoặc khi cần tiếng chuông vang dài tạo không khí. Chuông ống rất hợp với nhà thờ, lễ hội, phim kinh dị, hoặc đoạn nhạc cần cảm giác thiêng liêng và ma mị.",
+  "description_vi": "Chuông ống, còn gọi là tubular bells hay orchestral chimes, là bộ ống kim loại dài treo thẳng đứng trên khung, mỗi ống cho một nốt nhạc. Chuông ống xuất hiện trong dàn nhạc từ thế kỷ 19, mô phỏng tiếng chuông nhà thờ nhưng gọn nhẹ hơn, và trở nên nổi tiếng toàn cầu nhờ album 'Tubular Bells' của Mike Oldfield năm 1973, với giai điệu mở đầu dùng trong phim 'The Exorcist'.",
+  "how_it_works_vi": "Người chơi dùng dùi đầu bọc da hoặc nhựa gõ vào đầu trên của ống kim loại; ống rung và ngân dài như chuông nhà thờ. Mỗi ống được cắt theo độ dài khác nhau để cho một cao độ khác nhau, xếp theo thứ tự như phím đàn. Có thể dập âm bằng tay hoặc pedal để cắt tiếng khi cần.",
+  "range_vi": "Chưa kiểm chứng dải chuẩn duy nhất: chuông ống là nhạc cụ định âm, mỗi bộ có số ống khác nhau tùy nhà sản xuất và tác phẩm; không ghi con số cụ thể khi chưa kiểm chứng được.",
+  "techniques_vi": [
+   {
+    "name": "Gõ đơn",
+    "description": "Gõ một cú rõ ràng để tạo tiếng chuông ngân dài, trang nghiêm."
+   },
+   {
+    "name": "Chơi giai điệu",
+    "description": "Gõ liên tiếp các ống khác nhau để chơi giai điệu chuông, như trong album của Mike Oldfield."
+   },
+   {
+    "name": "Dập âm",
+    "description": "Dùng tay hoặc pedal chặn ống để cắt âm đúng lúc, tránh các nốt chồng lên nhau."
+   },
+   {
+    "name": "Roll / tremolo",
+    "description": "Gõ nhanh luân phiên hai dùi trên một ống để tạo âm ngân mạnh hơn."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Mike Oldfield",
+    "note": "Nhạc sĩ người Anh, tác giả album 'Tubular Bells' (1973), đưa chuông ống thành nhạc cụ chính của một album nhạc rock."
+   },
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, dùng chuông ống trong nhiều tác phẩm bộ gõ cổ điển."
+   },
+   {
+    "name": "Các nhạc công bộ gõ dàn nhạc giao hưởng",
+    "note": "Chuông ống ít có nghệ sĩ solo chuyên biệt; trong dàn nhạc, nó thường do nhạc công bộ gõ kiêm thêm (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Tubular Bells (album, 1973)",
+    "composer": "Mike Oldfield"
+   },
+   {
+    "title": "The Rite of Spring",
+    "composer": "Igor Stravinsky"
+   },
+   {
+    "title": "Symphonie fantastique (chương cuối)",
+    "composer": "Hector Berlioz"
+   },
+   {
+    "title": "1812 Overture",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   }
+  ],
+  "variants_vi": "Chuông ống hòa nhạc (bộ 18 ống là phổ biến, theo nhiều nguồn mô tả — chưa kiểm chứng số chuẩn duy nhất); chuông ống điện tử (mô phỏng âm chuông bằng bàn phím); chuông nhà thờ thật (carillon) là nhạc cụ khác, lớn hơn nhiều.",
+  "difficulty_vi": "Trung bình: gõ đúng ống theo nốt thì không khó, nhưng chơi giai điệu nhanh trên các ống dài, nặng và kiểm soát độ ngân cần luyện tập. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập đọc nốt và gõ đúng ống chậm rãi, nghe rõ độ ngân của từng ống; chú ý dùng dùi đầu mềm vừa phải để âm chuông vang mà không bị chói.",
+  "source_urls": [
+   "https://promusicvault.com/percussion-instruments/",
+   "https://en.wikipedia.org/wiki/Orchestral_percussion"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Tubular-bells.JPG/960px-Tubular-bells.JPG",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tubular-bells.JPG",
+    "caption_vi": "Bộ chuông ống treo trên khung",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Tubular Bells",
+   "family": "Percussion",
+   "description": "Tubular bells, also called orchestral chimes, are a set of long metal tubes hung vertically on a frame, each tube sounding one note. They entered the orchestra in the 19th century, imitating church bells in a compact form, and became famous worldwide through Mike Oldfield's 1973 album 'Tubular Bells', whose opening theme was used in the film 'The Exorcist'.",
+   "how_it_works": "The player strikes the top end of a metal tube with a leather- or plastic-headed mallet; the tube vibrates and rings long like a church bell. Each tube is cut to a different length for a different pitch, arranged in keyboard order. The sound can be damped by hand or pedal when needed.",
+   "range": "Not verified as a single standard range: tubular bells are a pitched instrument, but each set has a different number of tubes depending on the maker and the work; no specific figure is given without verification.",
+   "techniques": [
+    {
+     "name": "Single stroke",
+     "description": "One clear strike for a long, solemn bell sound."
+    },
+    {
+     "name": "Melody playing",
+     "description": "Striking successive tubes to play a bell melody, as in Mike Oldfield's album."
+    },
+    {
+     "name": "Dampening",
+     "description": "Stopping a tube by hand or pedal to cut the sound at the right moment, so notes do not blur together."
+    },
+    {
+     "name": "Roll / tremolo",
+     "description": "Rapid alternating strokes on one tube for a stronger, sustained sound."
+    }
+   ],
+   "sound": "A deep, solemn bell sound that rings long, like a church bell, from warm and low to high and clear. The sound is not sharp like the glockenspiel but thick, dark and spreading — both sacred and eerie. One strike can ring for many seconds, filling the whole concert hall.",
+   "orchestra_position": "At the very back, in the percussion section; it usually appears only when a work calls for it. A tubular-bell set takes up much space because the long tubes hang vertically on a tall frame.",
+   "use_when": "Use for Halloween, mysterious openings, solemn scenes, or whenever a long-ringing bell sound is needed to create atmosphere. Tubular bells suit churches, festivals, horror films, or music needing a sacred and eerie feeling.",
+   "difficulty": "Intermediate: striking the right tube by note is not hard, but playing fast melodies on long, heavy tubes and controlling the long ring need practice. (A general estimate.)",
+   "learning_note": "Beginners should practise reading notes and striking the right tube slowly, hearing how long each tube rings; use medium-soft mallets so the bell sounds full without becoming harsh.",
+   "famous_players": [
+    {
+     "name": "Mike Oldfield",
+     "note": "English musician, author of the album 'Tubular Bells' (1973), who made tubular bells the main instrument of a rock album."
+    },
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, using tubular bells in many classical percussion works."
+    },
+    {
+     "name": "Orchestral percussionists",
+     "note": "Tubular bells have few dedicated soloists; in the orchestra they are usually played by a percussionist doubling on them (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Tubular Bells (album, 1973)",
+     "composer": "Mike Oldfield"
+    },
+    {
+     "title": "The Rite of Spring",
+     "composer": "Igor Stravinsky"
+    },
+    {
+     "title": "Symphonie fantastique (finale)",
+     "composer": "Hector Berlioz"
+    },
+    {
+     "title": "1812 Overture",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    }
+   ],
+   "variants": "Concert tubular bells (a set of 18 tubes is common in many descriptions — the single standard number is not verified); electronic tubular bells (keyboard-simulated bell sound); real church bells (carillon) are a different, much larger instrument.",
+   "mood": [
+    "solemn",
+    "eerie",
+    "majestic"
+   ]
+  }
+ },
+ {
+  "id": "I064",
+  "name_vi": "Trống bass",
+  "name_en": "bass drum",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "hùng tráng",
+   "dồn dập",
+   "chiến trận"
+  ],
+  "example_piece": "Mars, the Bringer of War (The Planets), Gustav Holst",
+  "sound": "Âm trầm sâu, nặng và vang như tiếng sấm hoặc bước chân quân đội, từng tiếng đập làm rung cả dàn nhạc. Tiếng trống bass không chỉ nghe bằng tai mà còn cảm được bằng cơ thể, tạo sức nặng cho cao trào. Khi gõ nhẹ, nó như nhịp tim xa; khi gõ mạnh, nó như một cú nổ trầm.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, cạnh timpani và cymbals. Trong bộ trống, trống bass đặt nằm ngang ở trung tâm, dưới chân người chơi.",
+  "use_when": "Dùng cho trailer chiến trận, cảnh hành động, mở đầu hoành tráng, hoặc khi cần tiếng trống trầm nặng để tạo áp lực. Trống bass rất hợp với cảnh núi lở, sóng thần, hoặc đoạn nhạc cần cảm giác hùng tráng và dồn dập.",
+  "description_vi": "Trống bass, còn gọi là trống cái hay kick drum trong bộ trống, là trống trụ lớn, hai mặt da, đường kính lớn nhất trong bộ gõ dàn nhạc. Trống bass có nguồn gốc từ trống quân đội và trống lễ hội châu Âu, dùng để tạo nhịp trầm và điểm nhấn, rồi trở thành nhạc cụ chuẩn của dàn giao hưởng, dàn diễu hành và bộ trống hiện đại.",
+  "how_it_works_vi": "Trong dàn nhạc, người chơi dùng dùi lớn đầu bọc nỉ gõ vào một mặt trống, tạo tiếng trầm sâu và vang; trong bộ trống, trống bass đặt nằm ngang và người chơi đạp pedal để dùi đập vào mặt trống. Lực gõ, kích cỡ trống và độ căng mặt da quyết định độ sâu và độ vang của âm.",
+  "range_vi": "Không có cao độ cố định: trống bass là nhạc cụ gõ không định âm, chỉ tạo tiếng trầm sâu và nặng chứ không lên nốt nhạc cụ thể.",
+  "techniques_vi": [
+   {
+    "name": "Gõ bằng dùi lớn",
+    "description": "Dùng dùi đầu nỉ lớn để tạo tiếng trầm, vang và đầy."
+   },
+   {
+    "name": "Đạp pedal (kick drum)",
+    "description": "Dùng chân đạp pedal trong bộ trống để chơi nhịp bass nhanh và đều."
+   },
+   {
+    "name": "Roll",
+    "description": "Lăn dùi nhanh trên mặt trống để tạo âm trầm ngân liên tục, như sấm xa."
+   },
+   {
+    "name": "Dập âm",
+    "description": "Dùng tay hoặc gối chặn mặt trống để cắt âm, tạo tiếng gọn, khô."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "John Bonham",
+    "note": "Tay trống Led Zeppelin, nổi tiếng với tiếng trống bass lớn, sâu và mạnh mẽ chỉ bằng một pedal."
+   },
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, dùng trống bass trong nhiều tác phẩm bộ gõ cổ điển."
+   },
+   {
+    "name": "Các nhạc công bộ gõ dàn nhạc giao hưởng",
+    "note": "Trống bass dàn nhạc ít có nghệ sĩ solo chuyên biệt; trong dàn nhạc, nó thường do nhạc công bộ gõ kiêm thêm (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Mars, the Bringer of War (The Planets)",
+    "composer": "Gustav Holst"
+   },
+   {
+    "title": "1812 Overture",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   },
+   {
+    "title": "The Rite of Spring",
+    "composer": "Igor Stravinsky"
+   },
+   {
+    "title": "Symphony No. 4",
+    "composer": "Pyotr Ilyich Tchaikovsky"
+   }
+  ],
+  "variants_vi": "Trống bass dàn nhạc (đường kính lớn, đặt trên giá); trống bass diễu hành (đeo trước ngực); kick drum trong bộ trống (đường kính 18–24 inch, đạp bằng pedal); trống bass điện tử.",
+  "difficulty_vi": "Cơ bản: gõ một cú trống bass đúng nhịp thì rất dễ; chơi roll đều, kiểm soát độ vang và đạp pedal nhanh cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập gõ đúng nhịp với lực vừa phải, nghe rõ độ vang của trống; trong bộ trống, tập đạp pedal bằng cổ chân thay vì cả chân để chơi nhanh mà không mỏi.",
+  "source_urls": [
+   "https://www.daviddarling.info/encyclopedia_of_music/D/drum-kit.html",
+   "https://en.wikipedia.org/wiki/Orchestral_percussion"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mounted_concert_bass_drum.jpg/960px-Mounted_concert_bass_drum.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mounted_concert_bass_drum.jpg",
+    "caption_vi": "Trống bass hòa nhạc trên giá",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Bass Drum",
+   "family": "Percussion",
+   "description": "The bass drum, also called the kick drum in a drum kit, is a large cylindrical drum with two heads — the largest drum in the orchestral percussion section. It comes from European military and festival drums, used for deep beats and accents, and became a standard instrument of the symphony orchestra, marching bands and the modern drum kit.",
+   "how_it_works": "In the orchestra the player strikes one head with a large felt-headed mallet, making a deep, resonant sound; in a drum kit the bass drum lies on its side and the player presses a pedal so a beater hits the head. Stroke force, drum size and head tension decide how deep and resonant the sound is.",
+   "range": "No fixed pitch: the bass drum is unpitched percussion — it makes a deep, heavy sound, not a definite note.",
+   "techniques": [
+    {
+     "name": "Striking with a large mallet",
+     "description": "Using a big felt-headed mallet for a deep, full, resonant sound."
+    },
+    {
+     "name": "Pedal playing (kick drum)",
+     "description": "Pressing the pedal with the foot in a drum kit for fast, even bass beats."
+    },
+    {
+     "name": "Roll",
+     "description": "Rolling the mallets fast on the head for a continuous low rumble, like distant thunder."
+    },
+    {
+     "name": "Dampening",
+     "description": "Stopping the head with a hand or cushion to cut the sound, for a short, dry beat."
+    }
+   ],
+   "sound": "A deep, heavy, resonant sound like thunder or marching footsteps, each stroke shaking the whole orchestra. The bass drum is felt in the body as much as heard, giving weight to climaxes. Struck softly it sounds like a distant heartbeat; struck hard it is like a deep explosion.",
+   "orchestra_position": "At the very back, in the percussion section, beside the timpani and cymbals. In a drum kit the bass drum lies horizontally in the centre, under the player's feet.",
+   "use_when": "Use for battle trailers, action scenes, grand openings, or whenever a heavy, deep drum sound is needed to create pressure. The bass drum suits landslides, tidal waves, or music needing a majestic, driving feeling.",
+   "difficulty": "Beginner: striking one bass-drum beat in time is very easy; even rolls, resonance control and fast pedal work need practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise striking in time with moderate force, hearing the drum's resonance clearly; in a drum kit, practise pedal strokes with the ankle rather than the whole leg, to play fast without tiring.",
+   "famous_players": [
+    {
+     "name": "John Bonham",
+     "note": "Led Zeppelin's drummer, famous for a huge, deep bass-drum sound played with a single pedal."
+    },
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, using the bass drum in many classical percussion works."
+    },
+    {
+     "name": "Orchestral percussionists",
+     "note": "The orchestral bass drum has few dedicated soloists; in the orchestra it is usually played by a percussionist doubling on it (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Mars, the Bringer of War (The Planets)",
+     "composer": "Gustav Holst"
+    },
+    {
+     "title": "1812 Overture",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "title": "The Rite of Spring",
+     "composer": "Igor Stravinsky"
+    },
+    {
+     "title": "Symphony No. 4",
+     "composer": "Pyotr Ilyich Tchaikovsky"
+    }
+   ],
+   "variants": "Orchestral bass drum (large diameter, on a stand); marching bass drum (worn on the chest); kick drum in a drum kit (18–24 inches, pedal-played); electronic bass drum.",
+   "mood": [
+    "majestic",
+    "driving",
+    "warlike"
+   ]
+  }
+ },
+ {
+  "id": "I065",
+  "name_vi": "Tam-tam (Cồng lớn)",
+  "name_en": "tam-tam",
+  "family": "Gõ",
+  "level": "trung_cap",
+  "mood": [
+   "bí ẩn",
+   "hùng tráng",
+   "tâm linh"
+  ],
+  "example_piece": "Symphonie fantastique – March to the Scaffold, Hector Berlioz",
+  "sound": "Âm vang sâu, tối và lan rộng như sóng, một cú gõ có thể ngân rất lâu, nghe bí ẩn và đầy uy lực. Khác với cymbals chói và sắc, tam-tam cho âm tối, dày và mơ hồ, như tiếng vọng từ cõi khác. Khi gõ nhẹ, nó thì thầm; khi gõ mạnh, nó như một cơn bão kim loại.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc; thường chỉ xuất hiện khi tác phẩm yêu cầu. Tam-tam treo trên khung riêng vì kích cỡ lớn và cần không gian để âm lan.",
+  "use_when": "Dùng cho cảnh bí ẩn, tâm linh, kết thúc bi tráng, hoặc khi cần một tiếng vang trầm sâu nhấn mạnh khoảnh khắc lớn. Tam-tam rất hợp với phim kinh dị, tang lễ, cảnh siêu nhiên, hoặc đoạn nhạc cần cảm giác kinh hoàng và thiêng liêng.",
+  "description_vi": "Tam-tam, còn gọi là cồng lớn hay chau gong, là đĩa kim loại lớn, phẳng, không có núm giữa, treo thẳng đứng trên khung và gõ bằng dùi mềm. Tam-tam có nguồn gốc từ châu Á (Trung Quốc và Đông Nam Á), du nhập dàn nhạc phương Tây vào cuối thế kỷ 18, với Gossec dùng đầu tiên năm 1790; Berlioz sau đó dùng nó nhiều và khuyên dùng cho 'cảnh tang tóc hoặc nỗi kinh hoàng tột độ'.",
+  "how_it_works_vi": "Người chơi dùng dùi lớn đầu bọc nỉ gõ vào mặt đĩa; đĩa phẳng rung với nhiều tần số cùng lúc nên không cho một nốt rõ ràng mà cho một dải âm tối, sâu và lan rộng. Gõ nhẹ thì âm như sóng xa, gõ mạnh thì âm bùng lên rồi ngân rất lâu, có thể hàng chục giây. Khác với cồng có núm (bossed gong) cho một nốt rõ, tam-tam không có núm nên không định âm.",
+  "range_vi": "Không có cao độ cố định: tam-tam là nhạc cụ gõ không định âm; mặt phẳng của nó tạo ra nhiều âm chồng lên nhau chứ không phải một nốt nhạc cụ thể. (Theo Wikipedia về gong/tam-tam, đã kiểm chứng.)",
+  "techniques_vi": [
+   {
+    "name": "Gõ bằng dùi mềm",
+    "description": "Dùng dùi lớn đầu nỉ để tạo âm sâu, tối và lan rộng."
+   },
+   {
+    "name": "Roll / crescendo",
+    "description": "Lăn dùi nhanh và tăng dần lực để âm dâng lên như sóng, rồi bùng nổ."
+   },
+   {
+    "name": "Dập âm",
+    "description": "Dùng tay chặn đĩa để cắt âm đúng lúc, tạo điểm nhấn gọn."
+   },
+   {
+    "name": "Gõ nhẹ pianissimo",
+    "description": "Gõ rất nhẹ để tạo âm thì thầm, bí ẩn, như tiếng vọng xa."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Evelyn Glennie",
+    "note": "Nghệ sĩ bộ gõ solo, dùng tam-tam trong nhiều tác phẩm bộ gõ cổ điển và đương đại."
+   },
+   {
+    "name": "Colin Currie",
+    "note": "Nghệ sĩ bộ gõ cổ điển, thường biểu diễn các tác phẩm có tam-tam trong dàn nhạc."
+   },
+   {
+    "name": "Các nhạc công bộ gõ dàn nhạc giao hưởng",
+    "note": "Tam-tam ít có nghệ sĩ solo chuyên biệt; trong dàn nhạc, nó thường do nhạc công bộ gõ kiêm thêm (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Symphonie fantastique – March to the Scaffold",
+    "composer": "Hector Berlioz"
+   },
+   {
+    "title": "Also sprach Zarathustra",
+    "composer": "Richard Strauss"
+   },
+   {
+    "title": "The Rite of Spring",
+    "composer": "Igor Stravinsky"
+   },
+   {
+    "title": "Madama Butterfly",
+    "composer": "Giacomo Puccini"
+   }
+  ],
+  "variants_vi": "Tam-tam hòa nhạc (đường kính lớn, từ khoảng 60 cm đến hơn 1 m); cồng có núm (bossed gong, cho một nốt rõ, dùng trong gamelan); cồng nhỏ (nipple gong) và cồng bát (bowl gong) là các loại cồng khác, không phải tam-tam.",
+  "difficulty_vi": "Trung bình: gõ một cú tam-tam đúng lúc thì không khó, nhưng kiểm soát độ to, độ ngân và thời điểm dập âm cần kinh nghiệm và tai nghe tốt. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập gõ nhẹ trước để nghe rõ độ ngân của tam-tam, rồi mới tăng lực; luôn đứng vững và cầm dùi chắc vì tam-tam lớn, nặng và âm rất to khi gõ mạnh.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Orchestral_percussion",
+   "https://en.m.wikipedia.org/wiki/Tam-tam#Notes"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tam-tam.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tam-tam.jpg",
+    "caption_vi": "Tam-tam (cồng lớn) treo trên khung",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Tam-tam",
+   "family": "Percussion",
+   "description": "The tam-tam, also called the large gong or chau gong, is a large, flat metal disc with no raised centre boss, hung vertically on a frame and struck with a soft mallet. It comes from Asia (China and Southeast Asia), entered the Western orchestra in the late 18th century — Gossec used it first in 1790 — and Berlioz later used it often, recommending it for 'scenes of mourning or the dramatic depiction of extreme horror'.",
+   "how_it_works": "The player strikes the disc with a large felt-headed mallet; the flat disc vibrates at many frequencies at once, so it gives no single clear note but a dark, deep, spreading wash of sound. A soft strike sounds like a distant wave; a hard strike swells and rings for a very long time, sometimes tens of seconds. Unlike a bossed gong, which gives a clear note, the tam-tam has no boss and is unpitched.",
+   "range": "No fixed pitch: the tam-tam is unpitched percussion; its flat face produces many overlapping sounds rather than a single definite note. (From Wikipedia on gongs/tam-tam, verified.)",
+   "techniques": [
+    {
+     "name": "Soft-mallet stroke",
+     "description": "Using a large felt-headed mallet for a deep, dark, spreading sound."
+    },
+    {
+     "name": "Roll / crescendo",
+     "description": "Rolling fast and increasing force so the sound swells like a wave, then explodes."
+    },
+    {
+     "name": "Dampening",
+     "description": "Stopping the disc with a hand to cut the sound at the right moment."
+    },
+    {
+     "name": "Pianissimo stroke",
+     "description": "Striking very softly for a whispering, mysterious sound, like a distant echo."
+    }
+   ],
+   "sound": "A deep, dark, spreading resonance like a wave — one strike can ring for a very long time, sounding mysterious and powerful. Unlike the bright, sharp cymbals, the tam-tam gives a dark, thick, hazy sound, like an echo from another world. Softly struck it whispers; struck hard it is like a storm of metal.",
+   "orchestra_position": "At the very back, in the percussion section; it usually appears only when a work calls for it. The tam-tam hangs on its own frame because of its large size and the space its sound needs to spread.",
+   "use_when": "Use for mysterious, spiritual or tragic endings, or whenever a deep, resonant wash is needed to underline a great moment. The tam-tam suits horror films, funerals, supernatural scenes, or music needing horror and sacredness.",
+   "difficulty": "Intermediate: striking one tam-tam beat at the right moment is not hard, but controlling volume, sustain and the moment of dampening needs experience and a good ear. (A general estimate.)",
+   "learning_note": "Beginners should practise soft strokes first to hear the tam-tam's sustain clearly, then increase force; stand firmly and hold the mallet securely, as the tam-tam is large, heavy and very loud when struck hard.",
+   "famous_players": [
+    {
+     "name": "Evelyn Glennie",
+     "note": "Solo percussionist, using the tam-tam in many classical and contemporary percussion works."
+    },
+    {
+     "name": "Colin Currie",
+     "note": "Classical percussionist, often performing works that feature the tam-tam in the orchestra."
+    },
+    {
+     "name": "Orchestral percussionists",
+     "note": "The tam-tam has few dedicated soloists; in the orchestra it is usually played by a percussionist doubling on it (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Symphonie fantastique – March to the Scaffold",
+     "composer": "Hector Berlioz"
+    },
+    {
+     "title": "Also sprach Zarathustra",
+     "composer": "Richard Strauss"
+    },
+    {
+     "title": "The Rite of Spring",
+     "composer": "Igor Stravinsky"
+    },
+    {
+     "title": "Madama Butterfly",
+     "composer": "Giacomo Puccini"
+    }
+   ],
+   "variants": "Concert tam-tam (large diameter, from about 60 cm to over 1 m); bossed gong (gives a clear note, used in gamelan); small nipple gongs and bowl gongs are other gong types, not tam-tams.",
+   "mood": [
+    "mysterious",
+    "majestic",
+    "spiritual"
+   ]
+  }
+ },
+ {
+  "id": "I066",
+  "name_vi": "Castanets",
+  "name_en": "castanets",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "Tây Ban Nha",
+   "quyến rũ",
+   "nhịp nhàng"
+  ],
+  "example_piece": "Carmen – Habanera, Georges Bizet",
+  "sound": "Âm lách cách giòn, sắc và nhịp nhàng, hai mảnh gỗ gõ vào nhau tạo nhịp flamenco đặc trưng. Tiếng castanets nghe vui tai, nóng bỏng và rất Tây Ban Nha, vừa có độ giòn của gỗ, vừa có độ nảy của nhịp nhảy. Khi chơi nhanh, tiếng lách cách trở thành một dòng nhịp liên tục, quyến rũ.",
+  "orchestra_position": "Hàng cuối cùng, trong nhóm bộ gõ, phía sau dàn nhạc, thường do nhạc công bộ gõ kiêm thêm; dùng nhiều trong nhạc Tây Ban Nha và flamenco. Trong flamenco, castanets do chính vũ công chơi trong khi nhảy, ở trung tâm sân khấu.",
+  "use_when": "Dùng cho video Tây Ban Nha, flamenco, vũ điệu, hoặc khi cần nhịp lách cách giòn để tạo không khí nóng bỏng, rộn ràng. Tiếng castanets rất hợp với cảnh khiêu vũ, lễ hội, du lịch Tây Ban Nha, hoặc đoạn nhạc cần cảm giác quyến rũ và đam mê.",
+  "description_vi": "Castanets là cặp mảnh gỗ (hoặc vật liệu tổng hợp) hình vỏ sò, buộc bằng dây vào ngón tay cái, gõ vào nhau để tạo nhịp. Castanets có nguồn gốc từ Tây Ban Nha, gắn chặt với flamenco và nhạc cổ điển Tây Ban Nha, xuất hiện trong nhiều vở opera và ballet từ thế kỷ 19, nổi tiếng nhất là trong 'Carmen' của Bizet.",
+  "how_it_works_vi": "Người chơi đeo một cặp castanets vào mỗi tay (cặp ở tay phải thường cao hơn, cặp ở tay trái trầm hơn), gõ các ngón tay vào mảnh gỗ để tạo tiếng lách cách. Kỹ thuật gồm gõ đơn, gõ đôi và roll nhanh bằng các ngón tay, phối hợp với bước nhảy flamenco và nhịp guitar.",
+  "range_vi": "Không có cao độ cố định: castanets là nhạc cụ gõ không định âm, chỉ tạo nhịp lách cách giòn và sắc chứ không lên nốt nhạc cụ thể.",
+  "techniques_vi": [
+   {
+    "name": "Gõ đơn (single tap)",
+    "description": "Gõ một ngón tay vào castanets để tạo một tiếng lách cách rõ ràng."
+   },
+   {
+    "name": "Roll (carretilla)",
+    "description": "Lăn nhanh các ngón tay qua castanets để tạo tiếng lách cách liên tục."
+   },
+   {
+    "name": "Gõ đôi hai tay",
+    "description": "Phối hợp hai tay với cao độ khác nhau để tạo pattern nhịp phức tạp."
+   },
+   {
+    "name": "Chơi cùng bước nhảy flamenco",
+    "description": "Kết hợp tiếng castanets với tiếng gõ chân (zapateado) thành nhịp flamenco hoàn chỉnh."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Lucero Tena",
+    "note": "Nghệ sĩ castanets người Tây Ban Nha, nổi tiếng với các buổi độc tấu castanets cùng dàn nhạc."
+   },
+   {
+    "name": "Carmen Amaya",
+    "note": "Vũ công flamenco huyền thoại, nổi tiếng với castanets trong các điệu nhảy flamenco."
+   },
+   {
+    "name": "Các vũ công flamenco Tây Ban Nha",
+    "note": "Castanets chủ yếu do vũ công flamenco chơi trong khi nhảy, ít có nghệ sĩ hòa nhạc solo chuyên biệt (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Carmen – Habanera",
+    "composer": "Georges Bizet"
+   },
+   {
+    "title": "El amor brujo (Ritual Fire Dance)",
+    "composer": "Manuel de Falla"
+   },
+   {
+    "title": "Capriccio espagnol",
+    "composer": "Nikolai Rimsky-Korsakov"
+   },
+   {
+    "title": "Don Quixote (điệu nhảy Tây Ban Nha)",
+    "composer": "Ludwig Minkus"
+   }
+  ],
+  "variants_vi": "Castanets gỗ truyền thống (gỗ hồng sắc hoặc gỗ mun); castanets có tay cầm (handle castanets) dùng trong dàn nhạc, người chơi gõ bằng tay thay vì đeo vào ngón; castanets nhựa cho học sinh.",
+  "difficulty_vi": "Cơ bản đến trung bình: tạo được tiếng lách cách thì dễ; chơi roll nhanh, đều và phối hợp hai tay với nhịp flamenco cần luyện tập lâu. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập gõ đơn từng tay chậm rãi, nghe rõ tiếng của cặp cao và cặp trầm, rồi mới tập roll; đeo dây vừa chặt để castanets không tuột khi nhảy.",
+  "source_urls": [
+   "https://promusicvault.com/percussion-instruments/",
+   "https://www.daviddarling.info/encyclopedia_of_music/D/drum-kit.html"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Castanets.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Castanets.jpg",
+    "caption_vi": "Một cặp castanets",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Castanets",
+   "family": "Percussion",
+   "description": "Castanets are a pair of shell-shaped pieces of wood (or synthetic material), tied with a cord to the thumb and clicked together to make rhythm. They come from Spain, closely linked to flamenco and Spanish classical music, appearing in many operas and ballets from the 19th century, most famously in Bizet's 'Carmen'.",
+   "how_it_works": "The player wears one pair on each hand (the right-hand pair is usually higher, the left-hand pair lower) and taps the fingers against the wood to make a clicking sound. Techniques include single taps, double taps and fast finger rolls, coordinated with flamenco footwork and guitar rhythm.",
+   "range": "No fixed pitch: castanets are unpitched percussion — they make a crisp, sharp clicking rhythm, not definite notes.",
+   "techniques": [
+    {
+     "name": "Single tap",
+     "description": "One finger tap on the castanets for a single clear click."
+    },
+    {
+     "name": "Roll (carretilla)",
+     "description": "Rolling the fingers quickly across the castanets for a continuous clicking sound."
+    },
+    {
+     "name": "Two-hand playing",
+     "description": "Combining both hands at different pitches for complex rhythmic patterns."
+    },
+    {
+     "name": "Playing with flamenco footwork",
+     "description": "Combining castanet clicks with foot stamps (zapateado) into a complete flamenco rhythm."
+    }
+   ],
+   "sound": "A crisp, sharp, rhythmic click — two pieces of wood striking together to make the signature flamenco beat. The sound is cheerful, fiery and unmistakably Spanish, with both the crispness of wood and the bounce of dance rhythm. Played fast, the clicks become a continuous, seductive stream.",
+   "orchestra_position": "At the very back, in the percussion section, usually played by a percussionist doubling on it; widely used in Spanish music and flamenco. In flamenco, the castanets are played by the dancer while dancing, at the centre of the stage.",
+   "use_when": "Use for Spanish, flamenco or dance videos, or whenever a crisp clicking beat is needed for a fiery, lively atmosphere. Castanets suit dancing, festivals, travel in Spain, or music needing passion and seduction.",
+   "difficulty": "Beginner to intermediate: making a click is easy; fast, even rolls and coordinating both hands with flamenco rhythm need long practice. (A general estimate.)",
+   "learning_note": "Beginners should practise single taps with each hand slowly, hearing the high and low pairs clearly, before trying rolls; tie the cord snugly so the castanets do not slip while dancing.",
+   "famous_players": [
+    {
+     "name": "Lucero Tena",
+     "note": "Spanish castanet artist, famous for solo castanet recitals with orchestra."
+    },
+    {
+     "name": "Carmen Amaya",
+     "note": "Legendary flamenco dancer, famous for castanets in flamenco dance."
+    },
+    {
+     "name": "Spanish flamenco dancers",
+     "note": "Castanets are mainly played by flamenco dancers while dancing, with few dedicated concert soloists (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Carmen – Habanera",
+     "composer": "Georges Bizet"
+    },
+    {
+     "title": "El amor brujo (Ritual Fire Dance)",
+     "composer": "Manuel de Falla"
+    },
+    {
+     "title": "Capriccio espagnol",
+     "composer": "Nikolai Rimsky-Korsakov"
+    },
+    {
+     "title": "Don Quixote (Spanish dance)",
+     "composer": "Ludwig Minkus"
+    }
+   ],
+   "variants": "Traditional wooden castanets (rosewood or ebony); handle castanets, used in the orchestra and struck by hand instead of worn on the fingers; plastic castanets for students.",
+   "mood": [
+    "Spanish",
+    "seductive",
+    "rhythmic"
+   ]
+  }
+ },
+ {
+  "id": "I067",
+  "name_vi": "Maracas",
+  "name_en": "maracas",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "Latin",
+   "vui vẻ",
+   "nhảy múa"
+  ],
+  "example_piece": "La Bamba, Ritchie Valens",
+  "sound": "Âm sột soạt vui tai, lắc là ra nhịp, nghe nhẹ nhàng mà rộn ràng. Tiếng maracas không sắc như castanets mà mềm và ấm hơn, như tiếng cát chảy hoặc lá xào xạc. Khi lắc nhanh, tiếng sột soạt trở thành một dòng nhịp liên tục, rất hợp không khí tiệc tùng.",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc Latin, salsa, nhạc thiếu nhi và nhạc nhảy. Người chơi maracas thường đứng ở hàng bộ gõ phía sau ban nhạc, cạnh conga và timbales.",
+  "use_when": "Dùng cho video tiệc tùng, nhạc Latin, nội dung thiếu nhi, hoặc khi cần thêm nhịp lắc vui vẻ, dễ nghe. Tiếng maracas rất hợp với cảnh biển, lễ hội, khiêu vũ, hoặc đoạn nhạc cần cảm giác vui tươi và náo nhiệt.",
+  "description_vi": "Maracas là cặp nhạc cụ lắc, gồm bầu rỗng (truyền thống làm từ quả bầu khô, ngày nay thường bằng gỗ hoặc nhựa) chứa hạt hoặc sỏi bên trong, gắn với tay cầm. Maracas có nguồn gốc từ người bản địa châu Mỹ Latinh, được người châu Phi và châu Âu tiếp nhận, rồi trở thành nhạc cụ đặc trưng của salsa, samba và nhạc Latin nói chung.",
+  "how_it_works_vi": "Người chơi cầm một chiếc maracas mỗi tay và lắc: hạt bên trong va vào thành bầu tạo tiếng sột soạt. Lắc mạnh cho tiếng to và sắc, lắc nhẹ cho tiếng mềm; có thể lắc theo nhịp, xoay cổ tay, hoặc gõ bầu vào tay để tạo điểm nhấn. Hai chiếc maracas thường có cao độ hơi khác nhau để tạo đối đáp.",
+  "range_vi": "Không có cao độ cố định: maracas là nhạc cụ gõ không định âm, chỉ tạo tiếng sột soạt theo nhịp chứ không lên nốt nhạc cụ thể.",
+  "techniques_vi": [
+   {
+    "name": "Lắc theo nhịp (shake)",
+    "description": "Lắc đều theo nhịp nhạc để tạo nền sột soạt liên tục."
+   },
+   {
+    "name": "Lắc đôi (double shake)",
+    "description": "Lắc nhanh hai lần trong một nhịp để tạo pattern phức tạp hơn."
+   },
+   {
+    "name": "Xoay cổ tay",
+    "description": "Xoay cổ tay để hạt lăn đều trong bầu, tạo âm mềm và liền mạch."
+   },
+   {
+    "name": "Gõ bầu vào tay",
+    "description": "Gõ bầu maracas vào lòng bàn tay để tạo điểm nhấn sắc, như tiếng vỗ."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Tito Puente",
+    "note": "Vua nhạc Latin, nghệ sĩ bộ gõ chơi maracas, timbales và nhiều nhạc cụ Latin trong các ban nhạc mambo và salsa."
+   },
+   {
+    "name": "Airto Moreira",
+    "note": "Nghệ sĩ bộ gõ Brazil, nổi tiếng với maracas và nhiều nhạc cụ lắc trong nhạc jazz Latin."
+   },
+   {
+    "name": "Các nhạc công bộ gõ Latin",
+    "note": "Maracas ít có nghệ sĩ solo chuyên biệt; nó thường do nhạc công bộ gõ trong ban nhạc salsa chơi (ghi chú: không bịa nghệ sĩ solo)."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "La Bamba",
+    "composer": "Ritchie Valens"
+   },
+   {
+    "title": "Oye Como Va",
+    "composer": "Tito Puente"
+   },
+   {
+    "title": "Mambo No. 5",
+    "composer": "Pérez Prado"
+   },
+   {
+    "title": "Bésame Mucho",
+    "composer": "Consuelo Velázquez"
+   }
+  ],
+  "variants_vi": "Maracas truyền thống bằng quả bầu khô; maracas gỗ (âm ấm, trầm); maracas nhựa (âm sáng, bền, dùng cho trẻ em và biểu diễn); maracas lớn cho ban nhạc và maracas mini cho trẻ em.",
+  "difficulty_vi": "Cơ bản: rất dễ bắt đầu, chỉ cần lắc theo nhịp là chơi được; lắc đều, nhanh và đúng pattern salsa cần luyện tập ở mức trung bình. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập lắc đều theo nhịp chậm, nghe rõ tiếng sột soạt của từng chiếc; chú ý thả lỏng cổ tay để lắc lâu không mỏi.",
+  "source_urls": [
+   "https://www.musicradar.com/tuition/tech/a-quick-guide-to-percussion-for-the-electronic-producer-607554",
+   "https://www.sweetwater.com/insync/world-percussion-with-karl-perazzo/"
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Maracas.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Maracas.jpg",
+    "caption_vi": "Một cặp maracas",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Maracas",
+   "family": "Percussion",
+   "description": "Maracas are a pair of shakers: a hollow shell (traditionally a dried gourd, today often wood or plastic) filled with seeds or pebbles, attached to a handle. They come from the indigenous peoples of Latin America, were taken up by African and European musicians, and became a signature instrument of salsa, samba and Latin music in general.",
+   "how_it_works": "The player holds one maraca in each hand and shakes it: the seeds inside hit the shell, making a rustling sound. A hard shake gives a loud, sharp sound; a soft shake gives a gentle one. Players shake in rhythm, rotate the wrist, or tap the shell against the hand for accents. The two maracas usually have slightly different pitches for call and response.",
+   "range": "No fixed pitch: maracas are unpitched percussion — they make a rustling sound in rhythm, not definite notes.",
+   "techniques": [
+    {
+     "name": "Rhythmic shake",
+     "description": "Shaking evenly in time to make a continuous rustling background."
+    },
+    {
+     "name": "Double shake",
+     "description": "Two quick shakes in one beat for a more complex pattern."
+    },
+    {
+     "name": "Wrist rotation",
+     "description": "Rotating the wrist so the seeds roll evenly inside the shell, for a soft, smooth sound."
+    },
+    {
+     "name": "Tapping the shell on the hand",
+     "description": "Hitting the maraca shell against the palm for a sharp accent, like a clap."
+    }
+   ],
+   "sound": "A cheerful rustling sound — shake and the beat appears, light yet lively. Maracas are softer and warmer than castanets, like flowing sand or rustling leaves. Shaken fast, the rustling becomes a continuous rhythmic stream, perfect for parties.",
+   "orchestra_position": "Not part of the symphony orchestra; used in Latin music, salsa, children's music and dance music. Maraca players usually stand in the percussion row at the back of the band, beside congas and timbales.",
+   "use_when": "Use for party, Latin or children's videos, or whenever a cheerful shaking beat is needed. Maracas suit beaches, festivals, dancing, or music needing a joyful, festive feeling.",
+   "difficulty": "Beginner: very easy to start — just shake in time; even, fast shaking in correct salsa patterns needs practice at intermediate level. (A general estimate.)",
+   "learning_note": "Beginners should practise shaking evenly at a slow tempo, hearing the rustle of each maraca clearly; keep the wrist relaxed so long shaking does not tire it.",
+   "famous_players": [
+    {
+     "name": "Tito Puente",
+     "note": "King of Latin music, a percussionist who played maracas, timbales and many Latin instruments in mambo and salsa bands."
+    },
+    {
+     "name": "Airto Moreira",
+     "note": "Brazilian percussionist, famous for maracas and many shakers in Latin jazz."
+    },
+    {
+     "name": "Latin percussionists",
+     "note": "Maracas have few dedicated soloists; they are usually played by a percussionist in a salsa band (note: no soloist invented)."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "La Bamba",
+     "composer": "Ritchie Valens"
+    },
+    {
+     "title": "Oye Como Va",
+     "composer": "Tito Puente"
+    },
+    {
+     "title": "Mambo No. 5",
+     "composer": "Pérez Prado"
+    },
+    {
+     "title": "Bésame Mucho",
+     "composer": "Consuelo Velázquez"
+    }
+   ],
+   "variants": "Traditional maracas made from dried gourds; wooden maracas (warm, deep sound); plastic maracas (bright, durable, used for children and performance); large maracas for bands and mini maracas for children.",
+   "mood": [
+    "Latin",
+    "cheerful",
+    "dance"
+   ]
+  }
+ },
+ {
+  "id": "I068",
+  "name_vi": "Timbales",
+  "name_en": "timbales",
+  "family": "Gõ",
+  "level": "trung_cap",
+  "mood": [
+   "Latin",
+   "sôi động",
+   "nhảy múa"
+  ],
+  "example_piece": "Oye Como Va, Tito Puente",
+  "sound": "Âm kim loại sắc, giòn và vang, gõ bằng dùi tạo nhịp Latin dồn dập, nghe là muốn nhảy. Tiếng timbales vừa có độ sắc của kim loại, vừa có độ vang của mặt trống, khác hẳn conga ấm bằng tay và djembe trầm bằng gỗ. Khi chơi cascara trên thành trống, tiếng lách cách khô và rõ như tiếng gõ kim loại.",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc Latin, salsa, mambo và ban nhạc jazz Latin. Người chơi timbales thường đứng ở hàng bộ gõ phía sau ban nhạc, sau giá trống, với cowbell gắn phía trên.",
+  "use_when": "Dùng cho video salsa, nhảy Latin, tiệc tùng, hoặc khi cần nhịp trống kim loại sắc, sôi động và bắt tai. Tiếng timbales rất hợp với cảnh khiêu vũ, lễ hội đường phố, hoặc đoạn nhạc cần cảm giác nóng bỏng và dồn dập.",
+  "description_vi": "Timbales, còn gọi là pailas, là cặp trống kim loại nông, một mặt da, đặt trên giá, chơi bằng dùi. Timbales có nguồn gốc từ Cuba đầu thế kỷ 20, phát triển từ trống timpani châu Âu dùng trong các ban nhạc danzón, rồi trở thành trái tim nhịp điệu của mambo, salsa và Latin jazz.",
+  "how_it_works_vi": "Người chơi đứng sau giá, dùng hai dùi mỏng gõ lên mặt trống, vành trống và thành trống kim loại để tạo nhiều âm sắc khác nhau. Kỹ thuật đặc trưng là cascara — gõ vào thành trống tạo tiếng lách cách khô; ngoài ra còn gõ chuông bò (cowbell) và khối gỗ (woodblock) gắn trên giá để tạo thêm lớp nhịp.",
+  "range_vi": "Không có cao độ cố định: timbales là nhạc cụ gõ không định âm, chỉ khác nhau về độ cao tương đối giữa trống lớn và trống nhỏ, không lên nốt chuẩn.",
+  "techniques_vi": [
+   {
+    "name": "Cascara",
+    "description": "Gõ vào thành trống kim loại để tạo tiếng lách cách khô, là pattern nền của salsa."
+   },
+   {
+    "name": "Rimshot",
+    "description": "Gõ đồng thời vào mặt trống và vành để tạo tiếng sắc, đanh."
+   },
+   {
+    "name": "Abánico (quạt)",
+    "description": "Kỹ thuật solo nhanh, gõ liên tiếp như quạt mở, tạo cao trào."
+   },
+   {
+    "name": "Chơi cowbell và woodblock",
+    "description": "Gõ chuông bò và khối gỗ gắn trên giá để thêm lớp nhịp, thường dùng trong mambo."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Tito Puente",
+    "note": "Vua timbales, bandleader mambo và salsa người Mỹ gốc Puerto Rico, người đưa timbales thành nhạc cụ solo."
+   },
+   {
+    "name": "Karl Perazzo",
+    "note": "Nghệ sĩ timbales của Santana, nổi tiếng với kỹ thuật timbales trong Latin rock."
+   },
+   {
+    "name": "Sheila E.",
+    "note": "Nghệ sĩ bộ gõ người Mỹ, nổi tiếng với timbales và trống Latin trong nhạc pop và funk."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Oye Como Va",
+    "composer": "Tito Puente"
+   },
+   {
+    "title": "Ran Kan Kan",
+    "composer": "Tito Puente"
+   },
+   {
+    "title": "Black Magic Woman",
+    "composer": "Santana"
+   },
+   {
+    "title": "El Rey del Timbal",
+    "composer": "Tito Puente"
+   }
+  ],
+  "variants_vi": "Timbales chuẩn gồm 2 trống 14 và 15 inch; loại nhỏ (timbalitos) và loại lớn cho ban nhạc; timbales có thêm chuông bò mambo và cha-cha, khối gỗ, và cymbal gắn trên giá.",
+  "difficulty_vi": "Trung bình: gõ được nhịp cơ bản thì dễ làm quen, nhưng chơi cascara đều, solo abanico nhanh và phối hợp cowbell cần luyện tập lâu. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập pattern cascara chậm rãi trên thành trống trước, rồi mới ghép với mặt trống và cowbell; chú ý cầm dùi nhẹ để âm kim loại không bị chói và tay không mỏi.",
+  "source_urls": [
+   "https://www.sweetwater.com/insync/world-percussion-with-karl-perazzo/",
+   "https://www.musicradar.com/tuition/tech/a-quick-guide-to-percussion-for-the-electronic-producer-607554"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Timbalesy_HLTBR-1011_firmy_Hayman.jpg/960px-Timbalesy_HLTBR-1011_firmy_Hayman.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Timbalesy_HLTBR-1011_firmy_Hayman.jpg",
+    "caption_vi": "Một bộ timbales trên giá",
+    "is_main": "True"
+   }
+  ],
+  "en": {
+   "name": "Timbales",
+   "family": "Percussion",
+   "description": "Timbales, also called pailas, are a pair of shallow single-headed metal drums on a stand, played with sticks. They come from early-20th-century Cuba, developed from European timpani used in danzón bands, and became the rhythmic heart of mambo, salsa and Latin jazz.",
+   "how_it_works": "The player stands behind the stand and strikes the drumheads, rims and metal shells with two thin sticks, for many different colours. The signature technique is the cascara — striking the shell for a dry clicking sound; cowbells and woodblocks mounted on the stand add further rhythmic layers.",
+   "range": "No fixed pitch: timbales are unpitched percussion, differing only in relative height between the larger and smaller drums, not in definite notes.",
+   "techniques": [
+    {
+     "name": "Cascara",
+     "description": "Striking the metal shell for a dry clicking sound — the basic salsa pattern."
+    },
+    {
+     "name": "Rimshot",
+     "description": "Striking the head and rim together for a sharp, cracking sound."
+    },
+    {
+     "name": "Abanico (fan)",
+     "description": "A fast solo technique, striking in quick succession like an opening fan, for a climax."
+    },
+    {
+     "name": "Cowbell and woodblock playing",
+     "description": "Striking the cowbell and woodblock mounted on the stand for extra rhythmic layers, often used in mambo."
+    }
+   ],
+   "sound": "A sharp, crisp, ringing metal sound, struck with sticks to make a driving Latin beat that makes listeners want to dance. Timbales have both the sharpness of metal and the resonance of a drumhead, unlike the warm hand-played conga and the deep wooden djembe. The cascara on the shell sounds dry and clear, like struck metal.",
+   "orchestra_position": "Not part of the symphony orchestra; used in Latin music, salsa, mambo and Latin jazz bands. Timbale players usually stand in the percussion row at the back of the band, behind their stand, with cowbells mounted above.",
+   "use_when": "Use for salsa, Latin dance or party videos, or whenever a sharp, lively metal drum beat is needed. Timbales suit dancing, street festivals, or music needing a hot, driving feeling.",
+   "difficulty": "Intermediate: a basic beat is easy to learn, but even cascara, fast abanico solos and cowbell coordination need long practice. (A general estimate.)",
+   "learning_note": "Beginners should practise the cascara pattern slowly on the shell first, then combine it with the heads and cowbell; hold the sticks lightly so the metal sound is not harsh and the hands do not tire.",
+   "famous_players": [
+    {
+     "name": "Tito Puente",
+     "note": "King of the timbales, mambo and salsa bandleader of Puerto Rican origin, who made the timbales a solo instrument."
+    },
+    {
+     "name": "Karl Perazzo",
+     "note": "Santana's timbale player, famous for timbales technique in Latin rock."
+    },
+    {
+     "name": "Sheila E.",
+     "note": "American percussionist, famous for timbales and Latin drums in pop and funk."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Oye Como Va",
+     "composer": "Tito Puente"
+    },
+    {
+     "title": "Ran Kan Kan",
+     "composer": "Tito Puente"
+    },
+    {
+     "title": "Black Magic Woman",
+     "composer": "Santana"
+    },
+    {
+     "title": "El Rey del Timbal",
+     "composer": "Tito Puente"
+    }
+   ],
+   "variants": "Standard timbales of 14 and 15 inches; small timbalitos and larger sets for bands; timbales with mambo and cha-cha cowbells, woodblocks and cymbals mounted on the stand.",
+   "mood": [
+    "Latin",
+    "lively",
+    "dance"
+   ]
+  }
+ },
+ {
+  "id": "I069",
+  "name_vi": "Steelpan",
+  "name_en": "steelpan",
+  "family": "Gõ",
+  "level": "co_ban",
+  "mood": [
+   "biển cả",
+   "vui vẻ",
+   "thư giãn"
+  ],
+  "example_piece": "Yellow Bird, Harry Belafonte",
+  "sound": "Âm kim loại trong, sáng và du dương, giai điệu vang lên như nắng biển Caribe, nghe vui vẻ, thư giãn và rất đặc biệt. Tiếng steelpan vừa có độ trong của chuông, vừa có độ ấm của giai điệu hát, khác hẳn glockenspiel lạnh và sắc. Khi chơi cả steelband, âm thanh trở nên đầy đặn như một dàn nhạc.",
+  "orchestra_position": "Không thuộc dàn giao hưởng, dùng trong nhạc calypso, soca vùng Caribe và lễ hội đường phố Trinidad. Trong steelband, các pan xếp thành hàng theo giọng: tenor phía trước, bass phía sau, giống như dàn nhạc giao hưởng thu nhỏ.",
+  "use_when": "Dùng cho video du lịch biển, mùa hè, lễ hội Caribe, hoặc khi cần giai điệu gõ sáng, vui và lạ tai. Tiếng steelpan rất hợp với cảnh bãi biển, nắng vàng, tiệc ngoài trời, hoặc đoạn nhạc cần cảm giác thư giãn và tươi sáng.",
+  "description_vi": "Steelpan, còn gọi là steel drum hay pan, là nhạc cụ gõ có cao độ, làm từ đáy thùng dầu thép 55 gallon, bề mặt được đập lõm thành nhiều ô nốt, mỗi ô cho một nốt nhạc. Steelpan ra đời ở Trinidad và Tobago vào thập niên 1930, sau khi trống da bị cấm, người dân dùng thùng thiếc, nắp thùng rác rồi thùng dầu để chơi nhạc lễ hội Carnival; đến năm 1992, steelpan được công nhận là nhạc cụ quốc gia của Trinidad và Tobago.",
+  "how_it_works_vi": "Người chế tạo nung nóng đáy thùng dầu rồi dùng búa đập tạo các ô nốt lõm hoặc lồi, lên dây từng ô bằng cách gõ và mài cho đến khi đúng cao độ. Người chơi dùng hai dùi đầu bọc cao su gõ lên các ô nốt để chơi giai điệu và hợp âm; mỗi loại pan (tenor, double second, bass) đảm nhận một giọng khác nhau trong ban nhạc steelband.",
+  "range_vi": "Chưa kiểm chứng dải chuẩn duy nhất: steelpan là nhạc cụ định âm, nhưng dải âm khác nhau theo từng loại pan (tenor, double tenor, bass...), không có một dải chung duy nhất để ghi con số cụ thể khi chưa kiểm chứng được.",
+  "techniques_vi": [
+   {
+    "name": "Chơi giai điệu 2 dùi",
+    "description": "Dùng hai dùi gõ lên các ô nốt để chơi giai điệu, như chơi piano bằng dùi."
+   },
+   {
+    "name": "Chơi hợp âm / roll",
+    "description": "Gõ nhanh luân phiên hai dùi trên một ô nốt để kéo dài âm, hoặc gõ nhiều ô cùng lúc để tạo hợp âm."
+   },
+   {
+    "name": "Chơi trong steelband",
+    "description": "Phối hợp nhiều loại pan khác nhau (tenor lead, harmony, bass) thành một dàn nhạc đầy đủ."
+   },
+   {
+    "name": "Lên dây pan (tuning)",
+    "description": "Thợ chế tạo dùng búa gõ và mài từng ô nốt để chỉnh cao độ, là kỹ năng thủ công đặc biệt của steelpan."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Ellie Mannette",
+    "note": "Thợ chế tạo và nghệ sĩ steelpan, được coi là cha đẻ của steelpan hiện đại với ô nốt lồi."
+   },
+   {
+    "name": "Winston 'Spree' Simon",
+    "note": "Nghệ sĩ Trinidad, người đầu tiên chơi giai điệu trên steelpan vào cuối thập niên 1930."
+   },
+   {
+    "name": "Liam Teague",
+    "note": "Nghệ sĩ steelpan đương đại, giáo sư steelpan, nổi tiếng với kỹ thuật chơi steelpan cổ điển và jazz."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Yellow Bird",
+    "composer": "Harry Belafonte"
+   },
+   {
+    "title": "Pan in A Minor",
+    "composer": "Lord Kitchener"
+   },
+   {
+    "title": "St. Thomas (chuẩn calypso)",
+    "composer": "Sonny Rollins"
+   },
+   {
+    "title": "Matilda",
+    "composer": "Harry Belafonte"
+   }
+  ],
+  "variants_vi": "Tenor pan (lead, âm cao, chơi giai điệu); double tenor và double second (âm trung, chơi hòa âm); guitar pan và cello pan (âm trầm vừa); bass pan (âm trầm, nhiều thùng); steelband gồm nhiều loại pan phối hợp.",
+  "difficulty_vi": "Cơ bản đến trung bình: gõ đúng ô nốt theo giai điệu thì dễ làm quen; chơi nhanh, chính xác và phối hợp trong steelband cần luyện tập lâu. (Ước lượng chung.)",
+  "learning_note_vi": "Người mới nên tập thang âm trên tenor pan, nhìn ô nốt và nghe cao độ từng ô; chơi steelpan cần tai nghe tốt vì các ô nốt nằm gần nhau và dễ gõ nhầm.",
+  "source_urls": [
+   "http://en.wikipedia.org/wiki/steelpan",
+   "https://artsandculture.google.com/story/AAWBxQd4TKb21w",
+   "https://worldinstruments.org/instruments/steelpan/"
+  ],
+  "images": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Steelpan.jpeg/960px-Steelpan.jpeg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Steelpan.jpeg",
+    "caption_vi": "Đàn steelpan với các ô nốt trên mặt thùng dầu",
+    "is_main": "True"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg/960px-Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg",
+    "caption_vi": "Các steelpan trong lễ hội Carnival ở Trinidad và Tobago",
+    "is_main": false
+   }
+  ],
+  "en": {
+   "name": "Steelpan",
+   "family": "Percussion",
+   "description": "The steelpan, also called the steel drum or pan, is a pitched percussion instrument made from the bottom of a 55-gallon steel oil drum, its surface hammered into note areas, each sounding one note. It was born in Trinidad and Tobago in the 1930s, after skin drums were banned and people used tin cans, dustbin lids and then oil drums for Carnival music; in 1992 the steelpan was recognised as the national instrument of Trinidad and Tobago.",
+   "how_it_works": "Makers heat the bottom of an oil drum and hammer note areas (concave or convex), tuning each one by hammering and grinding until it sounds the right pitch. Players strike the note areas with two rubber-tipped sticks to play melodies and chords; each type of pan (tenor, double second, bass) plays a different voice in a steelband.",
+   "range": "Not verified as a single standard range: the steelpan is a pitched instrument, but its range differs by pan type (tenor, double tenor, bass and so on), so no single figure is given without verification.",
+   "techniques": [
+    {
+     "name": "Two-stick melody playing",
+     "description": "Using two sticks to strike the note areas and play a melody, like playing piano with sticks."
+    },
+    {
+     "name": "Chord / roll playing",
+     "description": "Rolling two sticks fast on one note area to sustain it, or striking several areas together for chords."
+    },
+    {
+     "name": "Playing in a steelband",
+     "description": "Combining different pan types (tenor lead, harmony, bass) into a complete orchestra."
+    },
+    {
+     "name": "Pan tuning",
+     "description": "Makers hammer and grind each note area to tune its pitch — a special craft of the steelpan."
+    }
+   ],
+   "sound": "A clear, bright, melodious metal sound, like Caribbean sunshine — cheerful, relaxing and very distinctive. The steelpan has both the clarity of a bell and the warmth of a singing melody, unlike the cold, sharp glockenspiel. Played as a full steelband, it sounds as rich as an orchestra.",
+   "orchestra_position": "Not part of the symphony orchestra; used in calypso and soca music of the Caribbean and Trinidad street Carnival. In a steelband the pans are arranged by voice — tenors at the front, basses at the back — like a small symphony orchestra.",
+   "use_when": "Use for beach travel, summer or Caribbean festival videos, or whenever a bright, cheerful, unusual tuned-percussion melody is needed. The steelpan suits beaches, golden sun, outdoor parties, or music needing a relaxed, sunny feeling.",
+   "difficulty": "Beginner to intermediate: striking the right note area for a melody is easy to learn; fast, accurate playing and coordination in a steelband need long practice. (A general estimate.)",
+   "learning_note": "Beginners should practise scales on a tenor pan, watching the note areas and hearing each pitch; steelpan playing needs a good ear, as the note areas sit close together and are easy to strike by mistake.",
+   "famous_players": [
+    {
+     "name": "Ellie Mannette",
+     "note": "Steelpan maker and player, regarded as the father of the modern steelpan with convex notes."
+    },
+    {
+     "name": "Winston 'Spree' Simon",
+     "note": "Trinidadian player, the first to play a melody on steelpan in the late 1930s."
+    },
+    {
+     "name": "Liam Teague",
+     "note": "Contemporary steelpan artist and professor, famous for classical and jazz steelpan technique."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Yellow Bird",
+     "composer": "Harry Belafonte"
+    },
+    {
+     "title": "Pan in A Minor",
+     "composer": "Lord Kitchener"
+    },
+    {
+     "title": "St. Thomas (calypso standard)",
+     "composer": "Sonny Rollins"
+    },
+    {
+     "title": "Matilda",
+     "composer": "Harry Belafonte"
+    }
+   ],
+   "variants": "Tenor pan (lead, high, plays the melody); double tenor and double second (middle, harmony); guitar pan and cello pan (mid-low); bass pan (low, several drums); a steelband combines many pan types.",
+   "mood": [
+    "seaside",
+    "cheerful",
+    "relaxing"
+   ]
+  }
+ }
+]

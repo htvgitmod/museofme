@@ -1,0 +1,1441 @@
+[
+ {
+  "id": "I055",
+  "name_vi": "Đàn bầu",
+  "name_en": "dan bau",
+  "family": "Dân tộc",
+  "level": "trung_cap",
+  "mood": [
+   "da diết",
+   "quê hương",
+   "trữ tình"
+  ],
+  "example_piece": "Bèo dạt mây trôi (dân ca, bản độc tấu đàn bầu)",
+  "description_vi": "Đàn bầu (còn gọi là độc huyền cầm) là nhạc cụ dây độc nhất của Việt Nam, chỉ có một dây duy nhất căng trên một hộp cộng hưởng dài. Theo Wikipedia, các ghi chép sớm nhất về đàn bầu có từ năm 1770, nhưng nhiều học giả ước tính nhạc cụ này có thể cổ hơn tới khoảng một nghìn năm. Truyền thuyết kể về một người phụ nữ mù chơi đàn bầu ở chợ để kiếm sống, và trong lịch sử đàn bầu thực sự gắn với các nghệ sĩ khiếm thị; ngày nay nó là nhạc cụ độc tấu trung tâm của âm nhạc dân gian Việt Nam và đệm ngâm thơ. Cấu tạo gốc chỉ gồm bốn bộ phận: ống tre, cần đàn bằng gỗ, nửa vỏ quả bầu khô làm bầu cộng hưởng và một dây tơ; ngày nay ống tre được thay bằng hộp gỗ, dây tơ thay bằng dây kim loại và nhiều cây đàn có pickup từ tính để chơi cùng dàn nhạc.",
+  "how_it_works_vi": "Người chơi dùng ngón út tay phải chạm nhẹ lên dây tại một trong bảy nút bội âm (hài âm) thường dùng, đồng thời ngón cái và ngón trỏ gảy dây bằng một móng gảy dài. Tay trái đẩy cần đàn dẻo vào hoặc ra để tăng hoặc giảm độ căng của dây, nhờ đó thay đổi cao độ của nốt ngay trong lúc gảy. Nhờ kết hợp chạm nút bội âm với uốn cần, chỉ một dây mà đàn bầu chơi được giai điệu đầy đủ, kèm rung và luyến láy như giọng hát con người.",
+  "range_vi": "Thường lên dây ở khoảng một quãng tám dưới Đô giữa (khoảng 131 Hz) theo Wikipedia; đàn có thể lên dây ở cao độ khác cho phù hợp với tông của bản nhạc. Âm vực đầy đủ theo thang chuẩn: chưa kiểm chứng.",
+  "techniques_vi": [
+   {
+    "name": "Chạm nút bội âm",
+    "description": "Ngón út tay phải chạm nhẹ dây tại một trong bảy nút bội âm (quãng tám, quãng năm, quãng bốn…) để lấy nốt như kỹ thuật harmonic trên guitar."
+   },
+   {
+    "name": "Uốn cần đổi cao độ",
+    "description": "Tay trái đẩy cần đàn vào để hạ cao độ hoặc kéo ra để tăng cao độ, tạo luyến láy ngay trong một lần gảy."
+   },
+   {
+    "name": "Gảy bằng móng gảy dài",
+    "description": "Ngón cái và ngón trỏ tay phải gảy dây bằng móng gảy dài trong khi tay giữ nút bội âm."
+   },
+   {
+    "name": "Rung và luyến",
+    "description": "Kết hợp uốn cần với chạm nút bội âm để tạo rung (vibrato) và luyến láy (melisma), khiến tiếng đàn ngân dài như tiếng hát."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Nguyễn Thị Thanh Tâm",
+    "note": "Nghệ sĩ nhân dân; nữ sinh đầu tiên học đàn bầu ở Trường Âm nhạc, nổi tiếng trong và ngoài nước với đàn bầu."
+   },
+   {
+    "name": "Phạm Thị Huệ",
+    "note": "Nghệ sĩ đàn bầu đương đại, được Wikipedia tiếng Anh ghi là một trong các nhạc sĩ tiêu biểu của đàn bầu."
+   },
+   {
+    "name": "Nguyễn Thanh Tùng",
+    "note": "Nghệ sĩ đàn bầu được Wikipedia tiếng Anh ghi là một trong các nhạc sĩ tiêu biểu của đàn bầu."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Bèo dạt mây trôi",
+    "composer": "Dân gian/truyền thống"
+   },
+   {
+    "title": "Lý con sáo",
+    "composer": "Dân gian/truyền thống (dân ca Nam Bộ)"
+   },
+   {
+    "title": "Qua cầu gió bay",
+    "composer": "Dân gian/truyền thống (dân ca quan họ)"
+   },
+   {
+    "title": "Cò lả",
+    "composer": "Dân gian/truyền thống (dân ca Bắc Bộ)"
+   }
+  ],
+  "variants_vi": "Có đàn bầu truyền thống (ống tre, dây tơ, bầu dừa khô) và đàn bầu hiện đại (hộp gỗ, dây kim loại, khóa lên dây hiện đại, pickup điện để chơi sân khấu lớn). Chưa kiểm chứng có phân loại chuẩn theo kích cỡ.",
+  "difficulty_vi": "Khó. Nhìn qua tưởng đơn giản vì chỉ có một dây, nhưng thực tế đòi hỏi độ chính xác rất cao ở cả hai tay.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới cần kiên nhẫn nhiều tháng mới gảy đúng nốt và ra tiếng ngân ổn định; chơi luyến láy hay như nghệ sĩ cần luyện tập nhiều năm.",
+  "sound": "Âm ngân dài, rung và rất tình, một dây mà chơi được cả giai điệu lẫn luyến láy, nghe da diết như tiếng lòng. Tiếng đàn bầu mỏng, trong và có độ ngân đặc biệt nhờ kỹ thuật bội âm: nốt có thể vuốt lên, luyến xuống như giọng hát, lúc thủ thỉ lúc nức nở. Khi gắn pickup điện, âm lượng lớn hơn để chơi cùng dàn nhạc mà vẫn giữ được chất da diết vốn có.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; đàn bầu là nhạc cụ độc tấu trung tâm của âm nhạc dân gian Việt Nam, thường đứng một mình hoặc giữ vai trò chủ đạo trong dàn nhạc truyền thống. Trong ca trù, chầu văn, hát xẩm và các chương trình nhạc dân tộc, đàn bầu thường ngồi ở vị trí nổi bật để tiếng đàn dẫn dắt giai điệu, đệm cho giọng hát hoặc ngâm thơ.",
+  "use_when": "Dùng cho video về quê hương, văn hóa Việt, cảnh làng quê, hoặc khi cần giai điệu da diết, đậm chất Việt. Tiếng đàn bầu đặc biệt hợp với những khoảnh khắc hoài niệm, chia xa, nhớ quê, hoặc cảnh quay chậm đầy cảm xúc, nơi một giọng nhạc cụ duy nhất có thể 'hát' thay lời người.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Dan_bau_%28monochord%29_-_Vietnam_Museum_of_Ethnology_-_Hanoi%2C_Vietnam_-_DSC02538.JPG",
+    "credit": "Daderot",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dan_bau_(monochord)_-_Vietnam_Museum_of_Ethnology_-_Hanoi,_Vietnam_-_DSC02538.JPG",
+    "caption_vi": "Đàn bầu trưng bày tại Bảo tàng Dân tộc học Việt Nam, Hà Nội",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Musicians_from_Hanoi.jpg",
+    "credit": "Davidlohr Bueso",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Musicians_from_Hanoi.jpg",
+    "caption_vi": "Nghệ sĩ biểu diễn đàn bầu trong chương trình múa rối nước (bên cạnh là đàn nguyệt)",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_b%E1%BA%A7u",
+   "https://en.nhandan.vn/monochord-a-unique-musical-instrument-of-vietnam-post47486.html",
+   "https://vietnamnet.vn/en/breaking-the-mould-E126933.html"
+  ],
+  "en": {
+   "name": "Dan Bau (Vietnamese monochord)",
+   "family": "Traditional",
+   "description": "The dan bau (also called doc huyen cam, the one-string zither) is Vietnam's unique single-string instrument, with just one string stretched over a long resonating box. According to Wikipedia, the earliest written records date it to 1770, though scholars estimate it may be up to about a thousand years older. Legend tells of a blind woman playing it in the market to support her family, and historically the instrument was indeed associated with blind musicians; today it is a central solo instrument of Vietnamese folk music and an accompaniment to poetry recitation. Its original construction had only four parts — a bamboo tube, a wooden rod, half a dried gourd as resonator and a silk string; today the bamboo is replaced by a wooden soundboard, the silk by a metal string, and many instruments have a magnetic pickup so they can play with ensembles.",
+   "how_it_works": "The player touches the string lightly with the little finger of the right hand at one of seven commonly used harmonic nodes, while thumb and index finger pluck the string with a long plectrum. The left hand bends the flexible rod in or out to change the string tension, shifting the pitch of the note as it sounds. By combining harmonic nodes with rod bending, a single string produces full melodies with vibrato and melisma, like a singing voice.",
+   "range": "Usually tuned about one octave below middle C (around 131 Hz) according to Wikipedia, and it can be retuned to suit the key of a piece. Full range on a standard scale: not verified.",
+   "techniques": [
+    {
+     "name": "Harmonic-node touching",
+     "description": "The right-hand little finger lightly touches the string at one of seven harmonic nodes (octave, fifth, fourth and so on) to sound the note, like guitar harmonics."
+    },
+    {
+     "name": "Rod bending for pitch",
+     "description": "The left hand pushes the flexible rod in to lower the pitch or pulls it out to raise it, creating slides within a single pluck."
+    },
+    {
+     "name": "Plucking with a long plectrum",
+     "description": "Thumb and index finger of the right hand pluck the string with a long plectrum while the hand holds the harmonic node."
+    },
+    {
+     "name": "Vibrato and melisma",
+     "description": "Combining rod bending with harmonic nodes produces vibrato and melismatic slides, so the sound sustains and sings like a voice."
+    }
+   ],
+   "sound": "A long, vibrating, deeply emotional sound: one string carries both melody and slides, plaintive like a voice from the heart. The tone is thin, clear and unusually sustained thanks to the harmonic technique — notes can glide up or slide down like singing, whispering at times and sobbing at others. With an electric pickup it can play loudly with an ensemble while keeping its plaintive character.",
+   "orchestra_position": "Not part of the symphony orchestra; the dan bau is a central solo instrument of Vietnamese folk music, usually played alone or as the leading voice in a traditional ensemble. In ca tru, chau van, hat xam and folk-music programmes it sits in a prominent place so its sound can lead the melody, accompanying singing or poetry recitation.",
+   "use_when": "Use for videos about the Vietnamese homeland and culture, village scenes, or whenever a plaintive, unmistakably Vietnamese melody is needed. The dan bau suits moments of nostalgia, parting, homesickness or slow, emotional shots, where a single instrumental voice can 'sing' in place of words.",
+   "difficulty": "Hard. It looks simple because it has only one string, but it actually demands great precision from both hands.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner needs many patient months to hit the right notes and produce a stable sustained tone; playing its slides beautifully like a master takes years of practice.",
+   "famous_players": [
+    {
+     "name": "Nguyen Thi Thanh Tam",
+     "note": "People's Artist; the first woman to study dan bau at the Music School, famous at home and abroad for the instrument."
+    },
+    {
+     "name": "Pham Thi Hue",
+     "note": "Contemporary dan bau artist, listed by English Wikipedia as one of the instrument's representative musicians."
+    },
+    {
+     "name": "Nguyen Thanh Tung",
+     "note": "Dan bau artist listed by English Wikipedia as one of the instrument's representative musicians."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Beo dat may troi",
+     "composer": "Folk/traditional"
+    },
+    {
+     "title": "Ly con sao",
+     "composer": "Folk/traditional (Southern folk song)"
+    },
+    {
+     "title": "Qua cau gio bay",
+     "composer": "Folk/traditional (quan ho folk song)"
+    },
+    {
+     "title": "Co la",
+     "composer": "Folk/traditional (Northern folk song)"
+    }
+   ],
+   "variants": "There is the traditional dan bau (bamboo tube, silk string, dried gourd) and the modern dan bau (wooden box, metal string, modern tuning machines, electric pickup for large stages). Whether there is a standard size classification is not verified.",
+   "mood": [
+    "plaintive",
+    "nostalgic for home",
+    "lyrical"
+   ]
+  }
+ },
+ {
+  "id": "I056",
+  "name_vi": "Đàn tranh",
+  "name_en": "dan tranh",
+  "family": "Dân tộc",
+  "level": "trung_cap",
+  "mood": [
+   "trong trẻo",
+   "trữ tình",
+   "quê hương"
+  ],
+  "example_piece": "Dạ cổ hoài lang, Cao Văn Lầu",
+  "description_vi": "Đàn tranh (còn gọi là đàn thập lục, 'đàn mười sáu dây') là cây đàn zither dài đặc trưng của Việt Nam, thuộc họ đàn tranh Đông Á cùng với đàn cổ tranh của Trung Quốc, gayageum của Hàn Quốc và koto của Nhật Bản, nhưng có kỹ thuật tay trái và lối gắn với giọng hát rất riêng. Đàn có nguồn gốc từ họ đàn tranh Trung Quốc du nhập vào Việt Nam trong thời kỳ ảnh hưởng văn hóa Trung Hoa, và đến thời Trần (thế kỷ 13–14) đã có mặt vững chắc trong nhạc cung đình. Truyền thống đàn có 16 dây, dài khoảng 110–120 cm, thùng đàn hơi cong, mỗi dây có một ngựa đàn (con nhạn) di động để lên dây. Đàn tranh là nhạc cụ trung tâm của nhã nhạc cung đình Huế, ca trù ở miền Bắc và đờn ca tài tử, cải lương ở miền Nam.",
+  "how_it_works_vi": "Người chơi đặt đàn nằm ngang trên bàn hoặc giá, tay phải đeo móng gảy ở các ngón để gảy dây bên phải ngựa đàn, tay trái nhấn, kéo và rung dây bên trái ngựa đàn để uốn cao độ và thêm hoa mỹ. Tay phải chơi tremolo nhanh và rải hợp âm (arpeggio) chạy dọc đàn, tay trái tạo rung, luyến và nhấn nhá — phần tay trái này được đánh giá là phức tạp và đặc trưng nhất của đàn tranh Việt Nam so với các đàn zither láng giềng.",
+  "range_vi": "chưa kiểm chứng",
+  "techniques_vi": [
+   {
+    "name": "Nhấn rung",
+    "description": "Tay trái nhấn dây rồi rung để tạo vibrato, làm nốt ngân và có hồn như giọng hát."
+   },
+   {
+    "name": "Nhấn vuốt",
+    "description": "Tay trái nhấn dây rồi vuốt trượt để nối nốt, tạo luyến láy mềm mại."
+   },
+   {
+    "name": "Nhấn nhảy",
+    "description": "Tay trái nhấn rồi nhấc nhanh để tạo nốt nhảy, ngắt nhịp rõ ràng."
+   },
+   {
+    "name": "Nhấn mổ và tremolo tay phải",
+    "description": "Tay phải gảy nhanh liên tục (tremolo) và rải hợp âm, tạo dòng âm thanh liền mạch, lanh lảnh."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Nguyễn Vĩnh Bảo",
+    "note": "Bậc thầy đờn ca tài tử miền Nam; người cải tiến đàn tranh 16 dây thành 17, 19, 21 dây và là tác giả phương pháp học đàn tranh."
+   },
+   {
+    "name": "Hải Phượng",
+    "note": "Một trong những nghệ sĩ đàn tranh giỏi nhất Việt Nam theo phỏng vấn Trần Quang Hải; đoạt Huy chương Vàng đàn tranh năm 1992, biểu diễn ở nhiều nước."
+   },
+   {
+    "name": "Trần Quang Hải",
+    "note": "Nghệ sĩ đa nhạc cụ, nhà dân tộc nhạc học; có nhiều bản thu đàn tranh và sáng tác mới cho đàn tranh từ thập niên 1990."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Dạ cổ hoài lang",
+    "composer": "Cao Văn Lầu"
+   },
+   {
+    "title": "Lưu thủy",
+    "composer": "Dân gian/truyền thống (nhạc tài tử)"
+   },
+   {
+    "title": "Kim tiền",
+    "composer": "Dân gian/truyền thống (nhạc tài tử)"
+   },
+   {
+    "title": "Nam ai",
+    "composer": "Dân gian/truyền thống (nhạc tài tử Nam Bộ)"
+   },
+   {
+    "title": "Lý ngựa ô",
+    "composer": "Dân gian/truyền thống (dân ca Nam Bộ)"
+   }
+  ],
+  "variants_vi": "Đàn tranh truyền thống 16 dây (đàn thập lục); các bản cải tiến hiện đại có 17, 19, 21 dây (theo Trần Quang Hải, có cả loại 25 dây) để mở rộng âm vực trầm.",
+  "difficulty_vi": "Trung bình — khó. Gảy ra tiếng không khó, nhưng làm chủ tay trái (nhấn, rung, luyến) mới là phần khó nhất.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới có thể gảy được giai điệu đơn giản sau vài tháng tập đều; để chơi nhấn rung, luyến láy đúng chất tài tử/ca trù cần luyện nhiều năm.",
+  "sound": "Âm trong, sáng và ngân vang, tiếng gảy lanh lảnh mà vẫn mềm, rất hợp giai điệu trữ tình và dân ca. Nhờ tay trái nhấn rung, tiếng đàn tranh có thể bắt chước ngữ điệu tiếng Việt, lúc như thủ thỉ, lúc như nức nở, nên nghe rất gần giọng hát. Khi chơi tremolo nhanh, âm thanh tuôn chảy như nước, tạo cảm giác bay bổng mà vẫn đậm chất dân gian.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; đàn tranh giữ vai trò giai điệu chính hoặc độc tấu trong dàn nhạc truyền thống Việt Nam — nhã nhạc Huế, ca trù, đờn ca tài tử và cải lương. Trong dàn tài tử, đàn tranh thường ngồi cùng đàn nguyệt (đàn kìm) và đàn nhị, vừa dẫn giai điệu vừa tô điểm bằng hoa mỹ tay trái.",
+  "use_when": "Dùng cho video văn hóa Việt, miền Tây sông nước, hoặc khi cần giai điệu trong, nhẹ và đậm chất dân gian. Tiếng đàn tranh hợp với cảnh sông nước, trăng rằm, áo dài, lễ hội truyền thống, và những đoạn nhạc nền cần vẻ đẹp vừa sang vừa gần gũi.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%C3%90%C3%A0n_Tranh.jpg",
+    "credit": "Eustaquio Santimano",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%C3%90%C3%A0n_Tranh.jpg",
+    "caption_vi": "Đàn tranh với 16 dây và ngựa đàn di động",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dantranh_top02.jpg",
+    "credit": "Macula Lutea",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dantranh_top02.jpg",
+    "caption_vi": "Nhìn từ trên xuống mặt đàn tranh",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://worldinstruments.org/instruments/dan-tranh/",
+   "https://inoriza.org/articles-and-essays/culture-society/the-dan-tranh-vietnams-voice-of-silk-and-wood/",
+   "http://www.vsscanada.org/en/culture/art_and_music/the_zither/the_zither.pdf"
+  ],
+  "en": {
+   "name": "Dan Tranh (Vietnamese 16-string zither)",
+   "family": "Traditional",
+   "description": "The dan tranh (also called dan thap luc, the 'sixteen-string instrument') is Vietnam's characteristic long zither, belonging to the East Asian zither family alongside the Chinese guzheng, the Korean gayageum and the Japanese koto, but with a very distinctive left-hand technique and a close link to vocal music. It descends from the Chinese zheng family that entered Vietnam during the long period of Chinese cultural influence, and by the Tran dynasty (13th–14th centuries) it was firmly established in Vietnamese court music. Traditionally it has 16 strings, is about 110–120 cm long, has a slightly arched body, and each string has its own movable bridge (con nhan) for tuning. It is central to Hue court music (nha nhac), northern ca tru, and southern don ca tai tu and cai luong.",
+   "how_it_works": "The player lays the instrument horizontally on a table or stand, plucking the strings to the right of the bridges with plectra worn on the right-hand fingers, while the left hand presses, pulls and vibrates the strings to the left of the bridges to bend pitch and add ornamentation. The right hand plays fast tremolo and arpeggios running up and down the instrument, while the left hand creates vibrato, slides and expressive touches — left-hand work considered the most complex and distinctive part of Vietnamese dan tranh playing compared with neighbouring zithers.",
+   "range": "not verified",
+   "techniques": [
+    {
+     "name": "Press and vibrate (nhan rung)",
+     "description": "The left hand presses a string and vibrates it to create vibrato, making the note sustain with a vocal quality."
+    },
+    {
+     "name": "Press and slide (nhan vuot)",
+     "description": "The left hand presses and slides along the string to connect notes with soft melodic slides."
+    },
+    {
+     "name": "Press and jump (nhan nhay)",
+     "description": "The left hand presses and lifts quickly to produce detached, jumping notes with clear articulation."
+    },
+    {
+     "name": "Press-pluck and right-hand tremolo (nhan mo)",
+     "description": "The right hand plays rapid repeated tremolo and arpeggios, producing a continuous, bright flowing sound."
+    }
+   ],
+   "sound": "A clear, bright and resonant sound; the plucked notes are crisp yet soft, ideal for lyrical melodies and folk songs. Thanks to left-hand vibrato and bending, the dan tranh can mimic the intonation of the Vietnamese language — whispering at times, sobbing at others — so it sounds close to a singing voice. Fast tremolo makes the sound flow like water, airy yet deeply folk in character.",
+   "orchestra_position": "Not part of the symphony orchestra; the dan tranh carries the main melody or plays solo in Vietnamese traditional ensembles — Hue nha nhac, ca tru, don ca tai tu and cai luong. In a tai tu ensemble it usually sits with the dan nguyet (dan kim) and dan nhi, leading the melody and decorating it with left-hand ornaments.",
+   "use_when": "Use for videos about Vietnamese culture, the Mekong Delta waterways, or whenever a clear, light and folk-flavoured melody is needed. The dan tranh suits river scenes, full-moon nights, ao dai, traditional festivals, and background music that needs to feel both elegant and familiar.",
+   "difficulty": "Intermediate — hard. Producing a sound is not difficult, but mastering the left hand (pressing, vibrato, slides) is the hardest part.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner can play a simple melody after a few months of regular practice; playing vibrato and slides in the true tai tu / ca tru style takes years of practice.",
+   "famous_players": [
+    {
+     "name": "Nguyen Vinh Bao",
+     "note": "Master of Southern don ca tai tu; reworked the 16-string dan tranh into 17-, 19- and 21-string versions and wrote a dan tranh study method."
+    },
+    {
+     "name": "Hai Phuong",
+     "note": "Considered one of the best dan tranh players in Vietnam (in Tran Quang Hai's interview); won the Dan Tranh Gold Medal in 1992 and performed in many countries."
+    },
+    {
+     "name": "Tran Quang Hai",
+     "note": "Multi-instrumentalist and ethnomusicologist; made many dan tranh recordings and new compositions for dan tranh from the 1990s."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Da co hoai lang",
+     "composer": "Cao Van Lau"
+    },
+    {
+     "title": "Luu thuy",
+     "composer": "Folk/traditional (tai tu music)"
+    },
+    {
+     "title": "Kim tien",
+     "composer": "Folk/traditional (tai tu music)"
+    },
+    {
+     "title": "Nam ai",
+     "composer": "Folk/traditional (Southern tai tu music)"
+    },
+    {
+     "title": "Ly ngua o",
+     "composer": "Folk/traditional (Southern folk song)"
+    }
+   ],
+   "variants": "The traditional 16-string dan tranh (dan thap luc); modern reworked versions have 17, 19 or 21 strings (according to Tran Quang Hai, even 25) to extend the bass range.",
+   "mood": [
+    "clear and bright",
+    "lyrical",
+    "nostalgic for home"
+   ]
+  }
+ },
+ {
+  "id": "I057",
+  "name_vi": "Đàn nguyệt",
+  "name_en": "dan nguyet",
+  "family": "Dân tộc",
+  "level": "trung_cap",
+  "mood": [
+   "sang trọng",
+   "dân gian",
+   "trữ tình"
+  ],
+  "example_piece": "Lưu thủy kim tiền (nhạc tài tử Nam Bộ)",
+  "description_vi": "Đàn nguyệt (còn gọi là nguyệt cầm, đàn kìm ở miền Nam) là cây đàn tỳ bà hai dây của Việt Nam, có thùng đàn hình tròn như mặt trăng, cần dài và phím cao. Tên 'nguyệt' nghĩa là mặt trăng, chỉ hình dáng thùng đàn tròn đầy. Đàn có thể bắt nguồn từ đàn Nguyễn (ruan) của Trung Quốc; theo trang du lịch chính thức của Việt Nam, nhạc cụ hình trăng đã xuất hiện ở Việt Nam từ thế kỷ 11 theo chạm khắc cổ. Đàn nguyệt dùng trong cả nhạc dân gian và nhạc cổ điển, là nhạc cụ dây duy nhất đệm cho ca trù, đồng thời giữ vai trò quan trọng trong đờn ca tài tử Nam Bộ, ca Huế, chầu văn và nhạc cung đình.",
+  "how_it_works_vi": "Người chơi gảy hai dây bằng một móng gảy nhỏ (thường là pick guitar bằng nhựa), tay trái bấm phím trên cần đàn dài. Dây đàn ngày xưa bằng tơ se, nay thường bằng nylon hoặc cước, căng ở độ chùng vừa phải so với guitar. Nhờ phím cao và dây chùng, người chơi uốn cao độ bằng cách nhấn dây về phía cần đàn (chứ không kéo sang bên như guitar), tạo ra những nốt luyến đặc trưng của âm nhạc truyền thống Việt Nam.",
+  "range_vi": "chưa kiểm chứng",
+  "techniques_vi": [
+   {
+    "name": "Uốn cao độ (bending)",
+    "description": "Nhấn dây về phía cần đàn để uốn nốt lên, tạo luyến láy đặc trưng mà đàn phương Tây khó làm được."
+   },
+   {
+    "name": "Rung dây",
+    "description": "Rung tay trái trên phím để tạo vibrato, làm nốt ngân và có hồn."
+   },
+   {
+    "name": "Gảy bằng móng gảy",
+    "description": "Gảy hai dây bằng pick nhỏ, chơi được cả giai điệu nhanh lẫn đệm nhịp."
+   },
+   {
+    "name": "Vuốt và nối nốt",
+    "description": "Vuốt dây dọc cần đàn để nối các nốt thành câu nhạc liền mạch, gần như giọng hát."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Trần Văn Khê",
+    "note": "Nhà nhạc học, nghệ sĩ bậc thầy chơi được nhiều nhạc cụ truyền thống, trong đó có đàn nguyệt (đàn kìm); góp phần lớn đưa nhạc Việt ra thế giới."
+   },
+   {
+    "name": "Xuân Hoạch",
+    "note": "Nghệ sĩ nhân dân hát xẩm; thi đỗ vào Trường Âm nhạc năm 1966 với chuyên ngành đàn nguyệt, vừa hát xẩm vừa chơi nhiều nhạc cụ truyền thống."
+   },
+   {
+    "name": "Nguyễn Vĩnh Bảo",
+    "note": "Bậc thầy nhạc tài tử miền Nam; cha ông giỏi đàn nguyệt và bản thân ông cũng thành thạo đàn nguyệt cùng nhiều nhạc cụ dân tộc khác."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Lưu thủy kim tiền",
+    "composer": "Dân gian/truyền thống (nhạc tài tử Nam Bộ)"
+   },
+   {
+    "title": "Dạ cổ hoài lang",
+    "composer": "Cao Văn Lầu"
+   },
+   {
+    "title": "Nam ai",
+    "composer": "Dân gian/truyền thống (nhạc tài tử Nam Bộ)"
+   },
+   {
+    "title": "Lý con sáo",
+    "composer": "Dân gian/truyền thống (dân ca Nam Bộ)"
+   }
+  ],
+  "variants_vi": "Đàn nguyệt chuẩn hai dây; ở miền Nam thường gọi là đàn kìm (đờn kìm). Đàn đoản (đàn tứ) là nhạc cụ họ hàng đôi khi dùng ở Việt Nam. Chưa kiểm chứng có phân loại kích cỡ chuẩn.",
+  "difficulty_vi": "Trung bình. Chỉ có hai dây nên dễ làm quen, nhưng uốn nốt đúng chất Việt mới là phần khó.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới có thể gảy được giai điệu đơn giản sau vài tháng; để uốn nốt, rung dây đúng ngữ điệu nhạc truyền thống cần luyện nhiều năm.",
+  "sound": "Âm tròn, ấm và vang, tiếng đàn nguyệt giữ nhịp và giai điệu chính trong đờn ca tài tử, nghe vừa sang vừa gần gũi. Nhờ dây chùng và phím cao, một nốt có thể uốn lên, rung và nối sang nốt khác như giọng người, nên tiếng đàn vừa rõ ràng vừa đầy cảm xúc. Trong ca trù, đàn nguyệt là nhạc cụ dây duy nhất đệm cho giọng hát, tiếng đàn trong và vang, đủ sức dẫn dắt cả buổi diễn.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; đàn nguyệt là nhạc cụ dây gảy chủ lực trong dàn nhạc truyền thống Việt Nam — đờn ca tài tử Nam Bộ, ca Huế, chầu văn, ca trù và nhạc cung đình. Trong dàn tài tử, đàn kìm thường giữ giai điệu chính và nhịp, ngồi cạnh đàn tranh và đàn nhị.",
+  "use_when": "Dùng cho video về đờn ca tài tử, miền Tây, hoặc khi cần âm thanh truyền thống Việt ấm và sang. Tiếng đàn nguyệt hợp với cảnh sông nước miền Tây, sân khấu cải lương, ca Huế trên sông Hương, và những đoạn nhạc nền cần chất dân gian mà vẫn trang nhã.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dan_Nguyet_%28Vietnamese_moon_lute%29.jpg",
+    "credit": "Michael Coghlan",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dan_Nguyet_(Vietnamese_moon_lute).jpg",
+    "caption_vi": "Đàn nguyệt với thùng đàn tròn như mặt trăng, cần dài và hai dây",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Dan_nguyet_%28two-stringed_lute%29_-_Vietnam_Museum_of_Ethnology_-_Hanoi%2C_Vietnam_-_DSC02533.JPG",
+    "credit": "Daderot",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dan_nguyet_(two-stringed_lute)_-_Vietnam_Museum_of_Ethnology_-_Hanoi,_Vietnam_-_DSC02533.JPG",
+    "caption_vi": "Đàn nguyệt trưng bày tại Bảo tàng Dân tộc học Việt Nam",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_nguy%E1%BB%87t",
+   "https://www.vietnamtourism.org.vn/attractions/culture/vietnamese-music-and-instruments/dan-nguyet-twostring-guitar.html",
+   "https://vietcraft.art/blogs/news/vietnamese-moon-lute-dan-nguyet-the-story-of-the-moon-in-traditional-vietnamese-music"
+  ],
+  "en": {
+   "name": "Dan Nguyet (Vietnamese moon lute)",
+   "family": "Traditional",
+   "description": "The dan nguyet (also called nguyet cam, and dan kim in the South) is Vietnam's two-stringed lute, with a round soundboard like the full moon, a long neck and high frets. The name 'nguyet' means moon, referring to the round body. It may descend from the Chinese ruan; according to Vietnam's official tourism site, the moon-shaped instrument appeared in Vietnam in the 11th century according to ancient carvings. It is used in both folk and classical music, is the only stringed instrument accompanying ca tru singing, and plays an important role in Southern don ca tai tu, ca Hue, chau van and court music.",
+   "how_it_works": "The player plucks the two strings with a small plectrum (often a plastic guitar pick), while the left hand frets notes on the long neck. The strings were traditionally twisted silk and are now usually nylon or fishing line, kept at fairly low tension compared with a guitar. Thanks to the high frets and slack strings, the player bends pitch by pressing the string toward the neck (rather than sideways as on a guitar), producing the characteristic slides of Vietnamese traditional music.",
+   "range": "not verified",
+   "techniques": [
+    {
+     "name": "Pitch bending",
+     "description": "Pressing the string toward the neck to bend a note upward, creating slides that Western fretted instruments can hardly produce."
+    },
+    {
+     "name": "String vibrato",
+     "description": "Vibrating the left hand on the fret to add vibrato, making notes sustain with feeling."
+    },
+    {
+     "name": "Plectrum plucking",
+     "description": "Plucking the two strings with a small pick, playing both fast melodies and rhythmic accompaniment."
+    },
+    {
+     "name": "Slides and connected notes",
+     "description": "Sliding along the neck to connect notes into smooth phrases, almost like a singing voice."
+    }
+   ],
+   "sound": "A round, warm and resonant sound; the dan nguyet holds the rhythm and the main melody in don ca tai tu, sounding both elegant and familiar. Thanks to slack strings and high frets, a single note can bend, vibrate and slide into the next like a human voice, so the sound is both clear and deeply expressive. In ca tru it is the only stringed instrument accompanying the voice, clear and loud enough to lead a whole performance.",
+   "orchestra_position": "Not part of the symphony orchestra; the dan nguyet is a leading plucked instrument in Vietnamese traditional ensembles — Southern don ca tai tu, ca Hue, chau van, ca tru and court music. In a tai tu ensemble the dan kim usually carries the main melody and rhythm, sitting beside the dan tranh and dan nhi.",
+   "use_when": "Use for videos about don ca tai tu, the Mekong Delta, or whenever a warm, elegant traditional Vietnamese sound is needed. The dan nguyet suits Mekong river scenes, cai luong stages, ca Hue on the Perfume River, and background music that needs a folk character with refinement.",
+   "difficulty": "Intermediate. With only two strings it is easy to start, but bending notes in the true Vietnamese style is the hard part.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner can play a simple melody after a few months; bending notes and vibrating strings with the correct traditional intonation takes years of practice.",
+   "famous_players": [
+    {
+     "name": "Tran Van Khe",
+     "note": "Musicologist and master musician who played many traditional instruments, including the dan nguyet (dan kim); did much to bring Vietnamese music to the world."
+    },
+    {
+     "name": "Xuan Hoach",
+     "note": "People's Artist of hat xam; passed the Music School exam in 1966 specialising in dan nguyet, singing xam while playing many traditional instruments."
+    },
+    {
+     "name": "Nguyen Vinh Bao",
+     "note": "Master of Southern tai tu music; his father was skilled on the dan nguyet and he himself mastered it along with many other folk instruments."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Luu thuy kim tien",
+     "composer": "Folk/traditional (Southern tai tu music)"
+    },
+    {
+     "title": "Da co hoai lang",
+     "composer": "Cao Van Lau"
+    },
+    {
+     "title": "Nam ai",
+     "composer": "Folk/traditional (Southern tai tu music)"
+    },
+    {
+     "title": "Ly con sao",
+     "composer": "Folk/traditional (Southern folk song)"
+    }
+   ],
+   "variants": "The standard two-stringed dan nguyet; in the South it is usually called dan kim. The dan doan (dan tu) is a related instrument sometimes used in Vietnam. Whether there is a standard size classification is not verified.",
+   "mood": [
+    "elegant",
+    "folksy",
+    "lyrical"
+   ]
+  }
+ },
+ {
+  "id": "I058",
+  "name_vi": "Sáo trúc",
+  "name_en": "sao truc",
+  "family": "Dân tộc",
+  "level": "co_ban",
+  "mood": [
+   "mộc mạc",
+   "bay bổng",
+   "quê hương"
+  ],
+  "example_piece": "Lý con sáo (dân ca Nam Bộ)",
+  "description_vi": "Sáo trúc (gọi ngắn là sáo) là cây sáo ngang bằng tre đặc trưng của Việt Nam, được xem là biểu tượng của làng quê Việt. Sáo thường làm từ một đoạn tre nguyên, dài 40–55 cm, đường kính 1,5–2 cm, có một lỗ thổi hình bầu dục và 6 hoặc 10 lỗ bấm. Nguồn gốc chính xác của sáo chưa được xác định rõ; sáo là nhạc cụ hơi gắn với đời sống nông thôn — người nông dân thổi sáo lúc nghỉ trên đồng hoặc trước khi ngủ. Sáo thường biểu diễn độc tấu hoặc trong dàn nhạc chèo, chầu văn và nhã nhạc. Cuối thập niên 1970, nghệ sĩ Đinh Thìn và Ngô Nam cải tiến sáo 6 lỗ thành sáo 10 lỗ, mở rộng âm vực.",
+  "how_it_works_vi": "Người thổi cầm sáo ngang sang bên phải, đặt miệng vào lỗ thổi và thổi một luồng hơi ngang qua lỗ để tạo âm thanh. Cao độ thay đổi bằng cách bịt/mở các lỗ bấm, đồng thời điều chỉnh góc và lực thổi: thổi nhẹ làm cột hơi chậm và yếu, thổi mạnh làm cột hơi nhanh và mạnh. Trong ống tre, gần lỗ thổi, có một miếng gỗ mềm dùng để chỉnh cao độ khi cần.",
+  "range_vi": "chưa kiểm chứng (sáo 10 lỗ mở rộng âm vực so với sáo 6 lỗ theo Wikipedia, nhưng không có số liệu âm vực chuẩn đã kiểm chứng).",
+  "techniques_vi": [
+   {
+    "name": "Điều khiển hơi thở và góc thổi",
+    "description": "Thay đổi lực và góc thổi để tạo sắc thái âm thanh to/nhỏ, thay đổi chất âm tinh tế."
+   },
+   {
+    "name": "Bịt nửa lỗ",
+    "description": "Bịt một phần lỗ bấm để tạo thay đổi cao độ nhỏ, tinh tế — kỹ thuật đặc trưng của sáo trúc."
+   },
+   {
+    "name": "Luyến hơi",
+    "description": "Dùng hơi nối các nốt thành câu nhạc liền mạch, mềm mại như hát."
+   },
+   {
+    "name": "Rung hơi",
+    "description": "Rung luồng hơi để tạo vibrato, làm tiếng sáo thêm da diết."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Đinh Thìn",
+    "note": "Nghệ sĩ sáo trúc; cùng Ngô Nam cải tiến sáo 6 lỗ thành sáo 10 lỗ cuối thập niên 1970, tác giả 'Tiếng gọi mùa xuân'."
+   },
+   {
+    "name": "Ngô Nam",
+    "note": "Nghệ sĩ sáo trúc; cùng Đinh Thìn cải tiến sáo 10 lỗ, mở rộng âm vực cho sáo trúc hiện đại."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Lý con sáo",
+    "composer": "Dân gian/truyền thống (dân ca Nam Bộ)"
+   },
+   {
+    "title": "Tiếng gọi mùa xuân",
+    "composer": "Đinh Thìn"
+   },
+   {
+    "title": "Tình quê",
+    "composer": "Hoàng Đạm"
+   },
+   {
+    "title": "Bèo dạt mây trôi",
+    "composer": "Dân gian/truyền thống (dân ca Bắc Bộ)"
+   }
+  ],
+  "variants_vi": "Sáo trúc 6 lỗ truyền thống và sáo trúc 10 lỗ cải tiến (Đinh Thìn, Ngô Nam, cuối thập niên 1970). Chưa kiểm chứng danh mục đầy đủ các tông sáo.",
+  "difficulty_vi": "Cơ bản — dễ bắt đầu. Thổi ra tiếng không quá khó, nhưng điều khiển hơi để tiếng đẹp mới khó.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới có thể thổi được giai điệu đơn giản sau vài tuần đến vài tháng tập đều; để thổi hay, rung hơi và luyến đúng chất cần luyện lâu dài.",
+  "sound": "Âm trong, mát và bay, tiếng sáo trúc mộc mạc mà da diết, gợi đồng quê, tre xanh và tuổi thơ Việt. Tiếng sáo có thể thủ thỉ rất nhỏ hoặc vút cao trong trẻo, nhờ kỹ thuật hơi mà mỗi nốt đều có thể rung, luyến và đổi sắc. Nghe sáo trúc là nghe được 'hồn quê' — giản dị, trong lành mà đầy hoài niệm.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; sáo trúc biểu diễn độc tấu hoặc trong dàn nhạc truyền thống Việt Nam — chèo, chầu văn, nhã nhạc và đờn ca tài tử. Trong dàn nhạc, sáo thường giữ giai điệu chính hoặc đối đáp với giọng hát, ngồi cùng nhóm nhạc cụ hơi và dây gảy.",
+  "use_when": "Dùng cho video đồng quê Việt, du lịch làng quê, hoặc khi cần tiếng sáo mộc, trong và đầy hoài niệm. Sáo trúc hợp với cảnh đồng lúa, tre xanh, trăng quê, buổi sáng yên bình, và những đoạn nhạc nền cần cảm giác trong trẻo, tự do.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Th%E1%BB%95i_s%C3%A1o.jpg",
+    "credit": "Khyem",
+    "license": "CC BY-SA 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Th%E1%BB%95i_s%C3%A1o.jpg",
+    "caption_vi": "Nghệ sĩ thổi sáo trúc",
+    "is_main": true
+   }
+  ],
+  "image_note": "Chỉ tìm được 1 ảnh đạt chuẩn trên Wikimedia Commons cho sáo trúc (tìm kiếm 'Sao truc flute' chỉ trả về 1 file); không dùng thêm ảnh thứ 2 để tránh ảnh sai nhạc cụ.",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/S%C3%A1o",
+   "https://www.vietnamtourism.org.vn/lastest-news/about-sao-truc-vietnamese-bamboo-flute.html"
+  ],
+  "en": {
+   "name": "Sao Truc (Vietnamese bamboo flute)",
+   "family": "Traditional",
+   "description": "The sao truc (shortened to sao) is Vietnam's characteristic transverse bamboo flute, considered a symbol of rural Vietnam. It is usually made from a single piece of bamboo, 40–55 cm long and 1.5–2 cm in diameter, with an oval blowing hole and six or ten finger holes. Its exact origin is not clearly established; the flute belongs to rural life — farmers played it while resting in the fields or before going to sleep. It is performed solo or in cheo, chau van and nha nhac ensembles. In the late 1970s, artists Dinh Thin and Ngo Nam reworked the six-hole flute into a ten-hole flute, extending its register.",
+   "how_it_works": "The player holds the flute transversely to the right, places the mouth at the blowing hole and blows a stream of air across it to produce sound. Pitch changes by covering and uncovering the finger holes, while adjusting the angle and strength of the breath: gentle blowing makes the air column move slowly and weakly, strong blowing makes it move fast and strongly. Inside the bamboo tube, near the blowing hole, a soft wooden piece adjusts pitch when needed.",
+   "range": "not verified (the ten-hole flute extends the register compared with the six-hole flute according to Wikipedia, but no verified standard range figures exist).",
+   "techniques": [
+    {
+     "name": "Breath and angle control",
+     "description": "Changing breath strength and angle to shape loud/soft dynamics and subtle tone colour."
+    },
+    {
+     "name": "Half-holing",
+     "description": "Partly covering a finger hole to make delicate pitch changes — a characteristic sao truc technique."
+    },
+    {
+     "name": "Breath legato",
+     "description": "Using the breath to connect notes into smooth, singing phrases."
+    },
+    {
+     "name": "Breath vibrato",
+     "description": "Pulsing the airstream to create vibrato, making the flute sound more plaintive."
+    }
+   ],
+   "sound": "A clear, cool and floating sound; the bamboo flute is rustic yet plaintive, evoking the Vietnamese countryside, green bamboo and childhood. It can whisper very softly or soar brightly, and breath technique lets every note vibrate, slide and change colour. Hearing the sao truc is hearing the 'soul of the countryside' — simple, pure and full of nostalgia.",
+   "orchestra_position": "Not part of the symphony orchestra; the sao truc plays solo or in Vietnamese traditional ensembles — cheo, chau van, nha nhac and don ca tai tu. In an ensemble the flute usually carries the main melody or answers the voice, sitting with the wind and plucked-string groups.",
+   "use_when": "Use for videos about the Vietnamese countryside, village travel, or whenever a rustic, clear and nostalgic flute sound is needed. The sao truc suits rice fields, green bamboo, a village moon, quiet mornings, and background music that needs a pure, free feeling.",
+   "difficulty": "Beginner — easy to start. Producing a sound is not too hard, but controlling the breath for a beautiful tone is the hard part.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner can play a simple melody after a few weeks to a few months of regular practice; playing beautifully, with breath vibrato and slides in the true style, takes long-term practice.",
+   "famous_players": [
+    {
+     "name": "Dinh Thin",
+     "note": "Sao truc artist; with Ngo Nam he reworked the six-hole flute into a ten-hole flute in the late 1970s, and composed 'Tieng goi mua xuan'."
+    },
+    {
+     "name": "Ngo Nam",
+     "note": "Sao truc artist; with Dinh Thin he developed the ten-hole flute, extending the register of the modern sao truc."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Ly con sao",
+     "composer": "Folk/traditional (Southern folk song)"
+    },
+    {
+     "title": "Tieng goi mua xuan",
+     "composer": "Dinh Thin"
+    },
+    {
+     "title": "Tinh que",
+     "composer": "Hoang Dam"
+    },
+    {
+     "title": "Beo dat may troi",
+     "composer": "Folk/traditional (Northern folk song)"
+    }
+   ],
+   "variants": "The traditional six-hole sao truc and the reworked ten-hole sao truc (Dinh Thin and Ngo Nam, late 1970s). A full list of flute keys is not verified.",
+   "mood": [
+    "rustic",
+    "airy",
+    "nostalgic for home"
+   ]
+  }
+ },
+ {
+  "id": "I059",
+  "name_vi": "Đàn tỳ bà",
+  "name_en": "dan ty ba",
+  "family": "Dân tộc",
+  "level": "nang_cao",
+  "mood": [
+   "sang trọng",
+   "mạnh mẽ",
+   "cung đình"
+  ],
+  "example_piece": "Thập diện mai phục (bản cổ, độc tấu tỳ bà)",
+  "description_vi": "Đàn tỳ bà (còn viết là đàn tì bà) là cây đàn tỳ bà bốn dây hình quả lê của Việt Nam, có nguồn gốc từ đàn pipa của Trung Quốc, du nhập vào Việt Nam khoảng thời Trần. Theo Garland Encyclopedia of World Music, đàn tỳ bà đã xuất hiện ở Việt Nam từ đầu những năm 600. Đàn làm bằng gỗ, mặt đàn phẳng, lưng sâu hình quả lê, bốn dây ngày xưa bằng tơ se nay bằng nylon, đầu đàn có bốn chốt lên dây. Thời Lý–Trần, đàn tỳ bà có hình dạng giống đàn biwa của Nhật; từ thời Nguyễn đến nay, đàn chịu ảnh hưởng của pipa thời Minh–Thanh nhưng được cải tiến cho hợp văn hóa Việt. Đàn gắn với nhạc cung đình và đến nay vẫn dùng trong dàn nhạc biểu diễn tại Hoàng cung Huế, cũng như trong ca trù và cải lương.",
+  "how_it_works_vi": "Người chơi ôm đàn gần như thẳng đứng trong lòng, tay phải gảy bốn dây bằng một móng gảy nhỏ (lớn hơn pick guitar một chút), tay trái bấm phím và uốn dây. Phím đàn trải dọc cần và lan lên cả phần trên của mặt đàn, cho âm vực rộng. Kỹ thuật chơi đặc trưng là tay trái uốn cao độ thường xuyên (glissando), kết hợp rung và vuốt, tạo lối chơi vừa mạnh mẽ vừa trữ tình.",
+  "range_vi": "chưa kiểm chứng",
+  "techniques_vi": [
+   {
+    "name": "Uốn cao độ tay trái",
+    "description": "Tay trái uốn dây thường xuyên để tạo glissando và luyến láy, kỹ thuật đặc trưng nhất của đàn tỳ bà."
+   },
+   {
+    "name": "Tremolo gảy nhanh",
+    "description": "Tay phải gảy nhanh liên tục một dây để tạo dòng âm thanh liền mạch, dồn dập."
+   },
+   {
+    "name": "Quét hợp âm",
+    "description": "Gảy quét qua nhiều dây cùng lúc để tạo hợp âm và nhịp đệm mạnh mẽ."
+   },
+   {
+    "name": "Rung và vuốt",
+    "description": "Tay trái rung và vuốt dây để thêm vibrato và nối nốt, làm giai điệu thêm trữ tình."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Trần Văn Khê",
+    "note": "Nhà nhạc học, nghệ sĩ bậc thầy; chơi được đàn tỳ bà cùng nhiều nhạc cụ truyền thống khác và đưa nhạc Việt ra thế giới."
+   },
+   {
+    "name": "Trần Kích",
+    "note": "Nghệ nhân nhã nhạc Huế, bậc thầy bảy nhạc cụ trong đó có đàn tỳ bà; được Pháp phong tước Hiệp sĩ Văn học Nghệ thuật vì giữ gìn nhạc cung đình Huế."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Thập diện mai phục",
+    "composer": "Truyền thống (bản cổ cho tỳ bà/pipa)"
+   },
+   {
+    "title": "Tỳ bà hành",
+    "composer": "Truyền thống (bản nhạc nổi tiếng cho dàn nhạc ca trù)"
+   },
+   {
+    "title": "Lưu thủy kim tiền",
+    "composer": "Dân gian/truyền thống (nhạc tài tử Nam Bộ)"
+   },
+   {
+    "title": "Nam ai",
+    "composer": "Dân gian/truyền thống (nhạc tài tử Nam Bộ)"
+   }
+  ],
+  "variants_vi": "Dạng thời Lý–Trần giống đàn biwa Nhật (không còn dùng); dạng từ thời Nguyễn đến nay theo pipa Minh–Thanh, nhỏ hơn pipa Trung Quốc, với sáu phím trên cùng là dải gỗ cao như các phím còn lại (khác pipa). Chưa kiểm chứng có phân loại kích cỡ chuẩn.",
+  "difficulty_vi": "Nâng cao. Đòi hỏi tay trái uốn nốt chính xác và tay phải gảy nhanh, linh hoạt.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới cần nhiều tháng mới chơi được giai điệu đơn giản đúng nhịp; để chơi uốn nốt, tremolo và các đoạn nhanh kịch tính cần luyện nhiều năm.",
+  "sound": "Âm sáng, giòn và linh hoạt, chơi được cả giai điệu nhanh lẫn đoạn trữ tình, nghe vừa sang vừa mạnh mẽ. Tiếng tỳ bà có thể dồn dập như thiên quân vạn mã trong 'Thập diện mai phục', hoặc thủ thỉ, uốn lượn trong những đoạn đệm ca trù. Nhờ tay trái uốn cao độ, mỗi nốt đều có thể luyến và rung, tạo cảm giác vừa cổ kính vừa đầy kịch tính.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; đàn tỳ bà là nhạc cụ của nhạc cung đình Huế (nhã nhạc), ca trù và cải lương, thường giữ vai trò đệm hát hoặc độc tấu trong dàn nhạc truyền thống. Trong dàn nhạc cung đình Huế, tỳ bà ngồi cùng nhóm dây gảy, vừa đệm vừa tô điểm giai điệu.",
+  "use_when": "Dùng cho video cung đình, lịch sử, hoặc khi cần giai điệu truyền thống mạnh mẽ, kịch tính và sang trọng. Tiếng tỳ bà hợp với cảnh hoàng cung Huế, phim cổ trang, lễ hội cung đình, và những đoạn cao trào cần âm thanh vừa cổ kính vừa dồn dập.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/T%E1%BB%B3_b%C3%A0.jpg",
+    "credit": "Hoangkid",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:T%E1%BB%B3_b%C3%A0.jpg",
+    "caption_vi": "Đàn tỳ bà hình quả lê với bốn dây",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/C%C3%A2y_%C4%90%C3%A0n_T%E1%BB%B3_B%C3%A0.jpg",
+    "credit": "Hoàng Thành Ân tự Trọng Khoa",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:C%C3%A2y_%C4%90%C3%A0n_T%E1%BB%B3_B%C3%A0.jpg",
+    "caption_vi": "Cây đàn tỳ bà nhìn toàn cảnh",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_t%E1%BB%B3_b%C3%A0",
+   "https://wmic.net/vietnam-dan-ty-ba/"
+  ],
+  "en": {
+   "name": "Dan Ty Ba (Vietnamese pear-shaped lute)",
+   "family": "Traditional",
+   "description": "The dan ty ba (also written dan ti ba) is Vietnam's four-stringed pear-shaped lute, derived from the Chinese pipa, which reached Vietnam around the Tran dynasty. According to the Garland Encyclopedia of World Music, the ty ba appeared in Vietnam in the early 600s. It is made of wood, with a flat soundboard, a deep pear-shaped back, and four strings that were once twisted silk and are now nylon; the peghead has four tuning pegs. In the Ly–Tran period it resembled the Japanese biwa; from the Nguyen dynasty to today it follows the Ming–Qing pipa but was adapted to Vietnamese culture. It was associated with the royal court and is still used by the ensemble performing at the Imperial Palace in Hue, as well as in ca tru and cai luong.",
+   "how_it_works": "The player holds the instrument in a near-vertical position in the lap, plucking the four strings with the right hand using a small plectrum (slightly larger than a guitar pick), while the left hand frets and bends the strings. The frets run along the neck and continue across the upper soundboard, giving a wide range. Its characteristic technique is frequent left-hand pitch bending (glissando), combined with vibrato and slides, producing playing that is both powerful and lyrical.",
+   "range": "not verified",
+   "techniques": [
+    {
+     "name": "Left-hand pitch bending",
+     "description": "The left hand bends the strings frequently to create glissando and slides, the most characteristic dan ty ba technique."
+    },
+    {
+     "name": "Fast tremolo",
+     "description": "The right hand plucks one string rapidly and repeatedly to create a continuous, driving flow of sound."
+    },
+    {
+     "name": "Chordal strumming",
+     "description": "Sweeping across several strings at once to produce chords and strong rhythmic accompaniment."
+    },
+    {
+     "name": "Vibrato and slides",
+     "description": "The left hand vibrates and slides the strings to add vibrato and connect notes, making melodies more lyrical."
+    }
+   ],
+   "sound": "A bright, crisp and flexible sound, able to play both fast passages and lyrical sections, sounding both elegant and powerful. The ty ba can thunder like an army on the march in 'Thap dien mai phuc', or whisper and wind through ca tru accompaniments. Thanks to left-hand bending, every note can slide and vibrate, feeling both ancient and dramatic.",
+   "orchestra_position": "Not part of the symphony orchestra; the dan ty ba belongs to Hue court music (nha nhac), ca tru and cai luong, usually accompanying singing or playing solo in a traditional ensemble. In the Hue court ensemble it sits with the plucked-string group, accompanying and decorating the melody.",
+   "use_when": "Use for videos about the imperial court or history, or whenever a powerful, dramatic and elegant traditional melody is needed. The ty ba suits scenes of the Hue Imperial City, historical dramas, court festivals, and climaxes needing a sound that is both ancient and driving.",
+   "difficulty": "Advanced. It demands precise left-hand bending and fast, flexible right-hand plucking.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner needs many months to play a simple melody in time; playing bends, tremolo and fast dramatic passages takes years of practice.",
+   "famous_players": [
+    {
+     "name": "Tran Van Khe",
+     "note": "Musicologist and master musician; played the dan ty ba among many other traditional instruments and brought Vietnamese music to the world."
+    },
+    {
+     "name": "Tran Kich",
+     "note": "Master of Hue court music and seven instruments including the dan ty ba; made a Knight of Arts and Letters by France for preserving Hue court music."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Thap dien mai phuc",
+     "composer": "Traditional (ancient piece for ty ba/pipa)"
+    },
+    {
+     "title": "Ty ba hanh",
+     "composer": "Traditional (well-known piece for the ca tru ensemble)"
+    },
+    {
+     "title": "Luu thuy kim tien",
+     "composer": "Folk/traditional (Southern tai tu music)"
+    },
+    {
+     "title": "Nam ai",
+     "composer": "Folk/traditional (Southern tai tu music)"
+    }
+   ],
+   "variants": "The Ly–Tran form resembled the Japanese biwa (no longer used); the form from the Nguyen dynasty to today follows the Ming–Qing pipa, smaller than the Chinese pipa, with the top six frets as high wooden strips like the rest (unlike the pipa). Whether there is a standard size classification is not verified.",
+   "mood": [
+    "elegant",
+    "powerful",
+    "courtly"
+   ]
+  }
+ },
+ {
+  "id": "I060",
+  "name_vi": "Trống cơm",
+  "name_en": "trong com",
+  "family": "Dân tộc",
+  "level": "co_ban",
+  "mood": [
+   "rộn ràng",
+   "lễ hội",
+   "dân gian"
+  ],
+  "example_piece": "Trống cơm (dân ca quan họ Bắc Ninh)",
+  "description_vi": "Trống cơm (nghĩa đen là 'trống gạo') là loại trống hình trụ truyền thống của Việt Nam, có họ hàng với trống yaogu của Trung Quốc và trống skor sang na của Khmer. Trống dài khoảng 50–60 cm, hai mặt trống đường kính khoảng 15–16 cm, thân bằng gỗ hình ống hơi thon ở hai đầu, hai mặt bọc da căng bằng dây luồn zigzag qua lỗ ở mép trống. Tên gọi bắt nguồn từ cách lên dây: người ta phết một lớp cơm nếp nóng lên mặt trống để chỉnh âm. Trống cơm là nhạc cụ quan trọng trong dàn nhạc hát bội (tuồng) và chèo, đồng thời gắn với bài dân ca quan họ cùng tên, trở thành biểu tượng của âm nhạc dân gian Bắc Bộ.",
+  "how_it_works_vi": "Người chơi đánh hai mặt trống bằng tay (hoặc bằng dùi khi cần), hai mặt trống được lên dây chênh nhau năm nốt nên cho hai cao độ khác nhau. Khi ngồi, trống đặt ngang trước mặt; khi di chuyển biểu diễn, trống đeo qua vai bằng dải vải, nằm ngang bụng để vừa đi vừa đánh. Trước khi chơi, người ta phết cơm nếp nóng lên mặt trống để chỉnh âm cho rõ và vang.",
+  "range_vi": "Hai mặt trống lên dây chênh nhau năm nốt theo Wikipedia; âm vực tuyệt đối theo cao độ chuẩn: chưa kiểm chứng.",
+  "techniques_vi": [
+   {
+    "name": "Vỗ hai mặt bằng tay",
+    "description": "Dùng hai bàn tay vỗ hai mặt trống, mặt này trầm mặt kia cao hơn năm nốt, tạo nhịp đối đáp."
+   },
+   {
+    "name": "Đánh bằng dùi",
+    "description": "Dùng dùi gõ mặt trống khi cần tiếng chắc, vang và mạnh hơn trong dàn nhạc lớn."
+   },
+   {
+    "name": "Lên dây bằng cơm nếp",
+    "description": "Phết cơm nếp nóng lên mặt trống trước khi chơi để chỉnh âm cho rõ và phân biệt hai mặt."
+   },
+   {
+    "name": "Đánh luồn và đệm nhịp",
+    "description": "Trong chèo, trống cơm đánh luồn vào tiếng đàn để giữ nhịp; trong hát bội, trống giữ vai trò dẫn nhịp chính."
+   }
+  ],
+  "famous_players_vi": [],
+  "repertoire_vi": [
+   {
+    "title": "Trống cơm",
+    "composer": "Dân gian/truyền thống (dân ca quan họ Bắc Ninh)"
+   },
+   {
+    "title": "Các làn điệu chèo truyền thống",
+    "composer": "Dân gian/truyền thống (hát chèo)"
+   },
+   {
+    "title": "Nhạc hát bội (tuồng) truyền thống",
+    "composer": "Dân gian/truyền thống (hát bội)"
+   },
+   {
+    "title": "Nhã nhạc cung đình Huế",
+    "composer": "Dân gian/truyền thống (nhạc cung đình)"
+   }
+  ],
+  "variants_vi": "chưa kiểm chứng có phân loại kích cỡ hay biến thể chuẩn của trống cơm; các nguồn chỉ ghi kích thước phổ biến dài khoảng 50–60 cm.",
+  "difficulty_vi": "Cơ bản. Đánh ra nhịp không khó; khó ở chỗ giữ nhịp ổn định và đối đáp hai mặt trống đúng lúc.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới có thể giữ được nhịp cơ bản sau vài tuần tập; để dẫn nhịp cho cả dàn chèo, hát bội cần luyện lâu và hiểu rõ từng làn điệu.",
+  "sound": "Âm trầm, chắc và vui, tiếng trống cơm giữ nhịp rộn ràng cho quan họ và múa dân gian, nghe là thấy lễ hội. Hai mặt trống cho hai cao độ khác nhau, một trầm một cao, tạo cảm giác đối đáp vui tai. Tiếng trống hơi đục và ấm, rất hợp để dẫn nhịp mà không lấn át giọng hát hay tiếng đàn.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; trống cơm là nhạc cụ gõ giữ nhịp trong dàn nhạc truyền thống Việt Nam — hát bội (tuồng), chèo, nhạc lễ và múa dân gian. Trong dàn hát bội, trống cơm có vai trò dẫn nhịp chính; trong chèo, trống đánh luồn vào tiếng đàn.",
+  "use_when": "Dùng cho video lễ hội, quan họ, múa dân gian, hoặc khi cần nhịp trống truyền thống vui và rộn ràng. Tiếng trống cơm hợp với cảnh hội làng, hát quan họ trên thuyền, múa dân gian, và những đoạn nhạc nền cần nhịp rõ ràng, vui tươi mà vẫn đậm chất Việt.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tr%E1%BB%91ng_c%C6%A1m_-_55cm.jpg",
+    "credit": "Trúc Đồng",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tr%E1%BB%91ng_c%C6%A1m_-_55cm.jpg",
+    "caption_vi": "Trống cơm dài 55 cm, thân gỗ hình trụ, hai mặt da",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Tr%E1%BB%91ng_c%C6%A1m_v%C3%A0_%C4%91%C3%A0n_b%E1%BA%A7u_trong_h%C3%A1t_X%E1%BA%A9m.jpg",
+    "credit": "Vũ Tài",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tr%E1%BB%91ng_c%C6%A1m_v%C3%A0_%C4%91%C3%A0n_b%E1%BA%A7u_trong_h%C3%A1t_X%E1%BA%A9m.jpg",
+    "caption_vi": "Trống cơm cùng đàn bầu trong hát xẩm",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/Tr%E1%BB%91ng_c%C6%A1m",
+   "https://www.vietnamtourism.org.vn/attractions/culture/vietnamese-music-and-instruments/tapping-instruments-vietnamese-traditional-music.html",
+   "https://yeswecanmusic.org/dan-tranh-repertoire/trong-com/"
+  ],
+  "en": {
+   "name": "Trong Com (Vietnamese rice drum)",
+   "family": "Traditional",
+   "description": "The trong com (literally 'rice drum') is a traditional barrel-shaped Vietnamese drum, related to the Chinese yaogu and the Khmer skor sang na. It is about 50–60 cm long, with drumheads about 15–16 cm across; the wooden body is a tube slightly tapered at both ends, and the two skin heads are tensioned by strings laced zigzag through holes at the rims. Its name comes from tuning: hot cooked sticky rice is smeared on the drumhead to tune it. The trong com is a leading instrument in the hat boi (tuong) orchestra and the cheo repertoire, and it is tied to the quan ho folk song of the same name, making it a symbol of Northern Vietnamese folk music.",
+   "how_it_works": "The player strikes the two drumheads with the hands (or with sticks when needed); the two heads are tuned five notes apart, giving two different pitches. When seated, the drum lies horizontally in front of the player; when performing on the move, it hangs from a sash over the shoulder, resting horizontally across the belly so it can be played while walking. Before playing, hot sticky rice is pasted on the heads to tune them for a clear, distinct sound.",
+   "range": "The two drumheads are tuned five notes apart according to Wikipedia; absolute pitch range on a standard scale: not verified.",
+   "techniques": [
+    {
+     "name": "Playing both heads by hand",
+     "description": "Striking the two heads with both hands — one low, one five notes higher — to create a call-and-response rhythm."
+    },
+    {
+     "name": "Playing with sticks",
+     "description": "Using sticks to strike the heads when a firmer, louder and more resonant sound is needed in a large ensemble."
+    },
+    {
+     "name": "Tuning with sticky rice",
+     "description": "Pasting hot cooked sticky rice on the drumheads before playing to tune them clearly and distinguish the two heads."
+    },
+    {
+     "name": "Weaving and time-keeping",
+     "description": "In cheo the drum weaves its beats into the strings to hold the rhythm; in hat boi it takes the leading time-keeping role."
+    }
+   ],
+   "sound": "A low, firm and cheerful sound; the trong com keeps a lively beat for quan ho singing and folk dance — hearing it feels like a festival. Its two heads give two pitches, one low and one higher, creating a playful call-and-response. The tone is slightly dull and warm, ideal for leading the rhythm without overpowering voices or strings.",
+   "orchestra_position": "Not part of the symphony orchestra; the trong com is a time-keeping percussion instrument in Vietnamese traditional ensembles — hat boi (tuong), cheo, ceremonial music and folk dance. In the hat boi orchestra it has the leading rhythmic role; in cheo it weaves its beats into the strings.",
+   "use_when": "Use for videos about festivals, quan ho singing, folk dance, or whenever a joyful, lively traditional drumbeat is needed. The trong com suits village festivals, quan ho singing on boats, folk dance, and background music needing a clear, cheerful beat that is still unmistakably Vietnamese.",
+   "difficulty": "Beginner. Keeping a beat is not hard; the difficulty is holding a steady tempo and answering between the two heads at the right moment.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner can hold a basic beat after a few weeks of practice; leading the rhythm for a whole cheo or hat boi ensemble takes long practice and a good knowledge of each melodic form.",
+   "famous_players": [],
+   "repertoire": [
+    {
+     "title": "Trong com",
+     "composer": "Folk/traditional (quan ho folk song of Bac Ninh)"
+    },
+    {
+     "title": "Traditional cheo melodies",
+     "composer": "Folk/traditional (cheo theatre)"
+    },
+    {
+     "title": "Traditional hat boi (tuong) music",
+     "composer": "Folk/traditional (hat boi theatre)"
+    },
+    {
+     "title": "Hue court music (nha nhac)",
+     "composer": "Folk/traditional (court music)"
+    }
+   ],
+   "variants": "Whether there is a standard size or variant classification for the trong com is not verified; sources only give the common size of about 50–60 cm long.",
+   "mood": [
+    "lively",
+    "festive",
+    "folksy"
+   ]
+  }
+ },
+ {
+  "id": "I073",
+  "name_vi": "Sitar",
+  "name_en": "sitar",
+  "family": "Dân tộc",
+  "level": "trung_cap",
+  "mood": [
+   "huyền bí",
+   "Ấn Độ",
+   "tâm linh"
+  ],
+  "example_piece": "Norwegian Wood (This Bird Has Flown), The Beatles",
+  "description_vi": "Sitar là cây đàn tỳ bà cổ dài của Bắc Ấn Độ, nhạc cụ trung tâm của nhạc cổ điển Hindustani. Tên sitar bắt nguồn từ tiếng Ba Tư 'sehtar' nghĩa là 'ba dây'; nguồn gốc còn tranh luận — có thuyết cho rằng từ đàn tỳ bà Ba Tư, có thuyết từ đàn veena Ấn Độ — nhưng dạng hiện đại của sitar đã định hình vào thế kỷ 18, phát triển mạnh trong triều đình Mughal ở Delhi. Đàn dài khoảng 1,2 m, thùng cộng hưởng làm từ quả bầu khô, cần dài bằng gỗ tếch, có khoảng 20 phím kim loại cong di động buộc bằng dây, 6–7 dây chính để chơi và 11–13 dây cộng hưởng (taraf) chạy bên dưới phím. Sitar nổi tiếng thế giới từ thập niên 1960 nhờ Ravi Shankar và George Harrison của The Beatles.",
+  "how_it_works_vi": "Người chơi ngồi xếp bằng trên sàn, đặt bầu đàn lên chân trái, ôm đàn nghiêng khoảng 45 độ. Tay phải đeo móng kim loại (mizrab) ở ngón trỏ để gảy dây chính và dây drone theo nhịp lên xuống; tay trái bấm và kéo dây sang bên trên các phím cong để uốn cao độ, có thể uốn hơn nửa quãng tám. Các dây cộng hưởng bên dưới rung theo mà không cần gảy, tạo vầng âm ngân đặc trưng; cầu đàn rộng và dốc tạo tiếng 'jawari' — âm rung ngân lấp lánh rất riêng của sitar.",
+  "range_vi": "chưa kiểm chứng (không có số liệu âm vực chuẩn đã kiểm chứng trong các nguồn đã mở).",
+  "techniques_vi": [
+   {
+    "name": "Meend (uốn dây)",
+    "description": "Kéo dây sang bên trên phím cong để uốn nốt, có thể uốn hơn nửa quãng tám, tạo luyến láy như giọng hát."
+   },
+   {
+    "name": "Gamak",
+    "description": "Rung và lắc nốt nhanh để trang trí giai điệu, tạo cảm giác dao động liên tục."
+   },
+   {
+    "name": "Jhala",
+    "description": "Gảy nhanh dồn dập dây chính xen với dây drone ở đoạn kết, tạo cao trào rộn ràng."
+   },
+   {
+    "name": "Gảy Da–Ra bằng mizrab",
+    "description": "Hai nhịp gảy cơ bản bằng móng kim loại: gảy xuống (Da) và gảy lên (Ra), tạo nhịp điệu nền cho toàn bộ bản nhạc."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Ravi Shankar",
+    "note": "Nghệ sĩ sitar vĩ đại nhất thế kỷ 20; đưa sitar ra thế giới qua hợp tác với The Beatles, biểu diễn tại Woodstock và Monterey."
+   },
+   {
+    "name": "Vilayat Khan",
+    "note": "Bậc thầy trường phái Imdadkhani; sáng tạo lối chơi gayaki ang bắt chước giọng hát con người, nổi tiếng với Raga Yaman."
+   },
+   {
+    "name": "Nikhil Banerjee",
+    "note": "Bậc thầy trường phái Maihar; nổi tiếng với lối chơi trầm tư, thiền định và kỹ thuật hoàn hảo."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Raga Yaman",
+    "composer": "Truyền thống (nhạc cổ điển Hindustani; bản thu nổi tiếng của Vilayat Khan)"
+   },
+   {
+    "title": "Raga Malkauns",
+    "composer": "Truyền thống (nhạc cổ điển Hindustani; bản thu nổi tiếng của Nikhil Banerjee)"
+   },
+   {
+    "title": "Raga Jog",
+    "composer": "Truyền thống (nhạc cổ điển Hindustani; bản thu nổi tiếng của Ravi Shankar)"
+   },
+   {
+    "title": "Norwegian Wood (This Bird Has Flown)",
+    "composer": "The Beatles (sitar: George Harrison)"
+   },
+   {
+    "title": "Within You Without You",
+    "composer": "The Beatles (sitar: George Harrison)"
+   }
+  ],
+  "variants_vi": "Hai trường phái chính: sitar kiểu Ravi Shankar (Maihar gharana, 12–14 dây cộng hưởng, có dây bass) và sitar kiểu Vilayat Khan (Imdadkhani gharana, nhỏ hơn, một bầu đàn, ít dây cộng hưởng hơn, không có dây bass).",
+  "difficulty_vi": "Trung bình — khó. Tư thế ngồi và kỹ thuật uốn dây đòi hỏi thời gian dài để làm quen.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới cần nhiều tháng mới gảy đúng nhịp Da–Ra và uốn nốt cơ bản; chơi raga trọn vẹn với meend, gamak, jhala cần luyện nhiều năm với thầy.",
+  "sound": "Âm rung ngân đặc trưng, vừa du dương vừa huyền bí, tiếng dây cộng hưởng nghe như không gian Ấn Độ cổ, rất lạ tai với người phương Tây. Nhờ cầu đàn jawari và các dây cộng hưởng, mỗi nốt đều có vầng âm ngân lấp lánh bao quanh, lúc trong trẻo lúc da diết. Tiếng sitar có thể thiền định, chậm rãi trong phần mở đầu raga, rồi dồn dập, rực rỡ ở đoạn kết.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; sitar là nhạc cụ độc tấu trung tâm của nhạc cổ điển Hindustani, thường chơi cùng trống tabla và đàn tambura giữ drone. Trong nhạc phương Tây, sitar xuất hiện như nhạc cụ khách mời đặc biệt, nổi tiếng nhất qua các bản thu của The Beatles thập niên 1960.",
+  "use_when": "Dùng cho video về Ấn Độ, thiền, yoga, hoặc khi cần âm thanh phương Đông huyền bí và khác biệt. Tiếng sitar hợp với cảnh chùa chiền, sông Hằng, thiền định, và những đoạn nhạc nền cần không gian tâm linh, mơ màng mà vẫn sang trọng.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sitar_MET_MIDP89.4.190.jpg",
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sitar_MET_MIDP89.4.190.jpg",
+    "caption_vi": "Sitar trong bộ sưu tập của Bảo tàng Metropolitan, New York",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Sitar_full.jpg",
+    "credit": "Jan Kraus",
+    "license": "Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sitar_full.jpg",
+    "caption_vi": "Toàn cảnh cây sitar với bầu đàn, cần dài và phím cong",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://worldinstruments.org/instruments/sitar/",
+   "https://woodbrass.de/en/blogs/legend/the-sitar-history-and-secrets-of-the-instrument-that-enchanted-rock"
+  ],
+  "en": {
+   "name": "Sitar",
+   "family": "Traditional",
+   "description": "The sitar is the long-necked lute of North India and the central instrument of Hindustani classical music. Its name comes from the Persian 'sehtar', meaning 'three strings'; its origins are debated — some trace it to Persian lutes, others to the Indian veena — but its modern form was settled by the 18th century, flourishing in the Mughal court circles of Delhi. About 1.2 m long, it has a resonator made from a dried gourd, a long teak neck, around 20 movable curved metal frets tied with thread, 6–7 main playing strings and 11–13 sympathetic strings (taraf) running beneath the frets. It became world-famous in the 1960s through Ravi Shankar and George Harrison of The Beatles.",
+   "how_it_works": "The player sits cross-legged on the floor, resting the gourd on the left foot and holding the instrument at about a 45-degree angle. The right hand wears a wire plectrum (mizrab) on the index finger to pluck the main and drone strings in alternating strokes; the left hand presses and pulls the strings sideways across the curved frets to bend pitch, by more than half an octave. The sympathetic strings below vibrate untouched, creating a shimmering halo of sound, and the wide, sloping bridge produces the 'jawari' buzz — the sitar's unmistakable ringing tone.",
+   "range": "not verified (no verified standard range figures in the sources consulted).",
+   "techniques": [
+    {
+     "name": "Meend (string bending)",
+     "description": "Pulling the string sideways across the curved fret to bend a note, by more than half an octave, with vocal-like slides."
+    },
+    {
+     "name": "Gamak",
+     "description": "Fast shaking and oscillation of a note to ornament the melody, creating a continuous trembling effect."
+    },
+    {
+     "name": "Jhala",
+     "description": "Rapid strumming alternating the main string with drone strings in the closing section, building an exciting climax."
+    },
+    {
+     "name": "Da–Ra strokes with the mizrab",
+     "description": "The two basic strokes with the wire plectrum — down-stroke (Da) and up-stroke (Ra) — forming the rhythmic foundation of the music."
+    }
+   ],
+   "sound": "A distinctive ringing, shimmering sound, both melodious and mystical, with sympathetic strings evoking ancient India — very exotic to Western ears. Thanks to the jawari bridge and sympathetic strings, every note carries a sparkling halo of overtones, now clear, now plaintive. The sitar can be meditative and slow in a raga's opening, then driving and dazzling in its finale.",
+   "orchestra_position": "Not part of the symphony orchestra; the sitar is the central solo instrument of Hindustani classical music, usually played with tabla drums and a tambura drone lute. In Western music it appears as a special guest instrument, most famously in The Beatles' recordings of the 1960s.",
+   "use_when": "Use for videos about India, meditation or yoga, or whenever a mystical, distinctive Eastern sound is needed. The sitar suits temple scenes, the Ganges, meditation, and background music needing a spiritual, dreamy yet elegant atmosphere.",
+   "difficulty": "Intermediate — hard. The seated posture and string-bending technique take a long time to get used to.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner needs many months to play the basic Da–Ra strokes and simple bends correctly; performing a full raga with meend, gamak and jhala takes years of study with a teacher.",
+   "famous_players": [
+    {
+     "name": "Ravi Shankar",
+     "note": "The greatest sitarist of the 20th century; brought the sitar to the world through his work with The Beatles and performances at Woodstock and Monterey."
+    },
+    {
+     "name": "Vilayat Khan",
+     "note": "Master of the Imdadkhani school; created the gayaki ang style imitating the human voice, famous for Raga Yaman."
+    },
+    {
+     "name": "Nikhil Banerjee",
+     "note": "Master of the Maihar school; famous for his meditative, introspective playing and technical perfection."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Raga Yaman",
+     "composer": "Traditional (Hindustani classical music; famous recording by Vilayat Khan)"
+    },
+    {
+     "title": "Raga Malkauns",
+     "composer": "Traditional (Hindustani classical music; famous recording by Nikhil Banerjee)"
+    },
+    {
+     "title": "Raga Jog",
+     "composer": "Traditional (Hindustani classical music; famous recording by Ravi Shankar)"
+    },
+    {
+     "title": "Norwegian Wood (This Bird Has Flown)",
+     "composer": "The Beatles (sitar: George Harrison)"
+    },
+    {
+     "title": "Within You Without You",
+     "composer": "The Beatles (sitar: George Harrison)"
+    }
+   ],
+   "variants": "Two main schools: the Ravi Shankar style sitar (Maihar gharana, 12–14 sympathetic strings, with bass strings) and the Vilayat Khan style sitar (Imdadkhani gharana, smaller, one gourd, fewer sympathetic strings, no bass strings).",
+   "mood": [
+    "mystical",
+    "Indian",
+    "spiritual"
+   ]
+  }
+ },
+ {
+  "id": "I074",
+  "name_vi": "Tabla",
+  "name_en": "tabla",
+  "family": "Dân tộc",
+  "level": "trung_cap",
+  "mood": [
+   "Ấn Độ",
+   "thiền định",
+   "nhịp nhàng"
+  ],
+  "example_piece": "Within You Without You, The Beatles",
+  "description_vi": "Tabla là cặp trống tay trung tâm của nhạc cổ điển Hindustani ở Bắc Ấn Độ, gồm trống nhỏ tay phải (dayan, còn gọi là tabla) chơi âm cao và trống lớn tay trái (bayan hay dagga) chơi âm trầm. Tên tabla bắt nguồn từ tiếng Ả Rập–Ba Tư 'tabl' nghĩa là trống. Nguồn gốc còn tranh luận: truyền thuyết kể nhà thơ Amir Khusrau thế kỷ 13 chẻ đôi trống pakhawaj, nhưng bằng chứng đáng tin cậy cho thấy tabla xuất hiện vào thế kỷ 18, phát triển từ các trống cổ như pakhawaj và naqqara; đến khoảng năm 1900, tabla đã thay thế pakhawaj thành trống chính của nhạc cổ điển Bắc Ấn. Mỗi mặt trống có một mảng hồ đen (syahi) ở giữa để chỉnh âm sắc, và người chơi học nhạc qua các âm tiết bol.",
+  "how_it_works_vi": "Người chơi ngồi xếp bằng sau cặp trống đặt trên sàn, dùng các ngón tay, lòng bàn tay và gót bàn tay gõ lên hai mặt trống. Trống dayan bên phải được lên dây theo nốt chủ (Sa) của raga bằng cách siết dây da và gõ vành trống bằng búa nhỏ; trống bayan bên trái có thể uốn cao độ bằng cách trượt hoặc ấn lòng bàn tay lên mặt trống. Nhịp điệu được học và ghi nhớ qua các âm tiết bol (như Na, Tin, Ghe, Dhin), mỗi âm tiết tương ứng với một cách gõ.",
+  "range_vi": "chưa kiểm chứng (trống dayan lên dây theo nốt chủ của bản nhạc, trống bayan thấp hơn khoảng một quãng năm đến một quãng tám; không có âm vực cố định đã kiểm chứng).",
+  "techniques_vi": [
+   {
+    "name": "Bol — âm tiết nói nhịp",
+    "description": "Học, ghi nhớ và đọc nhịp bằng các âm tiết như Na, Tin, Ghe, Dhin; mỗi âm tiết là một cách gõ cụ thể."
+   },
+   {
+    "name": "Theka — mẫu nhịp cố định",
+    "description": "Chơi mẫu bol cố định của từng chu trình nhịp (taal) để giữ nhịp nền cho bản nhạc."
+   },
+   {
+    "name": "Kayda — chủ đề và biến tấu",
+    "description": "Chơi một chủ đề nhịp rồi biến tấu theo nhiều cách, thể hiện kỹ thuật và sáng tạo của người chơi."
+   },
+   {
+    "name": "Uốn cao độ trống bayan",
+    "description": "Trượt hoặc ấn lòng bàn tay lên mặt trống bayan để uốn cao độ trầm lên xuống trong lúc chơi."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Zakir Hussain",
+    "note": "Nghệ sĩ tabla nổi tiếng nhất thời hiện đại; con trai và học trò của Alla Rakha, đồng sáng lập nhóm fusion Shakti, đoạt giải Grammy với album Planet Drum."
+   },
+   {
+    "name": "Alla Rakha",
+    "note": "Bậc thầy tabla, cha và thầy của Zakir Hussain; nghệ sĩ tabla nổi tiếng, gắn với Ravi Shankar trong nhiều chuyến lưu diễn thế giới."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Teentaal (chu trình 16 phách)",
+    "composer": "Truyền thống (nhạc cổ điển Hindustani)"
+   },
+   {
+    "title": "Jhaptaal (chu trình 10 phách)",
+    "composer": "Truyền thống (nhạc cổ điển Hindustani)"
+   },
+   {
+    "title": "Ektaal (chu trình 12 phách)",
+    "composer": "Truyền thống (nhạc cổ điển Hindustani)"
+   },
+   {
+    "title": "Rupak (chu trình 7 phách)",
+    "composer": "Truyền thống (nhạc cổ điển Hindustani)"
+   },
+   {
+    "title": "Within You Without You",
+    "composer": "The Beatles (tabla trong bản thu)"
+   }
+  ],
+  "variants_vi": "Sáu trường phái (gharana) chính: Delhi, Ajrara, Lucknow, Farrukhabad, Benares (Banaras) và Punjab, mỗi trường phái có kỹ thuật và tiết mục riêng. Thân trống bayan làm bằng gỗ, kim loại hoặc đất nung tùy truyền thống.",
+  "difficulty_vi": "Trung bình — khó. Gõ ra tiếng không khó, nhưng giữ nhịp phức tạp và đọc bol đúng mới khó.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới cần nhiều tháng mới gõ đúng các bol cơ bản và giữ được theka của Teentaal; chơi kayda biến tấu và ứng tấu theo raga cần luyện nhiều năm với thầy.",
+  "sound": "Âm trống tay Ấn Độ tinh tế, từ trầm sâu đến sắc giòn, nhịp phức tạp mà vẫn mượt, nghe vừa thiền vừa rộn ràng. Trống dayan cho tiếng cao trong, có cao độ rõ ràng như nốt nhạc; trống bayan cho tiếng trầm sâu có thể uốn lên xuống như đang hát. Khi chơi nhanh, tiếng tabla rào rào như mưa, khi chơi chậm lại sâu lắng như tiếng lòng.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; tabla là trống chính trong nhạc cổ điển Hindustani, đệm cho sitar, giọng hát và múa kathak, thường ngồi đối diện nghệ sĩ độc tấu. Trong nhạc phương Tây, tabla xuất hiện trong nhạc world music, fusion và thiền, nổi tiếng qua các bản thu của The Beatles và nhóm Shakti.",
+  "use_when": "Dùng cho video thiền, yoga, văn hóa Ấn Độ, hoặc khi cần nhịp trống tay tinh tế, khác biệt với trống phương Tây. Tiếng tabla hợp với cảnh thiền định, lễ hội Ấn Độ, múa cổ điển, và những đoạn nhạc nền cần nhịp phức tạp mà vẫn mượt mà, thư giãn.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tabla_set_Music_Instrument.jpg",
+    "credit": "Adbh266",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tabla_set_Music_Instrument.jpg",
+    "caption_vi": "Cặp trống tabla: trống dayan nhỏ bên phải và trống bayan lớn bên trái",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Tabla_parts.jpg",
+    "credit": "David Courtney (chandrakantha.com)",
+    "license": "CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tabla_parts.jpg",
+    "caption_vi": "Các bộ phận của trống tabla: mặt trống, mảng syahi, dây da và vành trống",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://kalasudha.com/en-us/instrumental/hindustani-classical/tabla?page=0",
+   "https://www.arts.gov/honors/heritage/zakir-hussain",
+   "https://ragajunglism.org/ragas/instruments/tabla/"
+  ],
+  "en": {
+   "name": "Tabla",
+   "family": "Traditional",
+   "description": "The tabla is the pair of hand drums at the heart of Hindustani classical music in North India: the small right-hand drum (dayan, also called tabla) for treble tones and the larger left-hand drum (bayan or dagga) for bass. The name comes from the Arabic–Persian 'tabl', meaning drum. Its origin is debated: legend credits the 13th-century poet Amir Khusrau with splitting a pakhawaj drum in two, but reliable evidence points to the 18th century, developing from older drums such as the pakhawaj and naqqara; by about 1900 the tabla had replaced the pakhawaj as the leading classical drum of North India. Each drumhead carries a black paste patch (syahi) in the centre that tunes its tone, and players learn the music through spoken syllables called bol.",
+   "how_it_works": "The player sits cross-legged behind the pair of drums placed on the floor, striking the heads with fingertips, palms and the heels of the hands. The right-hand dayan is tuned to the tonic (Sa) of the raga by tightening the leather straps and tapping the rim with a small hammer; the left-hand bayan can bend pitch by sliding or pressing the palm along the skin. Rhythms are learned and remembered through bol syllables (such as Na, Tin, Ghe, Dhin), each syllable naming a specific stroke.",
+   "range": "not verified (the dayan is tuned to the tonic of the piece and the bayan sits about a fifth to an octave lower; there is no verified fixed pitch range).",
+   "techniques": [
+    {
+     "name": "Bol — spoken rhythm syllables",
+     "description": "Learning, remembering and reciting rhythms with syllables such as Na, Tin, Ghe and Dhin; each syllable is a specific stroke."
+    },
+    {
+     "name": "Theka — fixed rhythmic pattern",
+     "description": "Playing the fixed bol pattern of each rhythmic cycle (taal) to hold the underlying groove of the piece."
+    },
+    {
+     "name": "Kayda — theme and variations",
+     "description": "Playing a rhythmic theme and then varying it in many ways, showing the player's technique and creativity."
+    },
+    {
+     "name": "Bayan pitch bending",
+     "description": "Sliding or pressing the palm on the bayan head to bend its bass pitch up and down while playing."
+    }
+   ],
+   "sound": "A refined Indian hand-drum sound, from deep bass to crisp treble, with complex rhythms that still flow smoothly — meditative and lively at once. The dayan gives a clear, high-pitched tone with definite pitch like a musical note; the bayan gives a deep bass that can bend up and down as if singing. Played fast, the tabla rattles like rain; played slow, it is as deep as a heartbeat.",
+   "orchestra_position": "Not part of the symphony orchestra; the tabla is the main drum of Hindustani classical music, accompanying sitar, voice and kathak dance, usually seated facing the soloist. In Western music it appears in world music, fusion and meditation music, famously in The Beatles' recordings and the group Shakti.",
+   "use_when": "Use for videos about meditation, yoga or Indian culture, or whenever a refined hand-drum rhythm is needed that differs from Western drums. The tabla suits meditation scenes, Indian festivals, classical dance, and background music needing complex yet smooth, relaxing rhythms.",
+   "difficulty": "Intermediate — hard. Making a sound is not hard, but holding complex rhythms and reciting bol correctly is the hard part.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner needs many months to strike the basic bols correctly and hold the theka of Teentaal; playing kayda variations and improvising with a raga takes years of study with a teacher.",
+   "famous_players": [
+    {
+     "name": "Zakir Hussain",
+     "note": "The most famous tabla player of modern times; son and pupil of Alla Rakha, co-founder of the fusion group Shakti, Grammy winner for the album Planet Drum."
+    },
+    {
+     "name": "Alla Rakha",
+     "note": "Tabla master, father and teacher of Zakir Hussain; famous tabla artist who toured the world with Ravi Shankar."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Teentaal (16-beat cycle)",
+     "composer": "Traditional (Hindustani classical music)"
+    },
+    {
+     "title": "Jhaptaal (10-beat cycle)",
+     "composer": "Traditional (Hindustani classical music)"
+    },
+    {
+     "title": "Ektaal (12-beat cycle)",
+     "composer": "Traditional (Hindustani classical music)"
+    },
+    {
+     "title": "Rupak (7-beat cycle)",
+     "composer": "Traditional (Hindustani classical music)"
+    },
+    {
+     "title": "Within You Without You",
+     "composer": "The Beatles (tabla in the recording)"
+    }
+   ],
+   "variants": "Six main schools (gharanas): Delhi, Ajrara, Lucknow, Farrukhabad, Benares (Banaras) and Punjab, each with its own technique and repertoire. The bayan shell is made of wood, metal or clay depending on tradition.",
+   "mood": [
+    "Indian",
+    "meditative",
+    "rhythmic"
+   ]
+  }
+ },
+ {
+  "id": "I075",
+  "name_vi": "Đàn nhị",
+  "name_en": "dan nhi",
+  "family": "Dân tộc",
+  "level": "trung_cap",
+  "mood": [
+   "da diết",
+   "quê hương",
+   "trữ tình"
+  ],
+  "example_piece": "Lý ngựa ô (dân ca Nam Bộ, bản độc tấu đàn nhị)",
+  "description_vi": "Đàn nhị (còn gọi là đàn cò ở miền Nam) là cây đàn vĩ hai dây của Việt Nam, thuộc họ đàn kéo huqin của Trung Quốc và có họ hàng với đàn erhu. Đàn có cần dài không phím, thùng cộng hưởng hình ống bằng gỗ cứng (thường là gỗ hồng mộc) dài khoảng 13,8 cm, một đầu bọc da trăn hoặc da kỳ đà, hai dây ngày xưa bằng tơ nay bằng kim loại, lên dây theo quãng năm đúng. Theo Viện Âm nhạc Việt Nam, dựa trên chạm khắc ở chùa Vạn Phúc (Phật Tích), đàn nhị có thể đã vào Việt Nam qua người Chăm hoặc từ Trung Quốc. Đàn nhị có mặt trong nhã nhạc, dàn bát âm, đờn ca tài tử, chầu văn, chèo, tuồng và cải lương, và được nhiều dân tộc ở Việt Nam sử dụng, trong đó có người Mường, Tày, Thái và Khmer.",
+  "how_it_works_vi": "Người chơi cầm đàn dựng đứng trước mặt như một cây cello nhỏ, vĩ tre hoặc gỗ căng lông ngựa luồn giữa hai dây. Tay phải kéo vĩ qua lại để dây rung phát ra tiếng; tay trái bấm dây trên cần không phím để đổi cao độ, đồng thời rung, luyến và tạo hoa mỹ. Vì không có phím, người chơi phải bấm đúng vị trí bằng cảm giác tay và tai nghe, nhờ đó tiếng đàn nhị rất gần giọng hát con người.",
+  "range_vi": "Âm vực trải hai quãng tám, từ Đô 1 đến Đô 3, theo trang du lịch chính thức của Việt Nam (vietnamtourism.org.vn).",
+  "techniques_vi": [
+   {
+    "name": "Legato",
+    "description": "Kéo vĩ liền mạch để nối các nốt thành câu nhạc dài, mượt như giọng hát."
+   },
+   {
+    "name": "Vibrato (rung)",
+    "description": "Rung tay trái trên dây để tạo vibrato, làm tiếng đàn thêm da diết và có hồn."
+   },
+   {
+    "name": "Staccato",
+    "description": "Kéo vĩ ngắn, ngắt nhịp rõ ràng để tạo những nốt gọn, sắc."
+   },
+   {
+    "name": "Trill, glissando và chạy nhanh",
+    "description": "Kết hợp bấm dây với kéo vĩ để tạo láy (trill), vuốt (glissando) và các đoạn chạy nhanh."
+   }
+  ],
+  "famous_players_vi": [
+   {
+    "name": "Dương Thùy Anh",
+    "note": "Nghệ sĩ đàn nhị, giảng viên Học viện Âm nhạc; đoạt Huy chương Vàng Liên hoan biểu diễn nhạc cụ truyền thống 2017, Nghệ sĩ Ưu tú 2019, ra album 'Lặng' năm 2023."
+   },
+   {
+    "name": "Trần Văn Khê",
+    "note": "Nhà nhạc học, nghệ sĩ bậc thầy; chơi được đàn nhị (đàn cò) cùng nhiều nhạc cụ truyền thống khác và đưa nhạc Việt ra thế giới."
+   },
+   {
+    "name": "Ngô Hồng Quang",
+    "note": "Nghệ sĩ nhạc truyền thống; chơi đàn nhị cùng nhiều nhạc cụ dân tộc, nổi tiếng với các dự án fusion nhạc truyền thống và đương đại."
+   }
+  ],
+  "repertoire_vi": [
+   {
+    "title": "Lý ngựa ô",
+    "composer": "Dân gian/truyền thống (dân ca Nam Bộ)"
+   },
+   {
+    "title": "Dạ cổ hoài lang",
+    "composer": "Cao Văn Lầu"
+   },
+   {
+    "title": "Bèo dạt mây trôi",
+    "composer": "Dân gian/truyền thống (dân ca Bắc Bộ)"
+   },
+   {
+    "title": "Lý con sáo",
+    "composer": "Dân gian/truyền thống (dân ca Nam Bộ)"
+   }
+  ],
+  "variants_vi": "Đàn nhị và đàn cò là hai tên gọi theo vùng: đàn cò (miền Nam) thường gần với đàn erxian Trung Quốc và đàn tro Khmer, đàn nhị thường gần với đàn erhu hiện đại của Trung Quốc; ngày xưa cả hai tên chỉ cùng một loại đàn. Đàn gáo từng đệm cặp với đàn nhị, nay ít dùng.",
+  "difficulty_vi": "Trung bình — khó. Cần không phím nên bấm đúng nốt hoàn toàn dựa vào tai và cảm giác tay.",
+  "learning_note_vi": "Ước lượng chung (không phải số giờ chính xác): người mới cần nhiều tháng mới kéo vĩ ổn định và bấm đúng nốt; để chơi rung, luyến da diết như giọng hát cần luyện nhiều năm.",
+  "sound": "Âm cao, rung và rất tình, tiếng đàn nhị ngân dài da diết, gần giọng hát con người, nghe buồn man mác mà vẫn ấm. Vì cần đàn không có phím, tiếng nhị có thể vuốt lên, luyến xuống tự do như giọng ca, lúc thủ thỉ lúc nức nở. Đàn nhị vừa chơi được nốt ngắn sắc gọn, vừa chơi được câu nhạc dài đầy cảm xúc, nên là 'giọng hát không lời' của dàn nhạc truyền thống Việt Nam.",
+  "orchestra_position": "Không thuộc dàn giao hưởng; đàn nhị giữ vai trò giai điệu chính trong dàn nhạc truyền thống Việt Nam — nhã nhạc, bát âm, đờn ca tài tử, chầu văn, chèo, tuồng và cải lương. Trong dàn nhạc, đàn nhị thường dẫn dắt giai điệu, đối đáp với giọng hát, ngồi cùng nhóm dây kéo và dây gảy.",
+  "use_when": "Dùng cho video văn hóa Việt, chầu văn, cảnh quê hương, hoặc khi cần giai điệu truyền thống da diết, đậm chất Việt. Tiếng đàn nhị hợp với cảnh chia xa, nhớ quê, lễ hội truyền thống, và những đoạn nhạc nền cần một giọng nhạc cụ 'hát' thay lời người.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Two-String_Fiddle_-_%C3%90%C3%A0n_Nhi.jpg",
+    "credit": "Eustaquio Santimano",
+    "license": "CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Two-String_Fiddle_-_%C3%90%C3%A0n_Nhi.jpg",
+    "caption_vi": "Đàn nhị hai dây với thùng đàn nhỏ bọc da và vĩ kéo",
+    "is_main": true
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ngh%E1%BB%87_s%C4%A9_%C4%91%C3%A0n_nh%E1%BB%8B.jpg",
+    "credit": "Myra Siason",
+    "license": "CC BY-SA 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ngh%E1%BB%87_s%C4%A9_%C4%91%C3%A0n_nh%E1%BB%8B.jpg",
+    "caption_vi": "Nghệ sĩ biểu diễn đàn nhị",
+    "is_main": false
+   }
+  ],
+  "image_note": "",
+  "source_urls": [
+   "https://en.wikipedia.org/wiki/%C4%90%C3%A0n_nh%E1%BB%8B",
+   "https://www.vietnamtourism.org.vn/news/dan-nhi-vietnamese-twochord-fiddle.html",
+   "https://vienamnhac.vn/vietnamese-music-space/museum/musical-instruments/two-stringed-fiddle-nhi---chordophone?cid=share_facebook?cid=share_facebook?cid=share_facebook"
+  ],
+  "en": {
+   "name": "Dan Nhi (Vietnamese two-stringed fiddle)",
+   "family": "Traditional",
+   "description": "The dan nhi (also called dan co in the South) is Vietnam's two-stringed bowed fiddle, belonging to the Chinese huqin family and related to the erhu. It has a long fretless neck and a tubular hardwood resonator (usually rosewood) about 13.8 cm long, one end covered with python or iguana skin; its two strings were once silk and are now metal, tuned a perfect fifth apart. According to the Vietnamese Institute of Musicology, based on carvings at Van Phuc Pagoda (Phat Tich), the dan nhi may have entered Vietnam through the Cham people or from China. It appears in nha nhac, the eight-instrument bat am ensemble, don ca tai tu, chau van, cheo, tuong and cai luong, and is used by many ethnic groups in Vietnam, including the Muong, Tay, Thai and Khmer.",
+   "how_it_works": "The player holds the instrument upright in front, like a small cello, with a bamboo or wooden bow strung with horsehair threaded between the two strings. The right hand draws the bow back and forth to make the strings vibrate; the left hand stops the strings on the fretless neck to change pitch, adding vibrato, slides and ornaments. Because there are no frets, the player must find each note by hand feel and ear, which is why the dan nhi sounds so close to a singing voice.",
+   "range": "The tones range over two octaves, from C1 to C3, according to Vietnam's official tourism site (vietnamtourism.org.vn).",
+   "techniques": [
+    {
+     "name": "Legato",
+     "description": "Drawing the bow smoothly to connect notes into long, flowing phrases like a singing voice."
+    },
+    {
+     "name": "Vibrato",
+     "description": "Vibrating the left hand on the string to add vibrato, making the sound more plaintive and soulful."
+    },
+    {
+     "name": "Staccato",
+     "description": "Short, detached bow strokes producing crisp, clean notes."
+    },
+    {
+     "name": "Trills, glissando and fast runs",
+     "description": "Combining left-hand fingering with bowing to produce trills, slides and rapid runs."
+    }
+   ],
+   "sound": "A high, vibrating and deeply emotional sound; the dan nhi sustains long, plaintive notes close to the human voice — wistfully sad yet warm. Because the neck has no frets, its tone can slide up and down freely like singing, whispering at times and sobbing at others. It plays both short, crisp notes and long, emotional phrases, making it the 'wordless singing voice' of the Vietnamese traditional ensemble.",
+   "orchestra_position": "Not part of the symphony orchestra; the dan nhi carries the main melody in Vietnamese traditional ensembles — nha nhac, bat am, don ca tai tu, chau van, cheo, tuong and cai luong. In an ensemble it usually leads the melody and answers the voice, sitting with the bowed- and plucked-string groups.",
+   "use_when": "Use for videos about Vietnamese culture, chau van ritual music or homeland scenes, or whenever a plaintive, unmistakably Vietnamese melody is needed. The dan nhi suits parting scenes, homesickness, traditional festivals, and background music needing an instrumental voice that 'sings' in place of words.",
+   "difficulty": "Intermediate — hard. The neck has no frets, so hitting the right note relies entirely on the ear and hand feel.",
+   "learning_note": "General estimate (not an exact number of hours): a beginner needs many months to bow steadily and stop the right notes; playing vibrato and slides as plaintively as a singing voice takes years of practice.",
+   "famous_players": [
+    {
+     "name": "Duong Thuy Anh",
+     "note": "Dan nhi artist and lecturer; won the Gold Medal at the 2017 National Traditional Instrument Performance Festival, Meritorious Artist in 2019, and released the album 'Lang' in 2023."
+    },
+    {
+     "name": "Tran Van Khe",
+     "note": "Musicologist and master musician; played the dan nhi (dan co) among many other traditional instruments and brought Vietnamese music to the world."
+    },
+    {
+     "name": "Ngo Hong Quang",
+     "note": "Traditional musician; plays the dan nhi and many folk instruments, known for fusion projects blending traditional and contemporary music."
+    }
+   ],
+   "repertoire": [
+    {
+     "title": "Ly ngua o",
+     "composer": "Folk/traditional (Southern folk song)"
+    },
+    {
+     "title": "Da co hoai lang",
+     "composer": "Cao Van Lau"
+    },
+    {
+     "title": "Beo dat may troi",
+     "composer": "Folk/traditional (Northern folk song)"
+    },
+    {
+     "title": "Ly con sao",
+     "composer": "Folk/traditional (Southern folk song)"
+    }
+   ],
+   "variants": "Dan nhi and dan co are regional names: dan co (South) is usually closer to the Chinese erxian and Khmer tro, while dan nhi is usually closer to the modern Chinese erhu; in the past both names referred to the same instrument. The dan gao once paired with the dan nhi and is now rarely used.",
+   "mood": [
+    "plaintive",
+    "nostalgic for home",
+    "lyrical"
+   ]
+  }
+ }
+]
