@@ -2,6 +2,15 @@
 
 60 thí nghiệm, gom từ 6 batch (A–F), mỗi batch 10 mục. Nguồn chính: Wikipedia EN + nguồn gốc/bài báo gốc từng thí nghiệm. File JSON đầy đủ: `data.json`. Trang web: `tam-ly-thi-nghiem.html`.
 
+## Bản mở rộng + song ngữ (29/11/2026)
+
+- 60 mục, mỗi mục dày hơn: nội dung trung bình 3,395 ký tự/mục (phần gốc 1,888 + lớp "Đọc sâu thêm" 1,506 ký tự/mục; tổng 90,376 ký tự đọc sâu).
+- Mỗi mục có thêm lớp "Đọc sâu thêm" (`deep`, tiếng Việt): Nguồn gốc, Biến thể, Vì sao quan trọng, Thí nghiệm liên quan (chỉ id trong 60 mục).
+- Song ngữ: mỗi mục có thêm object `en` đủ 7 key (method, results, lesson, controversy_text, deep đủ 4 phần, field_en, controversy_en), dịch từ tiếng Việt; các trường tiếng Việt gốc giữ nguyên 100%.
+- Database song ngữ đầy đủ: `tam-ly-thi-nghiem-database-song-ngu.json` (meta + entries). Ảnh trong database dùng URL Commons tuyệt đối, portable.
+- Chưa kiểm chứng đầy đủ (8 mục, `verified: false`): tn-26, tn-35, tn-36, tn-45, tn-46, tn-55, tn-58, tn-60 — chi tiết xem mục "Chưa kiểm chứng đầy đủ" bên dưới (giữ nguyên).
+
+
 ## Danh sách 60 mục
 
 | ID | Tên tiếng Anh | Tên tiếng Việt | Nhà nghiên cứu | Năm | Lĩnh vực | Mức tranh cãi | Đã kiểm chứng | Nguồn |
