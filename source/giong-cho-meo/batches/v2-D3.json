@@ -2092,11 +2092,11 @@
    }
   ],
   "video": {
-   "file": "photos/german-shepherd-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/German_shepherd_eating_apple_%281%29.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:German_shepherd_eating_apple_(1).webm",
    "license": "CC BY-SA 4.0",
-   "tac_gia": "Shadster",
-   "dung_luong_mb": 5.99
+   "tac_gia": "Shadster"
   }
  },
  {
@@ -2825,11 +2825,11 @@
    }
   ],
   "video": {
-   "file": "photos/golden-retriever-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Golden_retriever_swimming_the_doggy_paddle.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Golden_retriever_swimming_the_doggy_paddle.webm",
    "license": "CC BY 3.0",
-   "tac_gia": "Golden Woofs",
-   "dung_luong_mb": 18.81
+   "tac_gia": "Golden Woofs"
   }
  },
  {
@@ -5467,9 +5467,9 @@
    "phut_toi_thieu": null
   },
   "video": {
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Pracht_collectie_Ierse_Setters.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Pracht_collectie_Ierse_Setters.webm",
-   "dung_luong_mb": 5.8,
-   "file": "photos/irish-setter-video.webm",
    "license": "Public domain",
    "tac_gia": "Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)"
   }

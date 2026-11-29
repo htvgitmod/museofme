@@ -772,12 +772,11 @@
    }
   ],
   "video": {
-   "file": "photos/munchkin-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Munchkin_kitty_Temari_Cat_Cafe_No_Ouchie.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Munchkin_kitty_Temari_Cat_Cafe_No_Ouchie.webm",
    "license": "CC BY 2.0",
-   "tac_gia": "Liz Mc",
-   "size_mb": 13.7,
-   "mime": "video/webm"
+   "tac_gia": "Liz Mc"
   }
  },
  {
@@ -1452,12 +1451,11 @@
    }
   ],
   "video": {
-   "file": "photos/oriental-shorthair-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%D0%9E%D0%A7%D0%95%D0%9D%D0%AC_%D0%9D%D0%95%D0%96%D0%9D%D0%9E%D0%95_%D0%92%D0%98%D0%94%D0%95%D0%9E_CUTENESS_OVERLOAD_-shorts_%D0%9E%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%82-_Oriental_Cat.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%A7%D0%95%D0%9D%D0%AC_%D0%9D%D0%95%D0%96%D0%9D%D0%9E%D0%95_%D0%92%D0%98%D0%94%D0%95%D0%9E_CUTENESS_OVERLOAD_-shorts_%D0%9E%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%82-_Oriental_Cat.webm",
    "license": "CC BY 3.0",
-   "tac_gia": "Ориентальный кот Геша",
-   "size_mb": 15.2,
-   "mime": "video/webm"
+   "tac_gia": "Ориентальный кот Геша"
   }
  },
  {
@@ -3507,12 +3505,11 @@
    }
   ],
   "video": {
-   "file": "photos/tonkinese-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm",
    "license": "CC BY 4.0",
-   "tac_gia": "Nesnad",
-   "size_mb": 8.2,
-   "mime": "video/webm"
+   "tac_gia": "Nesnad"
   }
  },
  {

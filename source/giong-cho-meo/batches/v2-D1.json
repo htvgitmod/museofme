@@ -541,11 +541,11 @@
    }
   ],
   "video": {
-   "file": "photos/akita-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Akita-inu_playing_-_Tokyo_area_-_April_2017.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Akita-inu_playing_-_Tokyo_area_-_April_2017.webm",
    "license": "CC BY-SA 4.0",
-   "tac_gia": "Nesnad",
-   "dung_luong_mb": 2.21
+   "tac_gia": "Nesnad"
   }
  },
  {
@@ -3162,11 +3162,11 @@
    }
   ],
   "video": {
-   "file": "photos/basset-hound-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Viltspar_skank.ogv/Viltspar_skank.ogv.240p.vp9.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Viltspar_skank.ogv",
    "license": "Public domain",
-   "tac_gia": "Cali1008",
-   "dung_luong_mb": 3.05
+   "tac_gia": "Cali1008"
   }
  },
  {
@@ -4782,11 +4782,11 @@
    }
   ],
   "video": {
-   "file": "photos/bloodhound-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Republic_Day_parade_2015_%28Italy%29_146.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Republic_Day_parade_2015_%28Italy%29_146.webm",
    "license": "CC BY-SA 4.0",
-   "tac_gia": "Nicholas Gemini",
-   "dung_luong_mb": 12.28
+   "tac_gia": "Nicholas Gemini"
   }
  },
  {

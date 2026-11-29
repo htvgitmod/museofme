@@ -345,12 +345,11 @@
    }
   ],
   "video": {
-   "file": "photos/jack-russell-terrier-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Explosive_ordnance_disposal_in_Chernihiv_Oblast%2C_30_April_2022.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Explosive_ordnance_disposal_in_Chernihiv_Oblast,_30_April_2022.webm",
    "license": "CC BY 4.0",
-   "tac_gia": "State Emergency Service of Ukraine",
-   "size_bytes": 7297137,
-   "mime": "video/webm"
+   "tac_gia": "State Emergency Service of Ukraine"
   }
  },
  {
@@ -6333,11 +6332,10 @@
    "phut_toi_thieu": null
   },
   "video": {
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pembroke_Welsh_Corgi_-_Chiba_Japan_-_2025_Feb_3.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi_-_Chiba_Japan_-_2025_Feb_3.webm",
-   "file": "photos/pembroke-welsh-corgi-video.webm",
    "license": "CC BY-SA 4.0",
-   "mime": "video/webm",
-   "size_bytes": 6175261,
    "tac_gia": "Nesnad"
   }
  }

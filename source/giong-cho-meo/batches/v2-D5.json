@@ -1230,9 +1230,9 @@
    "phut_toi_thieu": null
   },
   "video": {
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bellender_Zwergspitz.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Bellender_Zwergspitz.webm",
-   "dung_luong_mb": 0.8,
-   "file": "photos/pomeranian-dog-video.webm",
    "license": "CC BY-SA 4.0",
    "tac_gia": "Fiver, der Hellseher"
   }

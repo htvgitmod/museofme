@@ -612,12 +612,11 @@
    }
   ],
   "video": {
-   "file": "photos/meo-arabian-mau-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/%D8%B9%D9%90%D9%82%D9%8E%D8%A7%D9%84%D9%92_-_Aqal.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%90%D9%82%D9%8E%D8%A7%D9%84%D9%92_-_Aqal.webm",
    "license": "CC BY 4.0",
-   "tac_gia": "Adnan Almohamad",
-   "size_bytes": 3807613,
-   "mime": "video/webm"
+   "tac_gia": "Adnan Almohamad"
   },
   "nguon_goc": {
    "lich_su": "Là giống mèo đất (landrace) bản địa của bán đảo Ả Rập hơn 1.000 năm, có tổ tiên xa từ mèo rừng châu Phi thời kỳ đầu. Là mèo sa mạc, giống thích nghi tốt với môi trường nóng và khô cằn của khu vực. Được WCF phê duyệt tại Đại hội thường niên ngày 2–3/8/2008 ở Đức và đủ điều kiện tham gia triển lãm quốc tế từ 1/1/2009; cũng được Liên đoàn Mèo Emirates (EFF) công nhận.",

@@ -722,11 +722,11 @@
    }
   ],
   "video": {
-   "file": "photos/broholmer-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Video0019.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Video0019.webm",
    "license": "CC BY-SA 3.0",
-   "tac_gia": "Thrudgelmir",
-   "dung_luong_mb": 4.45
+   "tac_gia": "Thrudgelmir"
   },
   "nguon_goc": {
    "xuat_xu": "Đan Mạch (còn gọi là Danish Mastiff)",
@@ -2384,11 +2384,11 @@
    }
   ],
   "video": {
-   "file": "photos/caucasian-shepherd-dog-video.webm",
+   "platform": "commons",
+   "embed_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Caucasion_Shepherd_roll.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Caucasion_Shepherd_roll.webm",
    "license": "CC BY-SA 4.0",
-   "tac_gia": "NinjaRobotPirate",
-   "dung_luong_mb": 0.65
+   "tac_gia": "NinjaRobotPirate"
   },
   "nguon_goc": {
    "xuat_xu": "Dãy núi Kavkaz — Georgia, Armenia, Azerbaijan và Dagestan",
@@ -4697,11 +4697,11 @@
    }
   ],
   "video": {
+   "platform": "local",
    "file": "photos/dalmatian-dog-video.webm",
    "commons_url": "https://commons.wikimedia.org/wiki/File:Hondenwedstrijd-507734.ogv",
    "license": "CC BY-SA 3.0 nl",
-   "tac_gia": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)",
-   "dung_luong_mb": 11.26
+   "tac_gia": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)"
   },
   "nguon_goc": {
    "xuat_xu": "Croatia, vùng lịch sử Dalmatia (FCI công nhận Croatia là nước xuất xứ).",
