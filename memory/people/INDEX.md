@@ -2,22 +2,17 @@
 
 Every page under `~/memory/people/`, closest to the user first. Rendered by the relationships loop; each page carries the facts and the nature of the user's relationship with them.
 
-- **Dan Koe** — `~/memory/people/dan-koe.md` — Creator the user is modeling their long-term personal brand on ("build personal brand kiểu Dan Koe"); the blueprint behind the "AI cho marketer" niche.
-- **Charlie Munger** — `~/memory/people/charlie-munger.md` — Thinker behind the mental-models framework of the user's planned bilingual site; 223-model dataset approved 2026-10-25, library direction chosen, 3 library mockups awaiting choice.
-- **Harry Dry** — `~/memory/people/harry-dry.md` — Creator the user studies as a standing writing model — one idea per post, falsifiable copy — for their Substack iamHTV.
-- **Katelyn Bourgoin** — `~/memory/people/katelyn-bourgoin.md` — Creator the user studies as a standing writing model — open with a scene, then install the concept — feeding their Marketing and Psychology pillars.
-- **James Clear** — `~/memory/people/james-clear.md` — Creator the user studies as a standing writing model — fixed format beats inspiration — for their Substack cadence.
-- **Anne-Laure Le Cunff** — `~/memory/people/anne-laure-le-cunff.md` — Creator the user studies as a standing writing model — one finding plus one tiny experiment — for their Substack.
-- **Ethan Mollick** — `~/memory/people/ethan-mollick.md` — Creator the user studies as a standing writing model — test for real, then conclude — for their Substack.
-- **Austin Kleon** — `~/memory/people/austin-kleon.md` — Creator the user studies as a standing writing model — show your work — for their Substack.
-- **Mark Manson** — `~/memory/people/mark-manson.md` — Newsletter author (Your Next Breakthrough) on the user's fixed Substack scan list; a deliberately followed study source for the productivity/self-development pillar of iamHTV.
-- **Shane Parrish** — `~/memory/people/shane-parrish.md` — Author of Farnam Street's Brain Food on the user's fixed Substack scan list; the mental-models source the user studies for the productivity pillar of iamHTV.
-- **Maria Popova** — `~/memory/people/maria-popova.md` — Author of The Marginalian on the user's fixed Substack scan list; the writing-craft source the user studies for the Luyện viết pillar of iamHTV.
-- **Sahil Bloom** — `~/memory/people/sahil-bloom.md` — Newsletter author (The Curiosity Chronicle) on the user's fixed weekly Substack scan list; a deliberately followed study source for the productivity pillar of iamHTV.
-- **Nicolas Cole** — `~/memory/people/nicolas-cole.md` — Author of Write With AI on Substack, on the user's fixed weekly scan list; a deliberately followed study source for the writing-craft pillar of iamHTV.
-- **Minh Hà (Hà Minh)** — `~/memory/people/ha-minh.md` — Vietnamese Substack note author (Cosmic Writer) on the user's fixed weekly scan list; a deliberately followed study source for the writing-craft pillar of iamHTV.
-- **Marcus Aurelius** — `~/memory/people/marcus-aurelius.md` — Author of Meditations (Suy Tưởng), the flagship book of the user's planned pictogram book-affiliate channel and a recurring Web Distill idea.
-- **Ali Abdaal** — `~/memory/people/ali-abdaal.md` — Newsletter author (Sunday Snippets) on the user's fixed weekly Substack scan list; a deliberately followed study source for the productivity/self-development pillar of iamHTV.
-- **Chi Nguyen** — `~/memory/people/chi-nguyen.md` — Author of The Present Writer, a Vietnamese newsletter on the user's fixed weekly Substack scan list; a deliberately followed study source for minimal productivity and lifelong learning for iamHTV.
-- **Rowan Cheung** — `~/memory/people/rowan-cheung.md` — CEO of The Rundown and a Trụ 1 writing model in the user's Substack scan system; his Friday audit routine was featured in scan pack #6.
-- **Dickie Bush** — `~/memory/people/dickie-bush.md` — Co-author of Write With AI on Substack, on the user's fixed weekly scan list; a deliberately followed study source for the writing-craft pillar of iamHTV.
+- **Lão Tử** — `~/memory/people/lao-tu.md` — Thinker whose Đạo Đức Kinh is the material for HTV's 'Thư Tay Lão Tử' project; final chapter format live on GitHub 14 November 2026, Hán-Việt complete for all 81 chapters.
+- **Dan Koe** — `~/memory/people/dan-koe.md` — Creator whose personal-brand approach is the model for HTV's long-term personal brand in the "AI for marketers" niche.
+- **Charlie Munger** — `~/memory/people/charlie-munger.md` — Thinker behind the mental-models library HTV is building, with 223 bilingual models.
+- **Sĩ Liên Ngô (Ngô Sĩ Liên)** — `~/memory/people/ngo-si-lien.md` — Author of the Đại Việt sử ký toàn thư, one of the four source books behind HTV's dense 467-milestone Vietnam-history timeline; the full 468-item detailed set went on GitHub 20 November 2026.
+- **Trọng Kim Trần (Trần Trọng Kim)** — `~/memory/people/tran-trong-kim.md` — Author of Việt Nam sử lược, one of the four source books behind HTV's dense 467-milestone Vietnam-history timeline; the full 468-item detailed set went on GitHub 20 November 2026.
+- **Adrian Punk** — `~/memory/people/adrian-punk.md` — Creator on X whose Vibe Coding visual dictionary (Parts 1 and 2) is the source material for HTV's Vietnamese-English vibe-coding dictionary, credited in the file.
+- **Glenn McDonald** — `~/memory/people/glenn-mcdonald.md` — Creator of Every Noise at Once, whose 6,291-genre classification is the source for HTV's music-lookup project, live on GitHub Pages 25 November 2026.
+- **Ngọc ("chị Ngọc")** — `~/memory/people/ngoc-libera.md` — Person whose Libera Nha Trang sales site HTV is redesigning, with a consultation section modelled on her verified personal-brand site, pending his confirmation.
+- **Harry Dry** — `~/memory/people/harry-dry.md` — Creator whose file HTV kept among the creator files in his old Muse memory.
+- **Katelyn Bourgoin** — `~/memory/people/katelyn-bourgoin.md` — Creator whose file HTV kept among the creator files in his old Muse memory.
+- **James Clear** — `~/memory/people/james-clear.md` — Creator whose file HTV kept among the creator files in his old Muse memory.
+- **Thoreau** — `~/memory/people/thoreau.md` — Thinker whose Walden chapter 'Economy' is the material for HTV's proposed 'real price = hours of your life' calculator; build not yet decided.
+- **Seneca** — `~/memory/people/seneca.md` — Thinker whose 'On the Shortness of Life' is the material for HTV's proposed weekly 'life-hours stolen' meter; research pack delivered 12 November 2026.
+- **Kế Bính Phan (Phan Kế Bính)** — `~/memory/people/phan-ke-binh.md` — Author of Việt Nam phong tục (1915), the material for HTV's proposed wedding, funeral and Tết guide for young adults; build not yet decided.
