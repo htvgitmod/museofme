@@ -16,3 +16,4 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **Thoreau** — `~/memory/people/thoreau.md` — Thinker whose Walden chapter 'Economy' is the material for HTV's proposed 'real price = hours of your life' calculator; build not yet decided.
 - **Seneca** — `~/memory/people/seneca.md` — Thinker whose 'On the Shortness of Life' is the material for HTV's proposed weekly 'life-hours stolen' meter; research pack delivered 12 November 2026.
 - **Kế Bính Phan (Phan Kế Bính)** — `~/memory/people/phan-ke-binh.md` — Author of Việt Nam phong tục (1915), the material for HTV's proposed wedding, funeral and Tết guide for young adults; build not yet decided.
+- **Kim Nga Đoàn (Đoàn Kim Nga)** — `~/memory/people/doan-kim-nga.md` — Person whose Da Nang high-end apartment brokerage Facebook page HTV completed competitor research for on 7 December 2026, targeting wealthy fast-deciding clients from Hanoi, HCMC and Viet kieu.
