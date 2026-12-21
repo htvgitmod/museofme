@@ -9,7 +9,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **Trọng Kim Trần (Trần Trọng Kim)** — `~/memory/people/tran-trong-kim.md` — Author of Việt Nam sử lược, one of the four source books behind HTV's dense 467-milestone Vietnam-history timeline; the full 468-item detailed set went on GitHub 20 November 2026.
 - **Adrian Punk** — `~/memory/people/adrian-punk.md` — Creator on X whose Vibe Coding visual dictionary (Parts 1 and 2) is the source material for HTV's Vietnamese-English vibe-coding dictionary, credited in the file.
 - **Glenn McDonald** — `~/memory/people/glenn-mcdonald.md` — Creator of Every Noise at Once, whose 6,291-genre classification is the source for HTV's music-lookup project, live on GitHub Pages 25 November 2026.
-- **Ngọc ("chị Ngọc")** — `~/memory/people/ngoc-libera.md` — Person whose Libera Nha Trang sales site HTV is redesigning, with a consultation section modelled on her verified personal-brand site, pending his confirmation.
+- **Ngọc ("chị Ngọc")** — `~/memory/people/ngoc-libera.md` — Person HTV calls chị Ngọc, whose Libera Nha Trang sales site he is redesigning; whether huynhngocproperty.com is her personal-brand site still awaits his confirmation.
 - **Harry Dry** — `~/memory/people/harry-dry.md` — Creator whose file HTV kept among the creator files in his old Muse memory.
 - **Katelyn Bourgoin** — `~/memory/people/katelyn-bourgoin.md` — Creator whose file HTV kept among the creator files in his old Muse memory.
 - **James Clear** — `~/memory/people/james-clear.md` — Creator whose file HTV kept among the creator files in his old Muse memory.
