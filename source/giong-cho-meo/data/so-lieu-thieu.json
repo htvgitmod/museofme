@@ -1,0 +1,2194 @@
+[
+  {
+    "id": "cho-aidi",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-alpine-dachsbracke",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-andalusian-terrier",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-anglo-francais-de-petite-venerie",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-ariege-pointer",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-ariegeois",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-artois-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-australian-stumpy-tail-cattle-dog",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-austrian-black-and-tan-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-austrian-pinscher",
+    "kg": [
+      14,
+      20
+    ],
+    "nguon": {
+      "kg": "https://oe-pinscher-klub.at/die-rasse/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-barak-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-basset-artesien-normand",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-basset-bleu-de-gascogne",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-bavarian-mountain-hound",
+    "nam": [
+      10,
+      14
+    ],
+    "nguon": {
+      "nam": "https://www.ckc.ca/en/breed/bavarian-mountain-scenthound/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-bergamasco-shepherd-dog",
+    "nam": [
+      13,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/dog/breeds/c_dg_bergamasco"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-billy",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-black-norwegian-elkhound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-bouvier-des-ardennes",
+    "nam": [
+      12,
+      16
+    ],
+    "nguon": {
+      "nam": "https://www.akc.org/dog-breeds/bouvier-de-ardennes/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-braque-d-auvergne",
+    "kg": [
+      22,
+      28
+    ],
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/braque-d-auvergne/",
+      "nam": "https://www.dogzone.com/breeds/braque-d-auvergne/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-braque-du-bourbonnais",
+    "kg": [
+      16,
+      25
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/braque-du-bourbonnais/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-braque-francais",
+    "kg": [
+      16,
+      32
+    ],
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/braque-francais/",
+      "nam": "https://www.dogzone.com/breeds/braque-francais/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-braque-saint-germain",
+    "kg": [
+      18,
+      27
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/braque-saint-germain/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-brazilian-terrier",
+    "nam": [
+      13,
+      16
+    ],
+    "nguon": {
+      "nam": "https://www.revistaclinicaveterinaria.com.br/?p=729"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-briquet-griffon-vendeen",
+    "kg": [
+      16,
+      24
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/briquet-griffon-vendeen/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-bucovina-shepherd-dog",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-burgos-pointer",
+    "kg": [
+      25,
+      30
+    ],
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/burgos-pointer/",
+      "nam": "https://www.dogzone.com/breeds/burgos-pointer/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-ca-de-bestiar",
+    "nam": [
+      11,
+      13
+    ],
+    "nguon": {
+      "nam": "https://www.dogzone.com/breeds/majorca-shepherd-dog/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-campeiro-bulldog",
+    "nam": [
+      10,
+      12
+    ],
+    "nguon": {
+      "nam": "https://www.revistaclinicaveterinaria.com.br/?p=729"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-canadian-eskimo-dog",
+    "nam": [
+      10,
+      13
+    ],
+    "nguon": {
+      "nam": "https://www.ckc.ca/en/breed/canadian-eskimo-dog/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-carpathian-shepherd-dog",
+    "kg": [
+      32,
+      45
+    ],
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/carpathian-shepherd/",
+      "nam": "https://www.dogzone.com/breeds/carpathian-shepherd/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-castro-laboreiro-dog",
+    "kg": [
+      25,
+      40
+    ],
+    "cm": [
+      55,
+      64
+    ],
+    "nguon": {
+      "kg": "https://www.fci.be/Nomenclature/Standards/170g02-en.pdf",
+      "cm": "https://www.fci.be/Nomenclature/Standards/170g02-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-catalan-sheepdog",
+    "kg": [
+      16,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/catalan-sheepdog/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-central-asian-shepherd-dog",
+    "nam": [
+      10,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/dog/breeds/central-asian-shepherd-dog"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-chien-francais-blanc-et-noir",
+    "kg": [
+      22,
+      36
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/chien-francais-blanc-et-noir/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-chien-francais-blanc-et-orange",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-chien-francais-tricolore",
+    "kg": [
+      22,
+      36
+    ],
+    "nguon": {
+      "kg": "https://www.dogzone.com/breeds/chien-francais-tricolore/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-cimarron-uruguayo",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-colombian-fino-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-continental-bulldog",
+    "nam": [
+      11,
+      13
+    ],
+    "nguon": {
+      "nam": "https://www.skk.se/contentassets/4c9d7985156944ceb5a994016df906a8/ras-continental-bulldog.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-croatian-sheepdog",
+    "kg": [
+      13.6,
+      20.4
+    ],
+    "nguon": {
+      "kg": "https://www.akc.org/sports/agility/in-the-zone/akc-agility-league-spotlight-croatian-sheepdog-drawing-attention-league-team/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-czechoslovakian-wolfdog",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/02/27094242/Czechoslovakian-Vlciak-Health-Statement-Final-.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-cao-de-gado-transmontano",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-deutsch-stichelhaar",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-drentse-patrijshond",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-drever",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-dunker",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-dutch-smoushond",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-east-siberian-laika",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-english-toy-terrier-black-tan",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://english-toy-terrier-club.com/health-hub/common-health-issues"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-estonian-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-fila-brasileiro",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-finnish-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-galgo-espanol",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-gascon-saintongeois",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-german-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-german-roughhaired-pointer",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-german-spaniel",
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "nam": "https://www.kennelliitto.fi/koirarotu/viiriaiskoira/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-gonczy-polski",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-grand-anglo-francais-blanc-et-noir",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-grand-anglo-francais-blanc-et-orange",
+    "kg": [
+      30,
+      35
+    ],
+    "nguon": {
+      "kg": "https://www.centrale-canine.fr/le-chien-de-race/grand-anglo-francais-blanc-et-orange"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-grand-anglo-francais-tricolore",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-grand-bleu-de-gascogne",
+    "kg": [
+      32,
+      35
+    ],
+    "nguon": {
+      "kg": "https://www.dkk.dk/race/grand-bleu-de-gascogne"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-grand-griffon-vendeen",
+    "kg": [
+      30,
+      32
+    ],
+    "nguon": {
+      "kg": "https://www.dkk.dk/race/grand-griffon-vendeen"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-greek-harehound",
+    "kg": [
+      17,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.dkk.dk/race/graesk-stoever"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-greenland-dog",
+    "kg": [
+      27,
+      47.5
+    ],
+    "nguon": {
+      "kg": "https://www.royalkennelclub.com/breed-standards/working/greenland-dog/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-griffon-bleu-de-gascogne",
+    "kg": [
+      20,
+      25
+    ],
+    "nguon": {
+      "kg": "https://www.dkk.dk/race/griffon-bleu-de-gascogne"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-griffon-fauve-de-bretagne",
+    "kg": [
+      20,
+      30
+    ],
+    "nguon": {
+      "kg": "https://www.dkk.dk/race/griffon-fauve-de-bretagne"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-griffon-nivernais",
+    "kg": [
+      23,
+      25
+    ],
+    "nguon": {
+      "kg": "https://www.dkk.dk/race/griffon-nivernais"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-halden-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-hanover-hound",
+    "nam": [
+      10,
+      14
+    ],
+    "nguon": {
+      "nam": "https://ckc.ca/en/breed/hanoverian-scenthound/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-hokkaido",
+    "nam": [
+      11,
+      13
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/dog/breeds/c_dg_hokkaido"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-hygen-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-istrian-coarse-haired-hound",
+    "kg": [
+      20,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.ukcdogs.com/istrian-coarse-haired-hound"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-istrian-shorthaired-hound",
+    "cm": [
+      47,
+      53
+    ],
+    "nguon": {
+      "cm": "https://dev.fci.be/Nomenclature/Standards/151g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-jamthund",
+    "kg": [
+      25,
+      35
+    ],
+    "nam": [
+      10,
+      12
+    ],
+    "nguon": {
+      "kg": "https://www.kennelliitto.fi/koirarotu/jamtlanninpystykorva/",
+      "nam": "https://www.kennelliitto.fi/koirarotu/jamtlanninpystykorva/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-kangal-shepherd-dog",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.dogsvictoria.org.au/choosing-a-breed/browse-all-breeds/165/Kangal-Shepherd-Dog/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-karst-shepherd",
+    "kg": [
+      25,
+      42
+    ],
+    "cm": [
+      54,
+      63
+    ],
+    "nguon": {
+      "kg": "https://www.fci.be/Nomenclature/Standards/278g02-en.pdf",
+      "cm": "https://www.fci.be/Nomenclature/Standards/278g02-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-kazakh-tazy",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-kintamani",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-kishu",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/dog/breeds/kishu-ken"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-komondor",
+    "cm": [
+      60,
+      80
+    ],
+    "nguon": {
+      "cm": "https://dev.ckc.ca/wp-content/uploads/EN-Group-3.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-korean-jindo",
+    "nam": [
+      14,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/dog/breeds/jindo"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-landseer",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-macedonian-shepherd-dog",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-magyar-agar",
+    "kg": [
+      22,
+      31
+    ],
+    "nguon": {
+      "kg": "http://www.magyaragar.org/breed.html"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-maremmano-abruzzese-sheepdog",
+    "nam": [
+      10,
+      12
+    ],
+    "nguon": {
+      "nam": "https://www.dogsvictoria.org.au/choosing-a-breed/browse-all-breeds/129/Maremma-Sheepdog/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-montenegrin-mountain-hound",
+    "cm": [
+      44,
+      54
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/279g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-old-danish-pointer",
+    "kg": [
+      26,
+      35
+    ],
+    "cm": [
+      50,
+      60
+    ],
+    "nam": [
+      10,
+      13
+    ],
+    "nguon": {
+      "kg": "https://FCI.BE/Nomenclature/Standards/281g07-en.pdf",
+      "cm": "https://FCI.BE/Nomenclature/Standards/281g07-en.pdf",
+      "nam": "https://www.akc.org/dog-breeds/old-danish-pointer/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-petit-bleu-de-gascogne",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-phu-quoc-ridgeback",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.pqrkc.com/vietnamese-phu-quoc-ridgeback-health-testing"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-picardy-spaniel",
+    "kg": [
+      20,
+      35
+    ],
+    "nguon": {
+      "kg": "https://ukpicardyspanielclub.org/page-1"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-podenco-canario",
+    "cm": [
+      53,
+      64
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/329g05-fr.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-poitevin",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-polish-greyhound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-polish-hound",
+    "cm": [
+      55,
+      65
+    ],
+    "nguon": {
+      "cm": "http://www.fci.be/nomenclature/Standards/052g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-portuguese-water-dog",
+    "nam": [
+      11,
+      13
+    ],
+    "nguon": {
+      "nam": "https://vcahospitals.com/know-your-pet/portuguese-water-dog"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-posavac-hound",
+    "cm": [
+      47,
+      56
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/154g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-prague-ratter",
+    "kg": [
+      2.6,
+      2.6
+    ],
+    "cm": [
+      21,
+      23
+    ],
+    "nguon": {
+      "kg": "https://www.fci.be/Nomenclature/Standards/363g09-en.pdf",
+      "cm": "https://www.fci.be/Nomenclature/Standards/363g09-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-rastreador-brasileiro",
+    "kg": [
+      21,
+      33
+    ],
+    "cm": [
+      56,
+      65
+    ],
+    "nguon": {
+      "kg": "https://fci.be/Nomenclature/Standards/275g06-en.pdf",
+      "cm": "https://fci.be/Nomenclature/Standards/275g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-ratonero-valenciano",
+    "kg": [
+      4,
+      8
+    ],
+    "cm": [
+      29,
+      40
+    ],
+    "nguon": {
+      "kg": "https://rsce.es/images/rsce/RREE/Standards/Standard_Gos_Rater_Valencia_ingles-2023.pdf",
+      "cm": "https://rsce.es/images/rsce/RREE/Standards/Standard_Gos_Rater_Valencia_ingles-2023.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-romanian-mioritic-shepherd-dog",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-romanian-raven-shepherd-dog",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-russo-european-laika",
+    "cm": [
+      48,
+      58
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/nomenclature/Standards/304g05-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-saarloos-wolfdog",
+    "cm": [
+      60,
+      75
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/311g01-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-sabueso-espanol",
+    "cm": [
+      48,
+      57
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/204g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-saint-miguel-cattle-dog",
+    "kg": [
+      20,
+      35
+    ],
+    "cm": [
+      48,
+      60
+    ],
+    "nguon": {
+      "kg": "http://www.fci.be/Nomenclature/Standards/340g02-en.pdf",
+      "cm": "http://www.fci.be/Nomenclature/Standards/340g02-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-sarail-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-schillerstovare",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-schweizer-laufhund",
+    "kg": [
+      18,
+      23
+    ],
+    "cm": [
+      47,
+      59
+    ],
+    "nguon": {
+      "kg": "https://www.skg.ch/schweizer-laufhund/",
+      "cm": "https://www.fci.be/Nomenclature/Standards/059g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-schweizerischer-niederlaufhund",
+    "cm": [
+      33,
+      43
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/060g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-segugio-dell-appennino",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-segugio-italiano-a-pelo-forte",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-segugio-italiano-a-pelo-raso",
+    "cm": [
+      48,
+      58
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/337g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-segugio-maremmano",
+    "cm": [
+      46,
+      54
+    ],
+    "nguon": {
+      "cm": "http://www.fci.be/Nomenclature/Standards/361g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-serbian-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-serbian-tricolour-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-slovak-cuvac",
+    "nam": [
+      11,
+      13
+    ],
+    "nguon": {
+      "nam": "https://www.akc.org/dog-breeds/slovensky-cuvac/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-slovak-rough-haired-pointer",
+    "kg": [
+      22.7,
+      29.5
+    ],
+    "cm": [
+      57,
+      68
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.akc.org/dog-breeds/slovakian-wirehaired-pointer/",
+      "cm": "http://fci.be/Nomenclature/Standards/320g07-en.pdf",
+      "nam": "https://www.akc.org/dog-breeds/slovakian-wirehaired-pointer/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-smaland-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-smooth-fox-terrier",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-south-russian-ovcharka",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-styrian-coarse-haired-hound",
+    "cm": [
+      45,
+      53
+    ],
+    "nguon": {
+      "cm": "https://welpen.vdh.de/hunderassen/rasselexikon/ergebnis/steirische-rauhhaarbracke"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-taiwan-dog",
+    "nam": [
+      9,
+      13
+    ],
+    "nguon": {
+      "nam": "https://www.akc.org/dog-breeds/taiwan-dog/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-tatra-hound",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-tatra-shepherd-dog",
+    "cm": [
+      60,
+      70
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/252g01-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-thai-bangkaew-dog",
+    "nam": [
+      14,
+      17
+    ],
+    "nguon": {
+      "nam": "https://www.akc.org/dog-breeds/thai-bangkaew/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-tosa",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-tyrolean-hound",
+    "cm": [
+      42,
+      50
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/068g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-west-siberian-laika",
+    "cm": [
+      51,
+      62
+    ],
+    "nguon": {
+      "cm": "http://www.fci.be/Nomenclature/Standards/306g05-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-westphalian-dachsbracke",
+    "cm": [
+      30,
+      38
+    ],
+    "nguon": {
+      "cm": "https://www.fci.be/Nomenclature/Standards/100g06-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-wetterhoun",
+    "nam": [
+      13,
+      13
+    ],
+    "nguon": {
+      "nam": "https://www.akc.org/dog-breeds/wetterhoun/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-white-swiss-shepherd-dog",
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "nam": "https://www.whiteswissshepherdclubuk.org/key-breed-facts.html"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-wire-fox-terrier",
+    "cm": [
+      36,
+      43
+    ],
+    "nguon": {
+      "cm": "https://dev.ckc.ca/en/breed/wire-fox-terrier/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-xoloitzcuintle",
+    "kg": [
+      4.5,
+      24.9
+    ],
+    "cm": [
+      25,
+      60
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/dog/general-health/hairless-dog-breeds",
+      "cm": "https://www.fci.be/Nomenclature/Standards/234g05-en.pdf"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-cesky-fousek",
+    "kg": [
+      22,
+      34
+    ],
+    "cm": [
+      58,
+      66
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.dogsnz.org.nz/breeds/info/cesky-fousek/314",
+      "cm": "https://www.dogsnz.org.nz/breeds/info/cesky-fousek/314",
+      "nam": "https://www.dogsnz.org.nz/breeds/info/cesky-fousek/314"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "cho-sarplaninac",
+    "nam": [
+      13,
+      14
+    ],
+    "nguon": {
+      "nam": "https://www.houdenvanhonden.nl/hondenrassen/alle-rassen/fci-groep-2/sarplaninac/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-abyssinian",
+    "nam": [
+      15,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-aegean",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-american-bobtail",
+    "kg": [
+      3.2,
+      7.3
+    ],
+    "nam": [
+      11,
+      15
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/american-bobtail/",
+      "nam": "https://cfa.org/cat-talk/rare-and-unusual-breeds/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-american-curl",
+    "nam": [
+      12,
+      16
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/american-curl"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-american-shorthair",
+    "kg": [
+      2.7,
+      6.8
+    ],
+    "nam": [
+      15,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/american-shorthair",
+      "nam": "https://www.petmd.com/cat/breeds/american-shorthair"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-american-wirehair",
+    "kg": [
+      3.6,
+      5.4
+    ],
+    "nam": [
+      10,
+      16
+    ],
+    "nguon": {
+      "kg": "https://cfa.org/cat-talk/rare-and-unusual-breeds/",
+      "nam": "https://cfa.org/cat-talk/rare-and-unusual-breeds/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-arabian-mau",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-asian",
+    "nam": [
+      16,
+      16
+    ],
+    "nguon": {
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-australian-mist",
+    "kg": [
+      3.6,
+      6.8
+    ],
+    "nam": [
+      15,
+      18
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://tica.org/breed/australian-mist/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-balinese",
+    "kg": [
+      2.3,
+      3.6
+    ],
+    "nam": [
+      18,
+      22
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/balinese",
+      "nam": "https://www.petmd.com/cat/breeds/balinese"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-bengal",
+    "kg": [
+      2.7,
+      6.8
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/bengal/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-birman",
+    "kg": [
+      4.5,
+      6.8
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-bohemian-rex",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-brazilian-shorthair",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-burmese",
+    "kg": [
+      3.6,
+      6.8
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/burmese"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-burmilla",
+    "nam": [
+      16,
+      16
+    ],
+    "nguon": {
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-california-spangled",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-caracat",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-cashmere",
+    "kg": [
+      2.7,
+      6.8
+    ],
+    "nam": [
+      12,
+      20
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/bengal-longhair/",
+      "nam": "https://tica.org/breed/bengal-longhair/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-chantilly-tiffany",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-chartreux",
+    "kg": [
+      2.7,
+      5.4
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/chartreux",
+      "nam": "https://www.petmd.com/cat/breeds/chartreux"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-chausie",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-colorpoint-shorthair",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-cornish-rex",
+    "kg": [
+      2.7,
+      4.5
+    ],
+    "nam": [
+      11,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/cornish-rex",
+      "nam": "https://www.petmd.com/cat/breeds/cornish-rex"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-cymric",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-cyprus",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-devon-rex",
+    "kg": [
+      2.7,
+      4.1
+    ],
+    "nam": [
+      9,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/devon-rex",
+      "nam": "https://www.petmd.com/cat/breeds/devon-rex"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-donskoy",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-dragon-li",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-egyptian-mau",
+    "kg": [
+      3.6,
+      6.4
+    ],
+    "nam": [
+      9,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/egyptian-mau",
+      "nam": "https://www.petmd.com/cat/breeds/egyptian-mau"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-european-shorthair",
+    "kg": [
+      5.4,
+      6.8
+    ],
+    "nam": [
+      15,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/european-shorthair",
+      "nam": "https://www.petmd.com/cat/breeds/european-shorthair"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-exotic-longhair",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-exotic-shorthair",
+    "kg": [
+      4.5,
+      5.4
+    ],
+    "nam": [
+      8,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/exotic-shorthair",
+      "nam": "https://www.petmd.com/cat/breeds/exotic-shorthair"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-foreign-white",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-german-rex",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-havana-brown",
+    "kg": [
+      2.7,
+      4.5
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/havana/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-highlander",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-himalayan",
+    "kg": [
+      3.2,
+      5.4
+    ],
+    "nam": [
+      9,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/himalayan",
+      "nam": "https://www.petmd.com/cat/breeds/himalayan"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-isle-of-man-longhair",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-isle-of-man-shorthair",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-japanese-bobtail",
+    "kg": [
+      2.3,
+      4.5
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/japanese-bobtail/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-javanese",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-jianzhou",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-kanaani",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-khao-manee",
+    "kg": [
+      2.7,
+      4.5
+    ],
+    "nam": [
+      10,
+      12
+    ],
+    "nguon": {
+      "kg": "https://cfa.org/cat-talk/rare-and-unusual-breeds/",
+      "nam": "https://cfa.org/cat-talk/rare-and-unusual-breeds/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-korat",
+    "kg": [
+      2.7,
+      4.5
+    ],
+    "nam": [
+      15,
+      18
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-korn-ja",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-kurilian-bobtail",
+    "kg": [
+      3.6,
+      6.8
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/kurilian-bobtail/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-laperm",
+    "kg": [
+      2.7,
+      5.4
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://cfa.org/cat-talk/rare-and-unusual-breeds/",
+      "nam": "https://cfa.org/cat-talk/rare-and-unusual-breeds/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-lykoi",
+    "kg": [
+      2.7,
+      5.4
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-manx",
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-mekong-bobtail",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-mexican-hairless",
+    "nguon": {},
+    "tuyet_chung": true
+  },
+  {
+    "id": "meo-minskin",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-minuet",
+    "kg": [
+      3.2,
+      3.6
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/minuet/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-munchkin",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/munchkin"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-nebelung",
+    "nam": [
+      11,
+      18
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/nebelung"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-neva-masquerade",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/siberian"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-ocicat",
+    "nam": [
+      12,
+      18
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/ocicat"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-ojos-azules",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-oriental-bicolour",
+    "kg": [
+      3.6,
+      6.4
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-oriental-longhair",
+    "kg": [
+      3.6,
+      6.4
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-oriental-shorthair",
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/oriental-shorthair"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-persian",
+    "kg": [
+      3.2,
+      5.9
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/persian"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-peterbald",
+    "kg": [
+      2.3,
+      4.5
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/peterbald/",
+      "nam": "https://tica.org/breed/peterbald/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-pixie-bob",
+    "nam": [
+      13,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/pixiebob"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-ragamuffin",
+    "kg": [
+      4.5,
+      9.1
+    ],
+    "nam": [
+      12,
+      16
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-russian-blue",
+    "nam": [
+      15,
+      20
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/russian-blue"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-russian-white-black-and-tabby",
+    "kg": [
+      3.6,
+      6.8
+    ],
+    "nam": [
+      12,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-savannah",
+    "nam": [
+      12,
+      20
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/savannah"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-selkirk-rex",
+    "nam": [
+      14,
+      20
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/selkirk-rex"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-serengeti",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-siamese",
+    "kg": [
+      3.6,
+      6.8
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-siberian",
+    "nam": [
+      10,
+      18
+    ],
+    "nguon": {
+      "nam": "https://www.petmd.com/cat/breeds/siberian"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-singapura",
+    "nam": [
+      9,
+      15
+    ],
+    "nguon": {
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-snowshoe",
+    "kg": [
+      3.2,
+      6.4
+    ],
+    "nam": [
+      14,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/snowshoe-cat",
+      "nam": "https://www.petmd.com/cat/breeds/snowshoe-cat"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-sokoke",
+    "kg": [
+      2.3,
+      4.5
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-somali",
+    "kg": [
+      2.7,
+      4.5
+    ],
+    "nam": [
+      11,
+      16
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/somali",
+      "nam": "https://www.petmd.com/cat/breeds/somali"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-sphynx",
+    "kg": [
+      2.7,
+      6.4
+    ],
+    "nam": [
+      15,
+      15
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/sphynx",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-suphalak",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-thai",
+    "kg": [
+      3.2,
+      5.4
+    ],
+    "nguon": {
+      "kg": "https://tica.org/breed/thai/"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-tiffanie",
+    "kg": [
+      5.4,
+      6.8
+    ],
+    "nam": [
+      16,
+      16
+    ],
+    "nguon": {
+      "kg": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds",
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-tonkinese",
+    "kg": [
+      3.2,
+      5.4
+    ],
+    "nam": [
+      15,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/tonkinese",
+      "nam": "https://www.petmd.com/cat/breeds/tonkinese"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-toybob",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-toyger",
+    "kg": [
+      3.2,
+      6.8
+    ],
+    "nam": [
+      9,
+      13
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/toyger",
+      "nam": "https://www.petmd.com/cat/breeds/toyger"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-traditional-persian",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-turkish-angora",
+    "kg": [
+      3.6,
+      6.8
+    ],
+    "nam": [
+      15,
+      20
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/turkish-angora",
+      "nam": "https://vcahospitals.com/know-your-pet/cat-breeds/turkish-angora"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-turkish-van",
+    "nam": [
+      12,
+      14
+    ],
+    "nguon": {
+      "nam": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds"
+    },
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-ukrainian-levkoy",
+    "nguon": {},
+    "tuyet_chung": false
+  },
+  {
+    "id": "meo-york-chocolate",
+    "kg": [
+      4.5,
+      7.3
+    ],
+    "nguon": {
+      "kg": "https://www.petmd.com/cat/breeds/c_ct_york_chocolate"
+    },
+    "tuyet_chung": false
+  }
+]
