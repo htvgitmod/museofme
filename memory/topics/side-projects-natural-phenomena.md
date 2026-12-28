@@ -71,7 +71,7 @@ Vòng chỉ cần ảnh (nguon/cau rỗng):
 - Vòng 232: giao 25 mục, 19 mục có 1 ảnh, stt 232/236/258/262/265/308 rỗng.
 - Vòng 312: giao 11 mục, 5 mục có 1 ảnh (stt 316/330/331/338/341), stt 312/326/335/352/353/354 rỗng.
 
-## Đợt chỉ tìm ảnh 71 mục — đang làm sáng 27/12/2026, chưa có JSON cuối
+## Đợt chỉ tìm ảnh 71 mục — giao sáng 27/12/2026, đã xong (xem mục cuối ngày)
 
 Chia 12 nhóm song song. Stt: 36, 63, 74, 77, 134, 138, 141, 144–148, 162, 165–167, 171, 174, 176, 182, 183, 198, 203, 205, 207–210, 212, 213, 215–218, 221, 223, 225–227, 229, 231–233, 236, 237, 245, 252, 253, 255, 258, 260, 262, 265, 267, 269, 270, 277, 296, 301, 308, 312, 313, 326, 330, 335, 340, 341, 352–354, 360 (trong đề stt 353 ghi WD 0816-260).
 
@@ -90,3 +90,38 @@ Giới hạn đã ghi trong `thieu`: Penitentes thiếu hướng dẫn đường
 Hiện tượng 3 (ếch thủy tinh) chi tiết: 6 nguồn, 3 nghiên cứu gốc toàn văn (Taboada et al. Science 2022 bản tác giả PMC9984244; Barnett et al. PNAS 2020 PMC7293656; Taboada et al. PNAS 2020 biliverdin PMC7414155) + Duke, AMNH, Rainforest Alliance; 33 ý (what 5, steps 4, story 7 với 3 mốc 2020/2020/2022, myth 2, more 4, unknown 3, see 2, qa 3, facts 3). Số nổi bật: rút ~89% hồng cầu khỏi tuần hoàn khi ngủ, trong suốt tăng 2–3 lần, gan phình +40%, hemoglobin có oxy tuần hoàn giảm 96,6%, nén/tháo 82–93% hồng cầu mỗi ngày không đông máu, hồi trong suốt ~60 phút sau vận động.
 
 Nguồn: tin giao [Claude] và báo cáo giao trong chat sáng 27/12/2026 (claim d22b8312b15ec5b5effd9bcc80db577b).
+
+## Cuối ngày 27/12/2026 — 71 mục ảnh xong, rồi 143 đợt giao trong chat
+
+- Đợt chỉ tìm ảnh 71 mục đã giao xong sáng 27/12/2026 một khối JSON mảng: 60/71 mục có ảnh, tổng 65 ảnh giấy phép PD/CC BY/CC BY-SA, 11 mục anh rỗng (gồm stt 138 iPTF14hls) — thay trạng thái đang làm/chưa có JSON cuối ở mục trên.
+- Tổng kết cuối ngày (tracking, ghi nhận 27/12/2026): 143 đợt JSON đã giao trong chat, không để file ngoài (trừ phenom-merged.json đợt đầu): 75 đợt cào sâu chất liệu bài dài cho 373 hiện tượng, tổng 14.175 ý và 2.365 nguồn, mỗi hiện tượng đủ 9 mục what–facts kèm trích nguyên văn; 54 đợt tìm/tìm lại ảnh thật ngoài Wikimedia Commons/Wikipedia cho 414 mục, tổng 1.026 ảnh, 395/414 mục có ảnh và 19 mục trống; 14 đợt tìm nguồn mở đọc được toàn văn cho 70 mục, tổng 312 nguồn. Các đợt chạy theo nhiều luồng song song (luồng 1–10) trong nhiều chat phụ, mỗi đợt thường 5 hiện tượng (nguồn/cào sâu) hoặc 8 hiện tượng (ảnh).
+- Giới hạn lặp lại trong `thieu` của các đợt cuối ngày: nhiều nguồn chỉ đọc được tóm tắt (toan_van=false) hoặc không có bản mở toàn văn hợp lệ của bài đang vướng; một số đợt câu trích lấy từ bản text do công cụ tìm kiếm trích xuất vì browser.open bị 429, chưa mở trực tiếp đối chiếu; ảnh nhiều mục là ảnh gần đúng/minh họa (đúng vật/nơi/thiết bị liên quan) vì không có ảnh chụp thật đúng hiện tượng đạt chuẩn giấy phép ngoài Wikimedia, và nhiều ảnh chưa kiểm được bề ngang ≥1000px hay link file trực tiếp. Chi tiết từng đợt ở daily memory 27–28/12/2026.
+- QA cấu trúc 51 đợt cào sâu tính tới đợt 18:41 ngày 27/12 (255 hiện tượng) ở `workspace/proactivity/phenom-deep-qa-2026-12-27/qa-cau-sau-51-dot.md`: còn một escape không hợp lệ ở đợt Boomerang–Hyperion giao 14:12 — sửa khi ghép, không coi khối đó parse sạch.
+
+## Sáng 28/12/2026 — tìm lại ảnh/nguồn mở tiếp, rồi viết 33 bài + soát 24 bản nháp
+
+### Ảnh ngoài Wikimedia / nguồn mở toàn văn (giao JSON trong chat)
+
+- Tìm lại ảnh: 21 đợt, 62 mục, 164 ảnh (kể cả đợt lặp A child's cells/Drunk without drinking/Sneezing at the sun ở luồng 2 sau luồng 10). Nhiều mục chỉ có ảnh liên quan trực tiếp hoặc chưa kiểm ≥1000px/link file trực tiếp do 429/403; các mục rỗng đáng chú ý: luồng 5 cả 3 (rat paints itself with poison, darkest planet TrES-2b, superionic ice), zombie volcano (luồng 7), crooked forest (luồng 8), asperitas (luồng 6, pending do 403/429). Chi tiết từng đợt/giới hạn ở daily memory 28/12/2026.
+- Nguồn mở toàn văn: 6 đợt, 26 mục, 116 nguồn kèm câu nguyên văn (luồng 1 hai đợt, luồng 2/3/4 mỗi đợt 5 mục; luồng 6 một mục moth, 5 nguồn). Giới hạn lặp lại: bài gốc đang vướng không có bản mở (Rankin & Philip 1963, Normann 2006, Sato 2011, Rattenborg 2006, Francis 1967...), vài nguồn toan_van=false chỉ tóm tắt, trang không ghi năm thì nam=null.
+
+### Viết bài song ngữ bản 1 — 33 bài
+
+Khuôn: một khối text/bài, không file ngoài; bản Việt 4.900–5.400 ký tự gồm hook/what 2 đoạn/how/steps đúng 5 dòng/story 3 đoạn/myth/more/unknown/see/qa đúng 3 dòng, bản Anh khớp số đoạn/dòng, facts đúng 3 dòng, sources chép link trong chất liệu.
+
+- giai-thich-mot-phan (28): ants-that-burst, self-healing-roman-concrete, microbe-122-degrees, tiny-somersaulting-springtail (bản 2 sửa số 282 không có trong chất liệu), pitcher-plant-toilet, capgras, frog-brooded-in-stomach, virus-30-000-years, moth-by-stars (bản 2 bổ sung nguồn thứ 5), pine-cones-wait-for-fire (bản 2 kéo dài 4.515 → 4.900–5.400 ký tự, bản 2–3 đối chiếu số 535000), bird-flies-ten-months, largest-seed, hatching-eggs-on-volcano, rodent-18-minutes, oyster-mushroom, oldest-grain, living-with-half-a-brain, bacterium-shrugs-off-radiation, brain-freeze, sea-cucumber-guts, single-cell-with-eye (bản 2 bổ sung nguồn thứ 4), bacterium-you-can-almost-see, spider-across-rivers, woman-13-7-c, butterfly-crossed-atlantic, argyria, male-clownfish, marble-one-cell.
+- con-tranh-cai (3): seaweed-belt-9-000-km, star-older-than-universe, why-knuckles-crack.
+- chua-ro (2): oh-my-god-particle, hessdalen-lights (bản 2 sửa gạch ngang dài còn sót).
+
+### Soát bản nháp — 24 bài, 618 lỗi CŨ/MỚI/VÌ
+
+Mỗi bài một khối text, lỗi ở cả hai thứ tiếng ghi hai lỗi riêng. Số lỗi: largest-seed 39, virus 39, bacterium-radiation 38, ants 36, knuckles 34, star 32, pitcher 31, half-a-brain 30, brain-freeze 29, pine-cones 29, microbe 28, rodent 26, volcano 25, oyster 25, roman-concrete 22, oldest-grain 22, springtail 21, bacterium-almost-see 21, bird-ten-months 20 (đính chính: đã giao đủ 20 lỗi, không phải khối trống như ghi trước), seaweed 18, single-cell 18, moth 16, spider 16, woman-13-7-c 3 (sạch nhất: chỉ lỗi gọi Bågenholm là vận động viên và mất chữ có thể/can ở mức 30% máu hồi sức). Lỗi chủ yếu: nói chắc hơn nguồn, thêm ý không có trong câu trích, gán sai phạm vi loài/thí nghiệm/nơi chốn, lặp ý giữa các mục, giọng ghi chú nội bộ.
+
+### Luật viết/soát siết dần trong buổi sáng
+
+Chỉ dùng ý trong chất liệu, câu trích gốc << >> chuẩn hơn tóm tắt tiếng Việt, giữ mức chắc chắn/phạm vi số, không số tự tính; học sinh lớp 9, lời thường cả hai bản (belly không gaster), mỗi câu một ý có người/vật/hành động, how ý chính/steps chi tiết mới, qa câu chưa trả lời; tránh gạch ngang dài, "không phải X mà là Y", chốt triết lý, tính từ quảng cáo, giọng nội bộ. Soát: chỗ đúng không động vào, không nâng lời thường thành thuật ngữ khó (sống trên đảo ≠ tính biệt lập, gen ≠ allele), bắt tả sai cách nghiên cứu và lệch có thể/có vẻ giữa hai bản, xóa ý phải thay ý khác trong chất liệu.
+
+## Trưa 28/12/2026 — bài 34 + đợt nguồn mở mới đang làm
+
+- Bài song ngữ bản 1 thứ 34: the-blood-red-bacteria (Serratia marcescens/prodigiosin), @status giai-thich-mot-phan, một khối text trong chat không file ngoài, 7 nguồn trong chất liệu (claim f462f199bf0cfc7cf4f616b48cecd4cd, ghi nhận 28/12/2026). Tổng bài đã giao: 34 (29 giai-thich-mot-phan, 3 con-tranh-cai, 2 chua-ro).
+- Đợt tìm nguồn mở đọc được toàn văn luồng 1 tiếp theo đã nhận và báo ĐANG LÀM, chưa có JSON giao cuối tại thời điểm ghi: The birds that rub ants on their feathers, The animal made of many, The bug that wears dead ants, The orcas that ram sailing boats, The spruce almost 10,000 years old; nguồn đang vướng cần thay gồm Revis & Waller 2004, Mańko et al. 2025, Brandt & Mahsberg 2002 + Victor & Costa-Pereira 2022, thư ngỏ Rose et al. 2023 + báo cáo IWC 2024, Mackenthun 2015 (claim 874b9a08adc62afff1620b63285fbb28).
