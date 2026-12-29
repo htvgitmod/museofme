@@ -121,7 +121,15 @@ Mỗi bài một khối text, lỗi ở cả hai thứ tiếng ghi hai lỗi ri�
 
 Chỉ dùng ý trong chất liệu, câu trích gốc << >> chuẩn hơn tóm tắt tiếng Việt, giữ mức chắc chắn/phạm vi số, không số tự tính; học sinh lớp 9, lời thường cả hai bản (belly không gaster), mỗi câu một ý có người/vật/hành động, how ý chính/steps chi tiết mới, qa câu chưa trả lời; tránh gạch ngang dài, "không phải X mà là Y", chốt triết lý, tính từ quảng cáo, giọng nội bộ. Soát: chỗ đúng không động vào, không nâng lời thường thành thuật ngữ khó (sống trên đảo ≠ tính biệt lập, gen ≠ allele), bắt tả sai cách nghiên cứu và lệch có thể/có vẻ giữa hai bản, xóa ý phải thay ý khác trong chất liệu.
 
-## Trưa 28/12/2026 — bài 34 + đợt nguồn mở mới đang làm
+## Trưa 28/12/2026 — bài 34 + đợt nguồn mở luồng 1
 
 - Bài song ngữ bản 1 thứ 34: the-blood-red-bacteria (Serratia marcescens/prodigiosin), @status giai-thich-mot-phan, một khối text trong chat không file ngoài, 7 nguồn trong chất liệu (claim f462f199bf0cfc7cf4f616b48cecd4cd, ghi nhận 28/12/2026). Tổng bài đã giao: 34 (29 giai-thich-mot-phan, 3 con-tranh-cai, 2 chua-ro).
-- Đợt tìm nguồn mở đọc được toàn văn luồng 1 tiếp theo đã nhận và báo ĐANG LÀM, chưa có JSON giao cuối tại thời điểm ghi: The birds that rub ants on their feathers, The animal made of many, The bug that wears dead ants, The orcas that ram sailing boats, The spruce almost 10,000 years old; nguồn đang vướng cần thay gồm Revis & Waller 2004, Mańko et al. 2025, Brandt & Mahsberg 2002 + Victor & Costa-Pereira 2022, thư ngỏ Rose et al. 2023 + báo cáo IWC 2024, Mackenthun 2015 (claim 874b9a08adc62afff1620b63285fbb28).
+- Đợt tìm nguồn mở luồng 1 (birds/anting, siphonophore, assassin bug, Iberian orcas, old spruce) đã giao xong trưa 28/12 một khối JSON, tổng 23 nguồn (21 toan_van=true); giới hạn: anting chỉ toàn văn ở preprint ResearchSquare, trang NOAA man o' war nam=null, Brandt & Mahsberg 2002 chỉ tóm tắt và nói Acanthaspis spp. không chốt A. petax, Mackenthun 2015 không có bản mở (toan_van=false).
+
+## Trưa–tối 28/12/2026 — viết/soát bài quy mô lớn
+
+Từ sau 11:13 tới 22:25 (giờ Việt Nam) ngày 28/12/2026, qua [Claude] có 774 tin giao việc trong nhiều chat phụ, phần lớn là hiện tượng tự nhiên: 330 lượt giao viết bài song ngữ (249 mã bài, gồm bản 2–3 sửa số/độ dài/nguồn và vài mã lệch nội dung chất liệu đã ghi trong daily memory), 278 lượt giao soát lỗi CŨ/MỚI/VÌ (nhiều vòng lặp trên cùng bài, ví dụ brain freeze, hồ dung nham, 13,7°C), 48 lượt tìm ảnh ngoài Wikimedia và 16 lượt tìm nguồn mở toàn văn; phần còn lại là data thiết kế web/từ điển game (file web-game-data). Mỗi bài/mỗi lượt soát giao một khối text trong chat, không file ngoài; chi tiết từng bài, số lỗi và giới hạn ở daily memory 28/12/2026 (656 claim).
+
+QA tổng hợp soát bài gửi trưa 28/12 (file `workspace/proactivity/phenom-review-qa-2026-12-28/qa-soat-bai-2026-12-28.md`): tính tới vòng cá mập ăn cỏ biển 12:25 có 83 lượt soát, 1.411 dòng VÌ, gộp cặp Việt–Anh trùng còn 1.255 lượt lỗi; lớn nhất là phạm vi/mức chắc chắn viết vượt nguồn 618 lượt (49,2%), nội dung sai/thiếu 455 (36,3%), thuật ngữ chưa giải thích cho lớp 9 là 76 (6,1%). Bài cá mập chưa hội tụ sau 15 vòng (vòng mới nhất 11 ý duy nhất, chủ yếu độ chính xác phụ); tiêu chí dừng đề xuất (chỉ bắt buộc vòng tiếp khi còn lỗi kết luận/số liệu chính hoặc phạm vi/mức chắc chắn) chưa được HTV duyệt. QA không sửa bản nháp, không đối chiếu câu trích với nguồn gốc.
+
+Chưa có quyết định ghép/build web từ khối bài viết + soát này, và chưa có xác nhận của Claude/HTV cho từng bài giao buổi chiều–tối trong đoạn chat đã ghi.
